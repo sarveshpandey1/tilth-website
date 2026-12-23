@@ -53,14 +53,14 @@ const HEAD_EXTRA = `<link rel="stylesheet" href="/assets/core-company.css">
 <link rel="stylesheet" href="/assets/insights.css">
 <script type="module" src="/insights-article.js"></script>`;
 
-// The visible answer is authored markup — only <p> and <a>, single-paragraph,
-// and the only entity in the set is &amp; (audited across all 70 answers).
+// The visible answer is authored markup. Decode the entities present in the
+// current FAQs so the structured text matches the displayed text.
 // acceptedAnswer.text is the text a reader actually sees, so tags come off and
 // that entity is decoded. Questions carry no markup at all.
 function plain(htmlStr) {
   return String(htmlStr)
     .replace(/<[^>]+>/g, "")
-    .replace(/&amp;/g, "&")
+    .replace(/&(amp|mdash|ndash);/g, (_, entity) => ({ amp: "&", mdash: "—", ndash: "–" })[entity])
     .replace(/\s+/g, " ")
     .trim();
 }

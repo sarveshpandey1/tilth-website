@@ -80,7 +80,7 @@ export const insightHub = {
                         "datePublished": "2026-07-12",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -90,7 +90,7 @@ export const insightHub = {
                         "datePublished": "2026-06-28",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -100,7 +100,7 @@ export const insightHub = {
                         "datePublished": "2026-06-27",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -110,7 +110,7 @@ export const insightHub = {
                         "datePublished": "2026-06-23",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -120,7 +120,7 @@ export const insightHub = {
                         "datePublished": "2026-06-23",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -130,7 +130,7 @@ export const insightHub = {
                         "datePublished": "2026-06-23",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -140,7 +140,7 @@ export const insightHub = {
                         "datePublished": "2026-06-22",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -150,7 +150,7 @@ export const insightHub = {
                         "datePublished": "2026-06-17",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -160,7 +160,7 @@ export const insightHub = {
                         "datePublished": "2026-06-17",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -170,7 +170,7 @@ export const insightHub = {
                         "datePublished": "2026-06-17",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -180,7 +180,7 @@ export const insightHub = {
                         "datePublished": "2026-06-17",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -190,7 +190,7 @@ export const insightHub = {
                         "datePublished": "2026-06-12",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -200,7 +200,7 @@ export const insightHub = {
                         "datePublished": "2026-06-07",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -210,7 +210,7 @@ export const insightHub = {
                         "datePublished": "2026-06-02",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -220,7 +220,7 @@ export const insightHub = {
                         "datePublished": "2026-05-28",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -230,7 +230,7 @@ export const insightHub = {
                         "datePublished": "2026-05-23",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -240,7 +240,7 @@ export const insightHub = {
                         "datePublished": "2026-05-18",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     },
                     {
@@ -250,7 +250,7 @@ export const insightHub = {
                         "datePublished": "2026-05-13",
                         "author": {
                             "@type": "Person",
-                            "name": "Anuja"
+                            "name": "Sarvesh Pandey"
                         }
                     }
                 ]
@@ -343,7 +343,7 @@ export const insightHub = {
       slug: "first-marketing-hire-startup", href: "/insights/first-marketing-hire-startup/", cat: "strategy",
       catLabel: `Strategy`,
       title: `Your startup's first marketing hire: who to hire first`,
-      excerpt: `Founders usually ask "SEO or paid ads person?" — the wrong first question. Who your first marketing hire should actually be, what to pay in India in 2026, and how to set them up to succeed.`,
+      excerpt: `Founders usually ask "SEO or paid ads person?" — the wrong first question. Who your first marketing hire should actually be, how to benchmark compensation in India in 2026, and how to set them up to succeed.`,
       meta: `8 min read · 12 Jul 2026`,
       read: `Read the article →`,
       img: `<img class="blog-card__media" src="/assets/insight-cards/first-marketing-hire-startup.webp" alt="" loading="lazy" width="1200" height="630">`
@@ -388,7 +388,7 @@ export const insightHub = {
       slug: "marketing-agency-cost-india", href: "/insights/marketing-agency-cost-india/", cat: "hiring",
       catLabel: `Hiring &amp; Agencies`,
       title: `How much does a digital marketing agency cost in India?`,
-      excerpt: `An honest 2026 breakdown — typical retainers, pricing by service, what's included versus ad spend, and how to budget without overpaying for a thin package.`,
+      excerpt: `An honest 2026 breakdown — illustrative retainer budgets, pricing by scope, what's included versus ad spend, and how to budget without overpaying for a thin package.`,
       meta: `8 min read · 23 Jun 2026`,
       read: `Read the article →`,
       img: `<img class="blog-card__media" src="/assets/insight-cards/marketing-agency-cost-india.webp" alt="" loading="lazy" width="1200" height="630">`
@@ -433,7 +433,7 @@ export const insightHub = {
       slug: "affiliate-program-not-converting", href: "/insights/affiliate-program-not-converting/", cat: "seo-growth",
       catLabel: `SEO &amp; Growth`,
       title: `Why your affiliate program isn't driving revenue (and how to fix it)`,
-      excerpt: `Plenty of partners, plenty of clicks, almost no revenue. Five reasons your affiliate channel looks busy but contributes nothing — and how to rebuild it.`,
+      excerpt: `Plenty of partners, plenty of clicks, almost no revenue. Seven reasons your affiliate channel looks busy but contributes nothing — and how to rebuild it.`,
       meta: `6 min read · 17 Jun 2026`,
       read: `Read the article →`,
       img: `<img class="blog-card__media" src="/assets/insight-cards/affiliate-program-not-converting.webp" alt="" loading="lazy" width="1200" height="630">`
@@ -512,8 +512,8 @@ export const insightArticles = [
     date: "22 Nov 2026",
     h1: `How to build a paid-media testing budget`,
     standfirst: `A testing budget is not a percentage of media spend. It is the money you can deliberately risk to answer a decision that matters &mdash; and how much that is depends on your cost per outcome and your conversion volume, not on how large your budget is. Two businesses spending the same amount can have completely different capacity to learn.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth &middot; 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "How to Build a Paid-Media Testing Budget | Tilth",
       "description": "A testing budget is not a percentage of media spend. How to size it from the decision, your cost per outcome and your conversion volume - plus why budget split and traffic split are not the same thing.",
@@ -561,7 +561,7 @@ export const insightArticles = [
                         "description": "A testing budget is not a percentage of media spend. How to size it from the decision, your cost per outcome and your conversion volume - plus why budget split and traffic split are not the same thing.",
                         "image": "https://wearetilth.com/assets/insight-cards/paid-media-testing-budget.webp",
                         "datePublished": "2026-11-22",
-                        "dateModified": "2026-11-22",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/paid-media-testing-budget/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/paid-media-testing-budget/",
@@ -579,9 +579,8 @@ export const insightArticles = [
                         "wordCount": 2640,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -684,7 +683,7 @@ export const insightArticles = [
       { q: `How many paid-media tests should run at once?`,
         a: `<p>Fewer than most teams attempt, and the platforms say so directly. Google's experiments FAQ states that running several experiments at once isn't recommended, because they can interfere with each other and make results less reliable, and suggests running them one after another. Beyond the mechanics, every extra simultaneous test divides the same conversion volume into smaller pieces. Sequencing by expected value usually produces more learning per rupee.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story &rarr;</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Want your testing budget sized properly?`, body: `A Foundation Audit works out what a decision-grade answer actually costs in your account, what you can afford to risk, and which tests are worth running this quarter. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Most media budgets get divided into two buckets: campaigns expected to perform, and everything else. The second bucket is usually sized by habit &mdash; ten per cent, twenty per cent, whatever a framework somewhere suggested.</p>
@@ -726,7 +725,7 @@ export const insightArticles = [
     <p>You do not need a formal power calculation to make a sensible estimate. You need four things you already have: your cost per outcome, your conversion rate, your normal week-to-week variability, and the size of difference that would matter.</p>
     <p>The logic is simply that smaller differences need more observations. A test asking "does this channel work at all" is looking for a large effect and needs comparatively few outcomes. A test asking "is this landing page three per cent better" is looking for an effect smaller than most accounts' natural noise, and needs far more.</p>
     <p>So: if your expected cost per acquisition is &#8377;2,000 and a directional read needs materially more than a handful of outcomes, a &#8377;5,000 test budget will not answer much. That is arithmetic, not a benchmark &mdash; substitute your own numbers and the same reasoning applies.</p>
-    <p>Google's guidance points the same way, in its own terms: to maximise experiment power, pick campaigns with high volumes and run experiments for longer.</p>
+    <p><a href="https://support.google.com/google-ads/answer/15911255">Google's guidance points the same way</a>, in its own terms: to maximise experiment power, pick campaigns with high volumes and run experiments for longer.</p>
 
     <h2>The downside constraint</h2>
     <p>Signal requirements tell you the floor. The downside tells you the ceiling.</p>
@@ -747,9 +746,9 @@ export const insightArticles = [
 
     <h2>Testing budget is not the same as traffic split</h2>
     <p>A practical point that causes real confusion. Platforms can allocate test spend for you, but the two mechanisms are different and only one of them controls money.</p>
-    <p>Google documents that certain Search, App and Display experiments support a <strong>budget split</strong>, where the total budget is divided across arms &mdash; a 70-30 split puts 70% of budget on control. Performance Max, Demand Gen and Video instead support a <strong>traffic split</strong>, which divides how many times the ads enter the auction.</p>
+    <p><a href="https://support.google.com/google-ads/answer/10682377">Google documents that certain Search, App and Display experiments</a> support a <strong>budget split</strong>, where the total budget is divided across arms &mdash; a 70-30 split puts 70% of budget on control. Performance Max, Demand Gen and Video instead support a <strong>traffic split</strong>, which divides how many times the ads enter the auction.</p>
     <p>Those produce different outcomes. Google notes that where only a traffic split is available, it may or may not affect your budgets, because when a tested change unlocks additional value the arm may simply spend more. <strong>An even traffic split does not guarantee even spend.</strong> Google also notes the split cannot be changed once the experiment is set up, so a different allocation means a new experiment.</p>
-    <p>Meta's tooling works differently again: its creative tests run across two to seven cells with one ad per cell, and the test budget is defined by either a daily budget or a percentage of a lifetime budget. Meta is explicit that budget directly affects reach, and that large differences in reach between groups undermine comparability.</p>
+    <p>Meta's creative tests can use multiple treatment cells, with one ad per cell. Its <a href="https://developers.facebook.com/docs/graph-api/reference/business/ad_studies/">Business Ad Studies reference</a> describes the creative-test budget as either a daily budget or a share of lifetime budget. Differences in reach between groups can make comparisons less useful.</p>
     <p>The common thread is that platform tooling can allocate the spend, but none of it decides whether the spend is commercially justified. That part is yours.</p>
 
     <h2>Exploration vs validation</h2>
@@ -774,7 +773,7 @@ export const insightArticles = [
       </thead>
       <tbody>
         <tr><td data-th="">Cost per acquisition</td><td data-th="Business A">&#8377;500</td><td data-th="Business B">&#8377;20,000</td></tr>
-        <tr><td data-th="">Monthly conversions</td><td data-th="Business A">Around two thousand</td><td data-th="Business B">Twenty to thirty</td></tr>
+        <tr><td data-th="">Monthly conversions</td><td data-th="Business A">Around two thousand</td><td data-th="Business B">Around fifty</td></tr>
         <tr><td data-th="">Core stability</td><td data-th="Business A">Established, predictable</td><td data-th="Business B">Thin, lumpy month to month</td></tr>
         <tr><td data-th="">Realistic testing capacity</td><td data-th="Business A">Several concurrent tests, including modest refinements</td><td data-th="Business B">One test at a time, on large structural questions only</td></tr>
         <tr><td data-th="">Sensible cadence</td><td data-th="Business A">Weeks</td><td data-th="Business B">Quarters, or a proxy outcome instead</td></tr>
@@ -797,7 +796,7 @@ export const insightArticles = [
     </ul>
 
     <h2>Prioritising a portfolio of tests</h2>
-    <p>Running everything at once is the default failure. It is also discouraged by the platforms: Google states that running several experiments simultaneously is not recommended, because they can interfere with each other and make results less reliable, and suggests running them sequentially instead. Every parallel test also splits the same conversion volume into smaller, noisier pieces.</p>
+    <p>Running everything at once is the default failure. It is also discouraged by the platforms: <a href="https://support.google.com/google-ads/answer/13826584">Google states that running several experiments simultaneously is not recommended</a>, because they can interfere with each other and make results less reliable, and suggests running them sequentially instead. Every parallel test also splits the same conversion volume into smaller, noisier pieces.</p>
     <p>Rank candidates on expected upside, decision importance, cost to test, signal availability, reversibility and implementation effort. A high-upside, cheap, fast, reversible test should go first almost every time. A low-signal, expensive, hard-to-reverse test needs a much higher evidence bar before it earns budget &mdash; and often deserves a cheap exploratory screen first.</p>
 
     <h2>A simple operating model</h2>
@@ -838,8 +837,8 @@ export const insightArticles = [
     date: "22 Nov 2026",
     h1: `Server-side tracking: when it's worth it and when it isn't`,
     standfirst: `Server-side tracking is not better tracking. It is an infrastructure choice &mdash; one that can genuinely improve measurement for a business with the volume and discipline to support it, and one that adds a server, a monthly bill and a new silent failure mode for everyone else. Here is how to tell which you are.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth &middot; 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Server-Side Tracking: When It's Worth It and When It Isn't | Tilth",
       "description": "Server-side tracking is an infrastructure choice, not better tracking. What it solves, what it cannot fix, how server-side GTM, Meta CAPI, enhanced conversions and CRM uploads actually differ, and a decision framework.",
@@ -887,7 +886,7 @@ export const insightArticles = [
                         "description": "Server-side tracking is an infrastructure choice, not better tracking. What it solves, what it cannot fix, how server-side GTM, Meta CAPI, enhanced conversions and CRM uploads actually differ, and a decision framework.",
                         "image": "https://wearetilth.com/assets/insight-cards/server-side-tracking-worth-it.webp",
                         "datePublished": "2026-11-22",
-                        "dateModified": "2026-11-22",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/server-side-tracking-worth-it/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/server-side-tracking-worth-it/",
@@ -905,9 +904,8 @@ export const insightArticles = [
                         "wordCount": 2700,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -1002,7 +1000,7 @@ export const insightArticles = [
       { q: `Is Meta Conversions API a replacement for the Pixel?`,
         a: `<p>Not by default. Meta's own documentation describes running both and deduplicating the overlap, and warns that without deduplication you may see artificially high conversion numbers that mislead optimisation and budget decisions. Treat it as a second, more resilient path for the same events, not an automatic swap. Our <a href="/insights/shopify-conversion-tracking-ga4-meta-pixel/">Shopify tracking guide</a> covers the implementation detail.</p>` },
       { q: `Are enhanced conversions the same as server-side tracking?`,
-        a: `<p>No &mdash; and conflating them causes a lot of unnecessary spending. Enhanced conversions supplement measurement with hashed first-party data and can be implemented through a website tag with no server-side container at all. Since April 2026 Google Ads accepts user-provided data from website tags, Data Manager and API connections simultaneously, and since June 2026 enhanced conversions for web and leads sit behind a single on/off setting rather than a choice of method.</p>` },
+        a: `<p>No &mdash; and conflating them causes a lot of unnecessary spending. Enhanced conversions supplement measurement with hashed first-party data and can be implemented through a website tag with no server-side container at all. Since April 2026, <a href="https://support.google.com/google-ads/answer/14664077">Google Ads has combined both types of enhanced conversions into one setting</a> and accepts uploads from multiple supported sources.</p>` },
       { q: `Does server-side tracking bypass cookie consent?`,
         a: `<p>No. Moving processing to your own server changes <em>where</em> data is handled, not whether you're permitted to handle it. Consent requirements, platform policies and applicable law apply to the data regardless of transport &mdash; Google's enhanced conversions setup, for instance, requires confirming its data processing terms apply to your use. Anyone selling server-side tracking as a way around consent is describing a compliance problem, not a measurement solution.</p>` },
       { q: `When should a small business use server-side tracking?`,
@@ -1010,7 +1008,7 @@ export const insightArticles = [
       { q: `How do you know whether server-side tracking is working?`,
         a: `<p>Not by confirming that server events are firing. Judge it against the problem it was bought to solve: whether backend orders or leads reconcile more closely with reported conversions, whether unexplained gaps between sources narrowed, whether duplicates are controlled, whether deeper funnel events now reach the platforms, and whether match or event quality indicators improved where platforms report them. Decide what you'll measure <em>before</em> implementation, and record the baseline.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story &rarr;</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Not sure whether you need this?`, body: `A Foundation Audit establishes what your measurement is actually missing, what it would cost to fix, and whether server-side infrastructure is part of the answer or a distraction from it. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Server-side tracking is the most consistently oversold item in marketing technology. It gets pitched as a fix for "losing conversions", as a way to see what browsers hide, occasionally as a way around consent. It is none of those things.</p>
@@ -1019,7 +1017,7 @@ export const insightArticles = [
 
     <h2>What server-side tracking actually means</h2>
     <p>In a conventional setup, tags run in the visitor's browser and send data directly to each destination: analytics, ad platforms, anything else you have installed. Every vendor gets its own request from the user's device.</p>
-    <p>With server-side tagging, the browser sends data to a container running on infrastructure you control, and that container decides what to do with it. Google's own description is precise: the server "runs in your own Google Cloud Platform project&mdash;or in a different environment of your choosing&mdash;and only you have access to the data in the server until you choose to send it elsewhere." Tags are sandboxed, and permissions and policies constrain what each one can do.</p>
+    <p>With server-side tagging, the browser sends data to a container running on infrastructure you control, and that container decides what to do with it. <a href="https://developers.google.com/tag-platform/tag-manager/server-side/intro">Google's own description is precise</a>: the server "runs in your own Google Cloud Platform project&mdash;or in a different environment of your choosing&mdash;and only you have access to the data in the server until you choose to send it elsewhere." Tags are sandboxed, and permissions and policies constrain what each one can do.</p>
     <p>Note what has <em>not</em> changed. The browser still makes a request. The user is still being measured. What changes is where processing happens, who holds the data first, and how much of your tag load sits on the page.</p>
 
     <h2>Browser-side vs server-side, practically</h2>
@@ -1055,10 +1053,10 @@ export const insightArticles = [
       </tbody>
     </table><p class="price-note">Proposals routinely bundle all eight. Ask which specific one solves your named problem.</p></div>
     <p>Three distinctions are worth stating outright, because they are the ones that cost money when missed.</p>
-    <p><strong>Enhanced conversions are not server-side tracking.</strong> They can be implemented through a website tag. Since April 2026 Google Ads accepts user-provided data from website tags, Data Manager and API connections simultaneously, and since June 2026 enhanced conversions for web and leads sit behind a single on/off setting instead of a choice of implementation method. If you are being quoted for a server-side build whose stated benefit is enhanced conversions, the quote and the benefit do not match.</p>
+    <p><strong>Enhanced conversions are not server-side tracking.</strong> They can be implemented through a website tag. Since April 2026, <a href="https://support.google.com/google-ads/answer/14664077">Google Ads has combined enhanced conversions for web and leads into one setting</a> and accepts user-provided data from website tags, Data Manager and API connections simultaneously. If you are being quoted for a server-side build whose stated benefit is enhanced conversions, the quote and the benefit do not match.</p>
     <p><strong>The Conversions API does not require a server container.</strong> Meta supports events from websites, apps, physical shops, email, chat, phone and offline sources, and says plainly that many integrations do not require a developer.</p>
-    <p><strong>The Conversions API is not an automatic Pixel replacement.</strong> Meta documents running both and deduplicating the overlap &mdash; matching on event name among other conditions &mdash; and warns that without deduplication you may see artificially high conversion numbers that mislead optimisation and budget allocation. Our <a href="/insights/shopify-conversion-tracking-ga4-meta-pixel/">Shopify tracking guide</a> covers how that works in practice.</p>
-    <p>One more, on the Google side: if your plan involves offline conversion imports or enhanced conversions for leads, note that since 15 June 2026 those uploads moved to the Data Manager API and are blocked in the Google Ads API. Any implementation guide written around the older Google Ads API upload route is out of date.</p>
+    <p><strong>The Conversions API is not an automatic Pixel replacement.</strong> <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/">Meta documents running both and deduplicating the overlap</a> &mdash; matching on event name among other conditions &mdash; and warns that without deduplication you may see artificially high conversion numbers that mislead optimisation and budget allocation. Our <a href="/insights/shopify-conversion-tracking-ga4-meta-pixel/">Shopify tracking guide</a> covers how that works in practice.</p>
+    <p>One more, on the Google side: <a href="https://developers.google.com/ads/blog/posts/2026/05/changes-to-offline-click-conversion">Google announced that from 15 June 2026 the Google Ads API would stop accepting new adopters of offline conversion imports</a>, including enhanced conversions for leads. Data Manager API is the primary route for new integrations; existing developer tokens may be allowlisted under the transition. Check your integration eligibility before migrating.</p>
 
     <h2>What it can genuinely solve</h2>
     <ul>
@@ -1102,7 +1100,7 @@ export const insightArticles = [
         <tr><td data-th="Reasonable case for it">The expected gain clearly exceeds the running cost</td><td data-th="Probably unnecessary when">The event taxonomy is already broken or the CRM is messy</td></tr>
       </tbody>
     </table><p class="price-note">The right-hand column is not a reason never to do it. It is a list of things that are cheaper to fix first.</p></div>
-    <p>On running cost, Google publishes figures worth knowing. A default single-server deployment is free in most cases. But Google recommends <strong>a minimum of three instances per container for redundancy</strong>, and states that once you upgrade your Cloud Run environment you can expect to spend <strong>roughly US$30&ndash;$50 per server per month</strong>, with large amounts of network traffic increasing that. Treat it as a planning range rather than a quote &mdash; traffic, deployment choices and other infrastructure all move it. Then add implementation time, QA, and the ongoing duty Google also documents: keeping the tagging server image updated for security fixes, at minimum across major versions. Server-side tagging can run on infrastructure other than Google Cloud, but the pattern holds &mdash; it is a system somebody now owns.</p>
+    <p>On running cost, <a href="https://developers.google.com/tag-platform/tag-manager/server-side/overview">Google publishes figures worth knowing</a>. A default single-server deployment is free in most cases. But Google recommends <strong>a minimum of three instances per container for redundancy</strong>, and states that once you upgrade your Cloud Run environment you can expect to spend <strong>roughly US$30&ndash;$50 per server per month</strong>, with large amounts of network traffic increasing that. Treat it as a planning range rather than a quote &mdash; traffic, deployment choices and other infrastructure all move it. Then add implementation time, QA, and the ongoing duty Google also documents: keeping the tagging server image updated for security fixes, at minimum across major versions. Server-side tagging can run on infrastructure other than Google Cloud, but the pattern holds &mdash; it is a system somebody now owns.</p>
 
     <h2>A decision framework</h2>
     <p>Six questions. If you cannot answer the first one concretely, stop there.</p>
@@ -1172,8 +1170,8 @@ export const insightArticles = [
     date: "21 Nov 2026",
     h1: `Creative testing for paid social: a system, not random variants`,
     standfirst: `Uploading more ads is not a testing strategy. The useful unit is a hypothesis: a customer belief turned into a concept, measured against a business outcome, and recorded so the next test starts smarter than the last.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth &middot; 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Paid Social Creative Testing: A System, Not Random Variants | Tilth",
       "description": "A practical paid-social creative testing framework: hypotheses, concepts, controlled comparisons, business outcomes, iteration trees and a learning record.",
@@ -1206,7 +1204,7 @@ export const insightArticles = [
             "description": "A practical paid-social creative testing framework: hypotheses, concepts, controlled comparisons, business outcomes, iteration trees and a learning record.",
             "image": "https://wearetilth.com/assets/insight-cards/paid-social-creative-testing-framework.webp",
             "datePublished": "2026-11-21",
-            "dateModified": "2026-11-21",
+            "dateModified": "2026-12-23",
             "inLanguage": "en-IN",
             "url": "https://wearetilth.com/insights/paid-social-creative-testing-framework/",
             "mainEntityOfPage": "https://wearetilth.com/insights/paid-social-creative-testing-framework/",
@@ -1290,7 +1288,7 @@ export const insightArticles = [
       { q: `What should I do after a creative wins?`, a: `<p>Turn the winning concept into an iteration tree rather than cloning it blindly. Keep the core idea stable and test the next meaningful layer: proof, opening, format, objection, spokesperson or demonstration. The goal is to learn why the concept worked and how far it can travel.</p>` },
       { q: `How do I keep creative testing from becoming random?`, a: `<p>Keep a learning log. Record the hypothesis, what changed, the business outcome, important diagnostic metrics, whether the read was strong or directional, the decision, and the next question. That turns individual tests into cumulative customer knowledge.</p>` }
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story &rarr;</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Need a creative system, not another batch of ads?`, body: `We connect paid-media strategy, performance creative and measurement so each round of production answers a commercial question instead of adding noise.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Most paid-social teams say they are testing creative when what they are really doing is uploading more ads. Ten new hooks arrive on Monday, three formats are added on Wednesday, the platform gives most of the spend to two of them, and by Friday someone declares a winner. The account got busier. The team did not necessarily learn anything.</p>
@@ -1336,7 +1334,7 @@ export const insightArticles = [
 
     <p><strong>Directional screening</strong> means putting several concepts into live delivery and watching which earn spend and business outcomes. It is fast and commercially useful, but delivery is not necessarily equal. The platform may favour one ad early, so a lower-spend ad did not receive the same opportunity.</p>
 
-    <p><strong>A controlled A/B test</strong> deliberately creates comparable cells and holds the tested variable apart. Meta's current experimentation APIs, for example, support creative-test configurations with multiple cells. Use a controlled test when the decision is important enough that unequal delivery would make the answer unreliable.</p>
+    <p><strong>A controlled A/B test</strong> deliberately creates comparable cells and holds the tested variable apart. <a href="https://developers.facebook.com/docs/graph-api/reference/business/ad_studies/">Meta's current experimentation APIs</a>, for example, support creative-test configurations with multiple cells. Use a controlled test when the decision is important enough that unequal delivery would make the answer unreliable.</p>
 
     <p>You do not need every creative decision to be a formal experiment. Use screening to discover promising territory; use controlled testing when you need a cleaner answer to a specific question.</p>
 
@@ -1444,8 +1442,8 @@ export const insightArticles = [
     date: "21 Nov 2026",
     h1: `What to do in the first 90 days of a new ad account`,
     standfirst: `A new ad account has no baseline CAC, no creative that has worked before and no conversion history for the platform to learn from &mdash; but the dashboards look exactly like a mature account's. That is the trap. The first 90 days are about building evidence in a deliberate order, and the measure of success is how much you know at the end, not whether you hit target in week two.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth &middot; 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "First 90 Days of a New Ad Account: What to Do Before Scaling | Tilth",
       "description": "A practical operating framework for a new ad account - what to settle before launch, what the first month is really measuring, when to eliminate, and what 90 days can and cannot prove.",
@@ -1493,7 +1491,7 @@ export const insightArticles = [
                         "description": "A practical operating framework for a new ad account - what to settle before launch, what the first month is really measuring, when to eliminate, and what 90 days can and cannot prove.",
                         "image": "https://wearetilth.com/assets/insight-cards/first-90-days-new-ad-account.webp",
                         "datePublished": "2026-11-21",
-                        "dateModified": "2026-11-21",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/first-90-days-new-ad-account/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/first-90-days-new-ad-account/",
@@ -1509,9 +1507,8 @@ export const insightArticles = [
                         "wordCount": 2870,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -1604,7 +1601,7 @@ export const insightArticles = [
       { q: `How much data do I need before scaling?`,
         a: `<p>Enough that the pattern has held up more than once, under conditions you can describe. There's no universal conversion count that makes scaling safe &mdash; it depends on your conversion rate, order value, variability and sales-cycle length. More useful than a threshold is a set of conditions: conversion quality holds when checked against your own records, the economics are plausible against your <a href="/insights/break-even-roas/">break-even ROAS</a>, tracking is trusted, and the business can service the extra volume.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story &rarr;</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Launching a new account this quarter?`, body: `A Foundation Audit settles the measurement, the economics and the first set of hypotheses before the budget starts moving &mdash; so the first 90 days produce evidence instead of noise. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Almost everything written about running ads assumes you already have something to optimise: a baseline cost per acquisition, creative that has worked before, a conversion history the platform can learn from. A new account has none of it. The dashboards look identical to a mature account's, which is exactly the trap &mdash; the numbers are there, they just don't mean anything yet.</p>
@@ -1613,7 +1610,7 @@ export const insightArticles = [
     <h2>Absence of evidence is a different problem from evidence of failure</h2>
     <p>This distinction does more work than anything else in the article. A mature account performing badly has evidence of failure: you can see which keywords waste money, which creative fatigued, where the funnel leaks. The playbook is diagnostic, and that is what our <a href="/insights/audit-your-ad-spend/">ad spend self-audit</a> and <a href="/insights/meta-ads-not-converting/">Meta tracking audit</a> are for.</p>
     <p>A new account has absence of evidence. Nothing has failed, because nothing has been established. Applying a diagnostic playbook to it produces confident conclusions from noise &mdash; killing a campaign for a cost per lead calculated on four leads, or scaling a creative that had one good week.</p>
-    <p>Google says as much about its own systems: Smart Bidding leans on existing conversion data, and <em>"conversion data from previous campaigns can also help drive faster results"</em>. A new account is, by definition, the slow case.</p>
+    <p><a href="https://support.google.com/google-ads/answer/7065882">Google says as much about its own systems</a>: Smart Bidding leans on existing conversion data, and <em>"conversion data from previous campaigns can also help drive faster results"</em>. A new account is, by definition, the slow case.</p>
 
     <h2>Day 0: three things to settle before anything launches</h2>
     <p>These are cheap to fix now and expensive to fix in month two, because everything measured in between has to be re-read.</p>
@@ -1708,8 +1705,8 @@ export const insightArticles = [
     date: "17 Nov 2026",
     h1: `How to run a geo holdout test without a data team`,
     standfirst: `Attribution tells you which touchpoint got the credit. It cannot tell you what would have happened if you had not spent the money. A geo holdout is the most practical way for a small team to estimate that &mdash; and Google documents a path through the Google Ads interface that needs no code at all. The hard part isn't the arithmetic; it's designing a test whose answer you can trust.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth &middot; 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Geo Holdout Testing: Measure Incremental Marketing Lift | Tilth",
       "description": "A practical guide to running a geo holdout test without a data team - choosing regions, validating the pre-period, avoiding the budget and learning-period traps, reading the result, and knowing when it isn't trustworthy.",
@@ -1757,7 +1754,7 @@ export const insightArticles = [
                         "description": "A practical guide to running a geo holdout test without a data team - choosing regions, validating the pre-period, avoiding the budget and learning-period traps, reading the result, and knowing when it is not trustworthy.",
                         "image": "https://wearetilth.com/assets/insight-cards/geo-holdout-test-marketing.webp",
                         "datePublished": "2026-11-17",
-                        "dateModified": "2026-11-17",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/geo-holdout-test-marketing/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/geo-holdout-test-marketing/",
@@ -1773,9 +1770,8 @@ export const insightArticles = [
                         "wordCount": 3980,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -1868,12 +1864,12 @@ export const insightArticles = [
       { q: `Can a small business run a geo holdout?`,
         a: `<p>Sometimes &mdash; it depends on volume, not ambition. You need spend controllable by geography, enough regions to form groups, outcomes measurable geographically, and enough conversions that normal week-to-week noise doesn't swamp the effect you're looking for. A business where nearly all revenue comes from one city, or where weekly revenue swings far more than the lift you expect, can't read the result.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story &rarr;</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Want to know what your spend is actually adding?`, body: `A Foundation Audit checks whether your measurement can support an incrementality test at all &mdash; and designs one around the decision you're actually trying to make. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Every reporting conversation eventually arrives at the same uncomfortable question. The platform says it drove 400 sales. Your accounts say revenue is flat. Who's right?</p>
     <p>Usually both, in a sense &mdash; and <a href="/insights/marketing-attribution-explained-simply/">attribution can't settle it</a>, because attribution only ever divides up sales that already happened. The question underneath is different: <strong>what would have happened if we hadn't spent this money?</strong> A geo holdout is the most practical way a small team can estimate that.</p>
-    <p>And it is more accessible than most people assume. Google documents geographic experimentation directly in the Google Ads Help Center, and of its three implementation paths the manual one through the Google Ads interface is described as best for straightforward single-campaign setups, requiring <strong>"no coding skills"</strong>. You don't need R, a causal-inference library or a data scientist. What you need is a spreadsheet and the discipline to design the test before you run it.</p>
+    <p>And it is more accessible than most people assume. <a href="https://support.google.com/google-ads/answer/18073432">Google documents geographic experimentation directly in the Google Ads Help Center</a>, and of its three implementation paths the manual one through the Google Ads interface is described as best for straightforward single-campaign setups, requiring <strong>"no coding skills"</strong>. You don't need R, a causal-inference library or a data scientist. What you need is a spreadsheet and the discipline to design the test before you run it.</p>
 
     <h2>What a geo holdout actually is</h2>
     <p>You run the tested media one way in one set of regions &mdash; the <strong>treatment</strong> group &mdash; and differently in a matched set, the <strong>control</strong> group. Everything else about your business continues in both. Then you compare how your chosen outcome moves in each group over the same period.</p>
@@ -1929,7 +1925,7 @@ export const insightArticles = [
     <p>The outcome must be a <strong>business metric from your own systems</strong>. For D2C that's usually net orders, net revenue, new customers or contribution. For lead generation or SaaS it's more likely qualified opportunities or pipeline, which also means waiting long enough for them to mature.</p>
     <p>Impressions, clicks and platform-reported conversions are delivery diagnostics. They are not the experiment's outcome.</p>
     <p>That last one deserves emphasis, because it's the most common fatal design error. <strong>If you use a platform's own attributed conversions as the success metric for a test of whether that platform is incremental, the test is circular.</strong> The control group has reduced or no exposure, so the platform has little to attribute there &mdash; it will report a healthy number in treatment and far less in control, and you'll have proved only that the platform reports conversions where it ran ads.</p>
-    <p>This isn't a contrarian opinion; it's Google's own instruction. Its API guidance for geo experiments calls the use of attributed data <strong>"strongly discouraged"</strong>, on the explicit grounds that attribution logic biases the causal measurement, and directs advertisers to pull cost data from the platform while taking conversion or revenue figures as raw, unfiltered and unattributed data from an internal CRM, point of sale or sales database. For cross-platform tests the same guidance asks that measurement come from an independent, unattributed first-party source.</p>
+    <p>This isn't a contrarian opinion; it's Google's own instruction. <a href="https://developers.google.com/google-ads/api/docs/experiments/pull-geo-data">Its API guidance for geo experiments</a> calls the use of attributed data <strong>"strongly discouraged"</strong>, on the explicit grounds that attribution logic biases the causal measurement, and directs advertisers to pull cost data from the platform while taking conversion or revenue figures as raw, unfiltered and unattributed data from an internal CRM, point of sale or sales database. For cross-platform tests the same guidance asks that measurement come from an independent, unattributed first-party source.</p>
     <p>So: spend from the platform, outcomes from your own books.</p>
 
     <h2>How long to run it</h2>
@@ -2040,8 +2036,8 @@ export const insightArticles = [
     date: "12 Nov 2026",
     h1: `Marketing for fintech in India: how compliance changes the growth playbook`,
     standfirst: `Most fintech growth teams treat compliance as a review step at the end of the process. That's the single most expensive structural mistake available to them. Compliance decides what you can promise, what evidence you need, who may say it and how fast creative ships — which makes it part of the operating system, not a gate at the end of it.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Marketing for Fintech in India: How Compliance Changes the Playbook | Tilth",
       "description": "How regulation reshapes fintech growth marketing in India — claims libraries, approval workflow, disclosures, consent, influencers, funnel quality and fraud. An operations guide, not legal advice.",
@@ -2089,7 +2085,7 @@ export const insightArticles = [
                         "description": "How regulation reshapes fintech growth marketing in India - claims libraries, approval workflow, disclosures, consent, influencers, funnel quality and fraud. An operations guide, not legal advice.",
                         "image": "https://wearetilth.com/assets/insight-cards/fintech-marketing-compliance-india.webp",
                         "datePublished": "2026-11-12",
-                        "dateModified": "2026-11-12",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/fintech-marketing-compliance-india/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/fintech-marketing-compliance-india/",
@@ -2104,9 +2100,8 @@ export const insightArticles = [
                         "wordCount": 3190,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -2199,7 +2194,7 @@ export const insightArticles = [
       { q: `Is this article legal advice?`,
         a: `<p>No. It's a marketing operations guide for growth teams. Where it refers to specific regulatory material it names the instrument, its scope and its effective date so you can check it yourself — it isn't a statement of what any rule requires of your business. Applicability depends on your entity, licence, product and distribution model, and only your compliance or legal advisers can confirm it.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Growth constrained by approval cycles?`, body: `A Foundation Audit looks at how your claims, approvals, funnel definitions and measurement fit together — so compliance stops being the reason campaigns stall. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>In most industries, marketing decides what to say and compliance checks it afterwards. In fintech that sequence is backwards, and it's the most expensive structural mistake a growth team can make. What you may promise, what evidence sits behind it, what has to be disclosed alongside it and who is permitted to say it are decided <em>before</em> the brief — which makes compliance part of the marketing operating system rather than a gate at the end of it.</p>
@@ -2222,13 +2217,13 @@ export const insightArticles = [
         <tr><td data-th="Business type">B2B infrastructure</td><td data-th="Questions marketing has to resolve before building a campaign">What can be claimed on behalf of regulated clients, and what does your contract with them permit?</td></tr>
       </tbody>
     </table><p class="price-note">Prompts for a conversation with your compliance team, not a statement of applicable law. The answers differ by entity and licence.</p></div>
-    <p>Digital lending is the clearest illustration of why the exact activity matters rather than the label. The <strong>RBI (Digital Lending) Directions, 2025</strong>, issued 8 May 2025, already apply to the digital lending activities of specified regulated entities, carrying their own requirements around borrower disclosures, the arrangements between a regulated entity and its lending service providers, customer protection and data practices. That is a different rule set, binding a different group, from the Responsible Business Conduct amendments discussed below — and if digital lending is your activity, it is the one to start with.</p>
+    <p>Digital lending is the clearest illustration of why the exact activity matters rather than the label. The <strong><a href="https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12848">RBI (Digital Lending) Directions, 2025</a></strong>, issued 8 May 2025, already apply to the digital lending activities of specified regulated entities, carrying their own requirements around borrower disclosures, the arrangements between a regulated entity and its lending service providers, customer protection and data practices. That is a different rule set, binding a different group, from the Responsible Business Conduct amendments discussed below — and if digital lending is your activity, it is the one to start with.</p>
 
     <p>Worth saying plainly: establishing which rules apply to you is itself real work. In researching this article I found that even locating the current operative instrument for one entity category took several steps, and that documents regularly exist in amended layers with different effective dates. If it takes an afternoon to establish your own position, that afternoon is cheap.</p>
 
     <h2>A concrete example of where the bar is heading</h2>
     <p>One worked illustration, scoped precisely, because the direction of travel matters even where a specific rule doesn't bind you.</p>
-    <p>The RBI issued <strong>Second Amendment Directions dated 15 June 2026</strong> to its <em>Responsible Business Conduct</em> Directions. The version we read applies to <strong>commercial banks</strong> — explicitly excluding small finance banks, payments banks, regional rural banks and local area banks — and its provisions <strong>come into effect from 1 January 2027</strong>, so they are not in force as this is written. Parallel amendments were issued the same day for other regulated-entity categories, which we did not read; if you are an NBFC or another class of regulated entity, read your own.</p>
+    <p>The RBI issued <strong><a href="https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13485&amp;Mode=0">Second Amendment Directions dated 15 June 2026</a></strong> to its <em>Responsible Business Conduct</em> Directions. The version we read applies to <strong>commercial banks</strong> — explicitly excluding small finance banks, payments banks, regional rural banks and local area banks — and its provisions <strong>come into effect from 1 January 2027</strong>, so they are not in force as this is written. Parallel amendments were issued the same day for other regulated-entity categories, which we did not read; if you are an NBFC or another class of regulated entity, read your own.</p>
     <p>With that scoping in place, what it asks for is instructive. Advertising and promotional material must be "clear and factual", and must disclose the interest rate and other fees and charges associated with the product being promoted, with terms and conditions prominently disclosed at points of sale and digital channels. Promotional communications may be sent only where the customer has given explicit consent, and unsubscribing must be "easy and simple". The default choice when asking for consent must be "No". User interfaces must not deploy dark patterns — and the directions include an illustrative list naming False Urgency, Confirm Shaming, Forced Action, Subscription Trap, Bait and Switch, Drip Pricing, Disguised Advertisement, Nagging and Trick Wording, with an example covering advertising a lower interest rate than the one actually charged on application.</p>
     <p>Read that as a marketer rather than a lawyer and the implication is clear: regulators are describing the gap between what an ad promises and what the product delivers, and naming the specific interface tricks that create it.</p>
     <p>And the commercial-bank instrument is only one version. RBI issued parallel Responsible Business Conduct amendments the same day across other regulated-entity categories — small finance banks, payments banks, local area banks, regional rural banks, urban and rural co-operative banks, all-India financial institutions and NBFCs among them. We read the commercial-bank text in detail and have not audited the rest, so don't assume every provision is word-for-word identical or that every commencement date matches: read the version that applies to your entity.</p>
@@ -2274,7 +2269,7 @@ export const insightArticles = [
       <li>Is the creator making a claim the brand itself would not be allowed to make?</li>
     </ol>
     <p>Question seven is the one that catches teams out. A creator's enthusiasm doesn't come with its own permissions, and brand risk doesn't transfer just because someone else said it.</p>
-    <p>Note also that ASCI — whose influencer advertising guidelines are the usual reference point, including addenda addressing influencers who give financial advice — describes itself as "an independent, voluntary self-regulatory organisation" and states it "is not a government body, nor does it formulate rules for the public or relevant industries". Its guidance is advertising self-regulation and sits alongside, not instead of, whatever financial regulation applies to your activity. Read the current ASCI guidelines directly rather than a summary, and confirm the regulatory layer separately. If creator work is a real channel for you, it's worth running it as a managed <a href="/services/influencer-pr-events/">influencer and partnerships programme</a> rather than ad hoc.</p>
+    <p>Note also that ASCI — whose influencer advertising guidelines are the usual reference point, including addenda addressing influencers who give financial advice — describes itself as "an independent, voluntary self-regulatory organisation" and states it "is not a government body, nor does it formulate rules for the public or relevant industries". Its guidance is advertising self-regulation and sits alongside, not instead of, whatever financial regulation applies to your activity. <a href="https://www.ascionline.in/the-asci-code-guidelines/">Read the current ASCI guidelines directly</a> rather than a summary, and confirm the regulatory layer separately. If creator work is a real channel for you, it's worth running it as a managed <a href="/services/influencer-pr-events/">influencer and partnerships programme</a> rather than ad hoc.</p>
 
     <h2>Funnel quality beats cost per lead</h2>
     <p>Fintech funnels have more stages after the lead than most: a lead, onboarding or verification started, verification completed, approved, funded or activated, transacting, and eventually a genuinely valuable customer. Not every fintech has all of these — a B2B infrastructure product has a different shape entirely — but the structural point holds.</p>
@@ -2318,8 +2313,8 @@ export const insightArticles = [
     date: "11 Nov 2026",
     h1: `Marketing for Indian SaaS: why the B2C playbook breaks`,
     standfirst: `Plenty of good D2C marketers struggle the first time they run acquisition for a SaaS product, and conclude the channels don't work. Usually the channels are fine. What's changed is that the user isn't the buyer, a demo isn't revenue, and the signal that tells you whether any of it worked arrives months after the click.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Marketing for Indian SaaS: Why the B2C Playbook Breaks | Tilth",
       "description": "Why D2C acquisition tactics fail when applied to B2B SaaS — leads versus pipeline, paid-media versus fully loaded CAC, payback over CAC, attribution that ends in the CRM, and a 90-day plan.",
@@ -2367,7 +2362,7 @@ export const insightArticles = [
                         "description": "Why D2C acquisition tactics fail when applied to B2B SaaS - leads versus pipeline, paid-media versus fully loaded CAC, payback over CAC, attribution that ends in the CRM, and a 90-day plan.",
                         "image": "https://wearetilth.com/assets/insight-cards/b2b-saas-marketing-india.webp",
                         "datePublished": "2026-11-11",
-                        "dateModified": "2026-11-11",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/b2b-saas-marketing-india/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/b2b-saas-marketing-india/",
@@ -2383,9 +2378,8 @@ export const insightArticles = [
                         "wordCount": 2800,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -2478,7 +2472,7 @@ export const insightArticles = [
       { q: `How long should a SaaS paid-media test run?`,
         a: `<p>It depends on the question. For lead and demo quality, channel fit, activation or landing-page performance, you can often learn <em>before</em> a full sales cycle completes — those signals arrive early. For closed-won CAC, revenue or payback, you need enough time for deals to mature through the cycle <em>and</em> enough outcomes to read. A short self-serve motion may resolve in weeks; a long enterprise motion may need quarters. Decide the success metric before you decide the duration — and note that ninety days can establish pipeline quality for enterprise SaaS without proving closed-won CAC.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Spending on SaaS acquisition without a pipeline view?`, body: `A Foundation Audit checks whether your tracking reaches the CRM, whether your qualification is real, and what your acquisition actually costs once sales effort is counted. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>A good D2C marketer takes over SaaS acquisition, runs the playbook that worked before, and three months later reports that the channels don't work for B2B. Usually the channels are fine. What broke is what the playbook quietly assumed — that the person clicking is the person paying, that a conversion is a sale, and that you'll know within days. Strip those out and most tactics still stand; it's the <em>measurement and optimisation system</em> around them that has to be rebuilt.</p>
@@ -2547,7 +2541,7 @@ export const insightArticles = [
     <ul>
       <li><strong>The CRM is part of the source of truth.</strong> Platform conversions are form fills; the CRM knows which became revenue. An ROI claim that never touches the CRM is a claim about forms.</li>
       <li><strong>Campaign data has to survive the handoff.</strong> UTMs and click IDs captured at the form and written to the CRM record are what connect a closed deal back to a campaign. Retrofitting this is painful and usually partial.</li>
-      <li><strong>Feed outcomes back where the platform supports it.</strong> Implementations differ, so check yours rather than assuming. In Google Ads the path is well documented: it has replaced the older "imported leads" goal with <strong>qualified leads</strong> and <strong>converted leads</strong>, which bring outcomes back from a CRM or other data source so campaigns can, in Google's words, "optimize towards deeper lead-to-sale funnel events" instead of maximising lead volume. Google now recommends <strong>enhanced conversions for leads</strong> — which it describes as "an upgraded version of offline conversion import" using hashed first-party data — as the starting point for new setups. Either way it's <a href="/services/growth-strategy-measurement/">measurement architecture</a> rather than campaign work.</li>
+      <li><strong>Feed outcomes back where the platform supports it.</strong> Implementations differ, so check yours rather than assuming. In Google Ads the path is well documented: <a href="https://support.google.com/google-ads/answer/11459091">it has replaced the older "imported leads" goal</a> with <strong>qualified leads</strong> and <strong>converted leads</strong>, which bring outcomes back from a CRM or other data source so campaigns can, in Google's words, "optimize towards deeper lead-to-sale funnel events" instead of maximising lead volume. Google now recommends <strong>enhanced conversions for leads</strong> — which it describes as "an upgraded version of offline conversion import" using hashed first-party data — as the starting point for new setups. Either way it's <a href="/services/growth-strategy-measurement/">measurement architecture</a> rather than campaign work.</li>
     </ul>
 
     <h2>Choosing channels without a ranking</h2>
@@ -2600,8 +2594,8 @@ export const insightArticles = [
     date: "11 Nov 2026",
     h1: `Break-even ROAS: how to calculate the ROAS your ads actually need`,
     standfirst: `Every founder running paid media eventually asks whether a 3x is good. It isn't a question ROAS can answer on its own. Here's how to work out the ROAS at which your ads stop losing money, why gross margin gives you the wrong number, and the several things break-even ROAS still doesn't tell you.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Break-Even ROAS: How to Calculate the ROAS Your Ads Need | Tilth",
       "description": "What break-even ROAS is, the formula (1 ÷ contribution margin), a worked example, why gross margin gives the wrong answer, and why beating break-even still doesn't mean the business is profitable.",
@@ -2649,7 +2643,7 @@ export const insightArticles = [
                         "description": "What break-even ROAS is, the formula, a worked example, why gross margin gives the wrong answer, and why beating break-even still does not mean the business is profitable.",
                         "image": "https://wearetilth.com/assets/insight-cards/break-even-roas.webp",
                         "datePublished": "2026-11-11",
-                        "dateModified": "2026-11-11",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/break-even-roas/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/break-even-roas/",
@@ -2665,9 +2659,8 @@ export const insightArticles = [
                         "wordCount": 2130,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -2760,7 +2753,7 @@ export const insightArticles = [
       { q: `Why doesn't Meta or Google ROAS match my actual revenue?`,
         a: `<p>They measure different things. Platform ROAS uses the conversion value your tracking or integration sends, interpreted through that platform's attribution model — whether that value is gross, post-discount or net depends on your implementation, so check rather than assume. The bigger gap is afterwards: cancellations and returns don't automatically revise a conversion already recorded unless your integration supports adjustments or you send them. Finance counts settled net revenue. Expect a gap, reconcile against your backend regularly, and decide from the system closest to the money.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Not sure your margin or your ROAS is real?`, body: `A Foundation Audit checks what your contribution margin actually is and whether the ROAS you're reporting survives contact with your backend — before you scale against either. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>"Is a 3x ROAS good?" is one of the most common questions founders ask, and it has no answer. Not because it's a bad question, but because ROAS on its own is a ratio with half the information missing. The same 3x is excellent for a software business and quietly fatal for a brand selling discounted electronics. <strong>Break-even ROAS</strong> is the number that supplies the missing half: the point at which your ads stop losing money. This is how to calculate it, and — just as important — what it still won't tell you.</p>
@@ -2862,20 +2855,20 @@ export const insightArticles = [
     date: "17 Jun 2026",
     h1: `Why your affiliate program isn't driving revenue (and how to fix it)`,
     standfirst: `Plenty of partners, plenty of clicks, plenty of dashboard activity — and almost no revenue. If that's your affiliate channel, the problem usually isn't the partners. It's how the program was built.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Why your affiliate program isn't driving revenue (and how to fix it) | Tilth",
-      "description": "Most affiliate programs look busy and contribute almost nothing. Five reasons your affiliate channel isn't driving revenue — and how to rebuild it around results.",
+      "description": "Most affiliate programs look busy and contribute almost nothing. Seven reasons your affiliate channel isn't driving revenue — and how to rebuild it around results.",
       "canonical": "https://wearetilth.com/insights/affiliate-program-not-converting/",
       "robots": "index, follow",
       "ogTitle": "Why your affiliate program isn't driving revenue (and how to fix it)",
-      "ogDescription": "Five reasons your affiliate channel looks busy but contributes almost nothing — and how to rebuild it around results.",
+      "ogDescription": "Seven reasons your affiliate channel looks busy but contributes almost nothing — and how to rebuild it around results.",
       "ogType": "article",
       "ogImage": "https://wearetilth.com/assets/insight-cards/affiliate-program-not-converting.webp",
       "ogLocale": null,
       "twTitle": "Why your affiliate program isn't driving revenue (and how to fix it)",
-      "twDescription": "Five reasons your affiliate channel looks busy but contributes almost nothing.",
+      "twDescription": "Seven reasons your affiliate channel looks busy but contributes almost nothing.",
       "twImage": "https://wearetilth.com/assets/insight-cards/affiliate-program-not-converting.webp"
 },
     schema: [
@@ -2908,10 +2901,10 @@ export const insightArticles = [
                   {
                         "@type": "BlogPosting",
                         "headline": "Why your affiliate program isn't driving revenue (and how to fix it)",
-                        "description": "Most affiliate programs look busy and contribute almost nothing. Five reasons your affiliate channel isn't driving revenue, and how to rebuild it around results.",
+                        "description": "Most affiliate programs look busy and contribute almost nothing. Seven reasons your affiliate channel isn't driving revenue, and how to rebuild it around results.",
                         "image": "https://wearetilth.com/assets/insight-cards/affiliate-program-not-converting.webp",
                         "datePublished": "2026-06-17",
-                        "dateModified": "2026-11-06",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/affiliate-program-not-converting/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/affiliate-program-not-converting/",
@@ -2926,9 +2919,8 @@ export const insightArticles = [
                         "wordCount": 880,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -2946,7 +2938,7 @@ export const insightArticles = [
     faqHeading: null,
     faq: [
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of Tilth, a foundation-first marketing agency in Bengaluru. She has 10+ years of hands-on growth experience building affiliate programs across 10+ industries — rebuilding dead channels into real revenue. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Affiliate channel busy but not paying off?`, body: `A Foundation Audit will show you which partners are incremental, which are coupon-stacking, and where your payouts are eating margin. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Plenty of partners, plenty of clicks, plenty of dashboard activity — and almost no revenue. If that is your affiliate channel, the problem usually is not the partners. It is how the program was built: who was recruited, what the payout rewards, and whether anyone checks what the channel actually contributes.</p>
@@ -2994,8 +2986,8 @@ export const insightArticles = [
     date: "23 Jun 2026",
     h1: `Marketing agency vs freelancer vs in-house: which is right for your startup?`,
     standfirst: `Every founder hits this fork: hire a marketing agency, bring on a freelancer, or build an in-house team. There's no universal answer — but there is a right answer for where you are right now. Here's an honest comparison, the costs and trade-offs of each, and the one thing that matters more than who you hire.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Marketing Agency vs Freelancer vs In-House: Which Is Right for Your Startup? | Tilth",
       "description": "Marketing agency vs freelancer vs in-house — an honest comparison for early-stage startups in India. Costs, trade-offs, when each makes sense, and what to fix before you hire anyone.",
@@ -3043,7 +3035,7 @@ export const insightArticles = [
                         "description": "An honest comparison of hiring a marketing agency, a freelancer, or building an in-house team for an early-stage startup in India — costs, trade-offs, and when each makes sense.",
                         "image": "https://wearetilth.com/assets/insight-cards/agency-vs-freelancer-vs-inhouse.webp",
                         "datePublished": "2026-06-23",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/agency-vs-freelancer-vs-inhouse/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/agency-vs-freelancer-vs-inhouse/",
@@ -3058,9 +3050,8 @@ export const insightArticles = [
                         "wordCount": 1190,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -3133,7 +3124,7 @@ export const insightArticles = [
       { q: `Can an agency work alongside our in-house team?`,
         a: `<p>Yes. Many agencies, including <a href="/marketing-agency-bengaluru/">Tilth</a>, work alongside in-house teams and freelancers — often starting with a foundation audit so everyone shares an honest picture before deciding who owns what.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, working with startups as a freelancer, an agency partner, and an embedded lead. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Not sure what to hire for yet?`, body: `A Foundation Audit shows you exactly what's working and what's broken — so you hire (agency, freelancer, or in-house) for the real gap, not a guessed one. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>When marketing starts to matter, the hiring question arrives fast — and the wrong call is expensive in both directions. Hire a full in-house team too early and you're paying salaries before you know what works. Lean on a cheap freelancer too long and growth stalls the moment you need more than one skill. This guide compares a <strong>marketing agency vs a freelancer vs an in-house team</strong> for an early-stage startup, so you can match the choice to your stage.</p>
@@ -3200,8 +3191,8 @@ export const insightArticles = [
     date: "17 Jun 2026",
     h1: `How to tell if your ad spend is actually profitable (a 5-minute self-audit)`,
     standfirst: `Busy dashboards are not the same as profit. Here are five checks you can run today to find out whether your ad budget is building the business — or quietly leaking out the bottom.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Is your ad spend actually profitable? A 5-minute self-audit | Tilth",
       "description": "Busy dashboards aren't profit. Five checks to tell whether your ad budget is building the business or quietly leaking — from a foundation-first marketing agency.",
@@ -3249,7 +3240,7 @@ export const insightArticles = [
                         "description": "Busy dashboards aren't profit. Five checks to tell whether your ad budget is building the business or quietly leaking out the bottom.",
                         "image": "https://wearetilth.com/assets/insight-cards/audit-your-ad-spend.webp",
                         "datePublished": "2026-06-17",
-                        "dateModified": "2026-11-06",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/audit-your-ad-spend/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/audit-your-ad-spend/",
@@ -3264,9 +3255,8 @@ export const insightArticles = [
                         "wordCount": 880,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -3284,7 +3274,7 @@ export const insightArticles = [
     faqHeading: null,
     faq: [
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of Tilth, a foundation-first marketing agency in Bengaluru. She has 10+ years of hands-on growth experience across 10+ industries — running paid ads and building affiliate programs, and fixing the same foundational mistakes every time. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Not sure where your spend is leaking?`, body: `That's exactly what the Foundation Audit is for. We'll review your current setup and tell you, honestly, what's broken — before you spend more.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Platform dashboards report revenue. Businesses survive on contribution profit. Those two numbers can point in opposite directions for months, and the gap between them is where most ad budgets quietly stop working. This is the audit that closes it — five questions, in order, before anyone argues about creative.</p>
@@ -3327,9 +3317,9 @@ export const insightArticles = [
     readTime: "8 min read",
     date: "12 Jul 2026",
     h1: `Your startup's first marketing hire: who to hire first`,
-    standfirst: `Founders usually ask "SEO or paid ads person?" That's the wrong first question. Here's how to work out what's actually missing, what the Indian pay market really looks like once you read the sources properly, and how to set the hire up so it doesn't quietly fail.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    standfirst: `Founders usually ask "SEO or paid ads person?" That's the wrong first question. Here's how to work out what's actually missing, how to benchmark compensation in India, and how to set the hire up so it doesn't quietly fail.`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Your Startup's First Marketing Hire: Who to Hire First (2026 Guide) | Tilth",
       "description": "Your startup's first marketing hire shouldn't be a specialist. How to diagnose what's actually missing, what Indian salary sources really say, and how to set the hire up to succeed.",
@@ -3377,7 +3367,7 @@ export const insightArticles = [
                         "description": "Your startup's first marketing hire shouldn't be a specialist. How to diagnose what is actually missing, what Indian salary sources really say, and how to set the hire up to succeed.",
                         "image": "https://wearetilth.com/assets/insight-cards/first-marketing-hire-startup.webp",
                         "datePublished": "2026-07-12",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/first-marketing-hire-startup/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/first-marketing-hire-startup/",
@@ -3392,9 +3382,8 @@ export const insightArticles = [
                         "wordCount": 1620,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -3461,13 +3450,13 @@ export const insightArticles = [
       { q: `Should a startup's first marketing hire be a generalist or a specialist?`,
         a: `<p>A generalist, for the first hire specifically. Specialists earn more and go deeper on one channel, but a small startup doesn't yet have enough volume in any single channel to justify one. Bring in specialists once the generalist has proven which channels work.</p>` },
       { q: `What should a startup pay its first marketing hire in India?`,
-        a: `<p>Published figures disagree widely, and most describe a growth marketing <em>manager</em> at a funded company rather than a startup's first generalist. Salary-platform models put the average base above ₹20 lakh; job-posting aggregators run lower. Benchmark against live postings for your city and stage rather than any single average — and budget total employer cost, not headline CTC.</p>` },
+        a: `<p>Published figures disagree widely, and most describe a growth marketing <em>manager</em> at a funded company rather than a startup's first generalist. Compare like-for-like roles and check whether figures represent base salary, total compensation or employer costs. Benchmark against live postings for your city and stage rather than any single average — and budget total employer cost, not headline CTC.</p>` },
       { q: `When should a startup make its first marketing hire?`,
-        a: `<p>Once you have product-market fit signal and a repeatable sales motion — often somewhere between early traction and roughly $500K-$2M ARR — or once a founder can no longer keep up with content, ads, and reporting alone.</p>` },
+        a: `<p>Consider a hire when you have product-market fit signals, a clear repeatable acquisition or sales process, sufficient runway, and enough recurring work to justify the role. The decision depends on workload and economics, not a universal ARR threshold.</p>` },
       { q: `Should you hire an agency instead of a first marketing employee?`,
         a: `<p>They solve different problems. An agency brings breadth and specialist skill from day one but needs someone in-house to own strategy. Many startups do both: a generalist hire who owns the roadmap, supported by an agency or freelancers for execution.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Give your first marketing hire a clean foundation`, body: `A Foundation Audit checks your tracking, attribution, and targeting before you bring someone on — so their first month is spent testing channels, not debugging broken data. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Most founders make the same mistake with their first marketing hire: they hire for the channel they're most worried about. Losing on SEO, so they hire an SEO person. Paid ads feel expensive, so they hire a media buyer. Six months later, half the marketing function has no owner and the specialist they hired is stuck waiting on tracking, content, and strategy that nobody else is doing. Your <strong>startup's first marketing hire</strong> needs to be built for a stage where almost nothing exists yet — not for a single channel.</p>
@@ -3501,14 +3490,14 @@ export const insightArticles = [
     </ul>
 
     <h2>What to pay — and why the published numbers disagree</h2>
-    <p>We used to print a salary table here. Checking the current sources made it look more confident than the evidence behind it: there's no authoritative salary survey for this role in India, the public figures disagree materially, and most describe a growth marketing <em>manager</em> at a funded company rather than a startup's first generalist. What you're really choosing between is source types:</p>
+    <p>We do not have a representative salary survey specifically for a startup's first marketing hire in India. Published estimates may describe a growth marketing <em>manager</em> at an established employer rather than a startup generalist. Compare the underlying source types:</p>
 
     <div data-tbl><table class="price-table">
       <thead>
         <tr><th>Source type</th><th>What it actually tells you</th></tr>
       </thead>
       <tbody>
-        <tr><td data-th="Source type">Salary-platform model estimates</td><td data-th="What it actually tells you">Modelled from broad datasets. Currently put average base pay above ₹20 lakh — but for a manager at an established employer, not your first hire.</td></tr>
+        <tr><td data-th="Source type">Salary-platform model estimates</td><td data-th="What it actually tells you">Modelled from broad datasets; compare the role, seniority, city, sample and date before using any figure.</td></tr>
         <tr><td data-th="Source type">Crowd-sourced profile averages</td><td data-th="What it actually tells you">Self-reported, often from tiny samples. Directionally interesting, statistically thin.</td></tr>
         <tr><td data-th="Source type">Job-posting aggregates</td><td data-th="What it actually tells you">Closest to what's actually being offered now, and usually lower than platform models. The most useful of the four for a startup.</td></tr>
         <tr><td data-th="Source type">Content marketing "salary guides"</td><td data-th="What it actually tells you">Published by firms with an interest in the number. Commentary, not data.</td></tr>
@@ -3542,8 +3531,8 @@ export const insightArticles = [
     date: "17 Jun 2026",
     h1: `GA4 conversion tracking: the setup checklist before you scale ads`,
     standfirst: `If GA4 is reporting the wrong conversions, every decision downstream — which campaign to scale, which to cut — is built on a lie. Here's the checklist to get it right before you spend more.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "GA4 conversion tracking: the setup checklist before you scale ads | Tilth",
       "description": "Most GA4 conversion setups quietly report the wrong numbers — so every ad decision downstream is wrong. A practical checklist to get conversion tracking right before you scale spend.",
@@ -3591,7 +3580,7 @@ export const insightArticles = [
                         "description": "Most GA4 conversion setups quietly report the wrong numbers, so every ad decision downstream is wrong. A practical checklist to get conversion tracking right before you scale spend.",
                         "image": "https://wearetilth.com/assets/insight-cards/ga4-conversion-tracking.webp",
                         "datePublished": "2026-06-17",
-                        "dateModified": "2026-11-06",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/ga4-conversion-tracking/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/ga4-conversion-tracking/",
@@ -3606,9 +3595,8 @@ export const insightArticles = [
                         "wordCount": 880,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -3626,7 +3614,7 @@ export const insightArticles = [
     faqHeading: null,
     faq: [
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of Tilth, a foundation-first marketing agency in Bengaluru. She has 10+ years of hands-on growth experience across 10+ industries — rebuilding tracking and scaling spend against numbers teams can actually trust. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Not sure your tracking is telling the truth?`, body: `A Foundation Audit checks exactly this — your events, your conversions, and whether the number you're scaling on is real. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Most GA4 properties are collecting data. Far fewer are collecting data anyone should make a budget decision on. The gap is rarely the install — it is what got marked as important, what fires twice, and what was never verified before paid media started optimising against it. Work through these in order.</p>
@@ -3662,12 +3650,12 @@ export const insightArticles = [
 
     <h2>8. Understand what consent does to your totals</h2>
     <p>If you ask for analytics consent — and in many markets you must — a share of visitors will decline, and what you can observe about them changes. What happens next depends on how consent mode is implemented and whether the property qualifies for modelling, so this is worth establishing rather than assuming.</p>
-    <p>Under a basic implementation, tags are blocked until someone interacts with the banner and no data is sent for a visitor who declines — not even their consent state. Under an advanced implementation, tags load and send cookieless pings while consent is denied, and full measurement data only once consent is granted. Google documents that the advanced route is what enables modelling, and that blocking tags means you will not get modelled data filling the gaps.</p>
+    <p><a href="https://developers.google.com/tag-platform/security/concepts/consent-mode">Under a basic implementation</a>, tags are blocked until someone interacts with the banner and no data is sent for a visitor who declines — not even their consent state. Under an advanced implementation, tags load and send cookieless pings while consent is denied, and full measurement data only once consent is granted. Google documents that the advanced route is what enables modelling, and that blocking tags means you will not get modelled data filling the gaps.</p>
     <p>Where a property is eligible, GA4 can include modelled users and modelled key events in supported reports — core reports and explorations with event-scoped dimensions — and the data-quality icon tells you when estimated data is included. Eligibility has real conditions: consent mode implemented across the whole site, meaningful volumes of both denied and granted traffic over a rolling period, and the Blended reporting identity selected before modelled data is shown at all. Meeting the published thresholds still does not guarantee it. Modelling is also not applied everywhere — audiences, retention, user-level explorations, predictive metrics and BigQuery export are outside it.</p>
     <p>So treat consent state and modelling eligibility as part of reconciliation rather than assuming the shortfall equals your opt-out rate. Google publishes no figure for the size of that gap, and the honest position is that it depends on your implementation. Your order system remains the truth for revenue either way, and a period measured under different consent or modelling conditions is not directly comparable with this one.</p>
 
     <h2>9. Import to Google Ads deliberately</h2>
-    <p>You can create a Google Ads conversion from a GA4 key event. Import one — the revenue event — and be aware that Google Ads conversions do not appear in standard GA4 reports, so the two interfaces are not meant to tie out line for line. Importing several overlapping events is how bidding ends up optimising toward the same customer counted three ways.</p>
+    <p><a href="https://support.google.com/analytics/answer/14710559">You can create a Google Ads conversion from a GA4 key event</a>. Import one — the revenue event — and be aware that Google Ads conversions do not appear in standard GA4 reports, so the two interfaces are not meant to tie out line for line. Importing several overlapping events is how bidding ends up optimising toward the same customer counted three ways.</p>
 
     <h2>What must be true before you scale paid media</h2>
     <p>One revenue event, marked as a key event, carrying value, currency and a transaction ID. Count reconciled against the backend within a tolerance you have written down. Cross-domain configured and verified if the journey crosses domains. Payment processors excluded from referrals. The event confirmed firing once in DebugView. One conversion imported to Google Ads. If any of those is missing, extra budget buys noise at scale.</p>
@@ -3680,8 +3668,8 @@ export const insightArticles = [
     date: "7 Jun 2026",
     h1: `How much should you spend on Google Ads in India to start?`,
     standfirst: `"What's the minimum budget?" is the question every founder asks, and it's the wrong first one. Google publishes no minimum. Here's how to work a starting budget out of your own margin, your own cost-per-click and the number of conversions you need before the result means anything.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "How Much Should You Spend on Google Ads in India to Start? | Tilth",
       "description": "How to work out a starting Google Ads budget in India from your own numbers — target CAC, cost-per-click, conversion rate and the data you need before judging a test. No made-up minimums.",
@@ -3729,7 +3717,7 @@ export const insightArticles = [
                         "description": "How to work out a starting Google Ads budget in India from your own numbers - target CAC, cost-per-click, conversion rate and the data you need before judging a test.",
                         "image": "https://wearetilth.com/assets/insight-cards/google-ads-budget-india-startups.webp",
                         "datePublished": "2026-06-07",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/google-ads-budget-india-startups/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/google-ads-budget-india-startups/",
@@ -3744,9 +3732,8 @@ export const insightArticles = [
                         "wordCount": 1560,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -3819,25 +3806,25 @@ export const insightArticles = [
       { q: `How do I know if my budget is too small?`,
         a: `<p>Divide the monthly budget by your expected cost per conversion. If the answer is in low single digits, no amount of skill produces a decision inside a month. Narrow the targeting until cost per conversion falls, extend the runway, or wait.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Get a Google Ads budget based on your numbers, not a guess`, body: `A Foundation Audit checks your tracking and works a realistic starting budget out of your own margin and category — so your first rupee of ad spend actually tells you something.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>"How much should I spend on Google Ads?" is usually the first question a founder asks before running paid ads in India. The uncomfortable answer is that nobody can give you a number without your numbers — and that what you're really looking for isn't a minimum spend, it's the point at which spend starts producing a decision. This guide walks through how to work a starting <strong>Google Ads budget for a startup in India</strong> out of your own margin and your own cost-per-click.</p>
 
     <h2>Google doesn't publish a minimum</h2>
-    <p>Worth saying plainly, because a lot of advice implies otherwise: Google Ads has no stated minimum campaign budget. What you set is an <strong>average daily budget</strong>, and Google's own documentation is specific about how it's spent. Daily spend varies — Google leans into days where clicks and conversions are likelier — but the variance is capped: for most campaigns you won't pay more than twice your average daily budget on any single day, or more than 30.4 times it in a month. The 30.4 isn't arbitrary; it's 365 divided by 12. So your monthly exposure is knowable before you launch.</p>
+    <p>Worth saying plainly, because a lot of advice implies otherwise: Google Ads has no stated minimum campaign budget. What you set is an <strong>average daily budget</strong>, and <a href="https://support.google.com/google-ads/answer/6385083">Google's own documentation is specific about how it's spent</a>. Daily spend varies — Google leans into days where clicks and conversions are likelier — but the variance is capped: for most campaigns you won't pay more than twice your average daily budget on any single day, or more than 30.4 times it in a month. The 30.4 isn't arbitrary; it's 365 divided by 12. So your monthly exposure is knowable before you launch.</p>
 
     <h2>Work out the ceiling before the floor</h2>
     <p>The first number isn't what you can spend. It's the most you can afford to pay for one customer, and it comes out of <strong>gross margin, not revenue</strong>. A ₹4,000 order at 25% margin leaves ₹1,000 of contribution; pay ₹1,200 to acquire it and you've bought a loss at scale. For a considered purchase, run the arithmetic one step further back — average deal value, times margin, times the rate at which leads become customers. Paying lead-level prices against customer-level expectations is the most common way a budget looks fine for two months and then doesn't.</p>
 
     <h2>Then the two numbers that set the floor</h2>
     <h3>Expected cost-per-click</h3>
-    <p>Keyword Planner is the place to look, though Google requires billing information to be entered before basic features like keyword ideas are available. Don't hunt for a single "CPC" figure; that isn't what it gives you. The relevant columns are <strong>Top of page bid (low range)</strong> and <strong>(high range)</strong> — Google describes them as approximations of the 20th and 80th percentile of bids over the last 30 days — and the forecast view separately estimates Clicks, Cost, Impressions, CTR and Avg. CPC for a given bid. Treat all of it as an order of magnitude: Google says forecasts rest on roughly a week of data, that new advertisers get all-advertiser averages, and that accuracy drops for small geographies, which describes most first campaigns in India rather precisely.</p>
+    <p>Keyword Planner is the place to look, though Google requires billing information to be entered before basic features like keyword ideas are available. Don't hunt for a single "CPC" figure; that isn't what it gives you. The relevant columns are <strong>Top of page bid (low range)</strong> and <strong>(high range)</strong> — <a href="https://support.google.com/google-ads/answer/3022575">Google describes them as approximations</a> of the 20th and 80th percentile of bids over the last 30 days — and the forecast view separately estimates Clicks, Cost, Impressions, CTR and Avg. CPC for a given bid. Treat all of it as an order of magnitude: Google says forecasts rest on roughly a week of data, that new advertisers get all-advertiser averages, and that accuracy drops for small geographies, which describes most first campaigns in India rather precisely.</p>
     <h3>Expected conversion rate</h3>
     <p>This is where budget plans quietly fail, because the rate gets assumed rather than estimated. If you have organic or referral traffic to the same page, use that rate and discount it — paid traffic from a broad query is rarely as qualified as someone who came looking. If you have no data, say so in the plan and treat the first weeks as the exercise that produces the number.</p>
 
     <h2>How much evidence before the result means anything</h2>
-    <p>Google publishes a figure here, and it's worth quoting precisely. To evaluate Smart Bidding results accurately, Google Ads recommends measuring performance over longer periods containing <strong>at least 30 conversions</strong> — a month or more — and at least 50 for Target ROAS. (Google also notes that from June 2026 the strategies formerly called "Maximize conversions with a Target CPA" and "Maximize conversion value with a Target ROAS" are simply <strong>Target CPA</strong> and <strong>Target ROAS</strong>.)</p>
+    <p>Google publishes a figure here, and it's worth quoting precisely. To evaluate Smart Bidding results accurately, <a href="https://support.google.com/google-ads/answer/7065882">Google Ads recommends measuring performance over longer periods</a> containing <strong>at least 30 conversions</strong> — a month or more — and at least 50 for Target ROAS. (Google also notes that from June 2026 the strategies formerly called "Maximize conversions with a Target CPA" and "Maximize conversion value with a Target ROAS" are simply <strong>Target CPA</strong> and <strong>Target ROAS</strong>.)</p>
     <p>That is a platform benchmark for judging a bidding strategy — not a statistical rule, and not automatically your decision threshold. Google doesn't present it as a significance test, and it notes that data recommendations vary by campaign type. It's also a different question from eligibility: Target CPA can be switched on with no conversion history at all, while Target ROAS carries its own per-campaign-type requirements, which for Search and Shopping are at least 15 conversions in the past 30 days. Being allowed to use a strategy and having enough data to judge it are not the same test.</p>
     <p>Your own threshold depends on what you're testing and what one conversion is worth. If you sell a large contract, a handful of enquiries with qualification and pipeline data attached can be more informative than thirty form fills, because the evidence lives downstream of the ad account. A high-volume ecommerce campaign may pass thirty in a week and still want considerably more before changing anything — especially when the real question is creative or landing page rather than bidding. Decide in advance what would change your mind and what you'd need to see to believe it, then check whether the budget can buy that.</p>
 
@@ -3884,8 +3871,8 @@ export const insightArticles = [
     date: "2 Jun 2026",
     h1: `Google Ads vs Meta Ads: which should a startup start with?`,
     standfirst: `You have a limited budget and can't run both channels well on day one. Here's the real difference between Google Ads and Meta Ads — capturing demand versus creating it — and a conditional way to decide which one earns your first rupee.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Google Ads vs Meta Ads: Which Should a Startup Start With? | Tilth",
       "description": "Google Ads vs Meta Ads for startups: capturing existing demand versus creating it, the ten factors that actually decide which to start with, and why splitting a small budget usually fails.",
@@ -3933,7 +3920,7 @@ export const insightArticles = [
                         "description": "Google Ads vs Meta Ads for startups: capturing existing demand versus creating it, the factors that actually decide which to start with, and why splitting a small budget usually fails.",
                         "image": "https://wearetilth.com/assets/insight-cards/google-ads-vs-meta-ads-startup.webp",
                         "datePublished": "2026-06-02",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/google-ads-vs-meta-ads-startup/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/google-ads-vs-meta-ads-startup/",
@@ -3948,9 +3935,8 @@ export const insightArticles = [
                         "wordCount": 1360,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -4023,7 +4009,7 @@ export const insightArticles = [
       { q: `Do I need different tracking for each platform?`,
         a: `<p>Yes. Google Ads conversion tracking and the Meta pixel plus Conversions API are configured separately, and GA4 is an independent reference rather than the feed for either. Expect the three to disagree; what matters is that each is set up correctly and you know which one you're deciding with.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Not sure which platform fits your business?`, body: `A Foundation Audit looks at your category, buyer behaviour, and current tracking to recommend a starting channel — and confirms your numbers will be trustworthy once you spend.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>"Should we start with Google or Meta?" comes up in nearly every first conversation we have with a founder. It's a fair question, and the honest answer is that it depends mostly on whether people are already searching for what you sell — and after that, on which platform your business is actually ready to feed. This guide sets out <strong>Google Ads vs Meta Ads for startups</strong> as a conditional decision rather than a verdict, because anyone telling you one of them always comes first is selling you their own skill set.</p>
@@ -4062,7 +4048,7 @@ export const insightArticles = [
     <p>This factor decides the outcome more often than any other and almost never gets discussed before launch. On Search, your ad is text against a known query and a campaign can run for weeks on the same assets. On Meta, <a href="/insights/paid-social-creative-testing-framework/">creative fatigue is the normal state of affairs</a>: performance decays, and new creative is how you recover it. If nobody on your team can produce new concepts every few weeks, Meta will look like a platform problem when it's a production problem. Be honest about that capacity before choosing. Matching channel choice to what a team can actually sustain is most of what sensible <a href="/services/performance-marketing/">performance marketing</a> planning involves.</p>
 
     <h2>Why splitting a small budget usually fails</h2>
-    <p>A mature programme runs both: search to capture demand, Meta to build and re-engage the audiences that create it. But the maths of starting with both is unkind. Splitting a constrained test budget across two platforms often leaves neither with enough volume to answer the question you launched it to answer. Google does recommend at least 30 conversions when evaluating Smart Bidding performance, but that's a platform benchmark for judging a bidding strategy, not a universal campaign minimum — work out the evidence your own objective, sales cycle and conversion value actually require, then check whether half the budget can buy it. Usually it can't, and you've paid for two shrugs instead of one answer. Proving one channel cleanly, then funding the second properly, gets you to a two-channel programme faster than starting there.</p>
+    <p>A mature programme runs both: search to capture demand, Meta to build and re-engage the audiences that create it. But the maths of starting with both is unkind. Splitting a constrained test budget across two platforms often leaves neither with enough volume to answer the question you launched it to answer. <a href="https://support.google.com/google-ads/answer/7065882">Google does recommend at least 30 conversions</a> when evaluating Smart Bidding performance, but that's a platform benchmark for judging a bidding strategy, not a universal campaign minimum — work out the evidence your own objective, sales cycle and conversion value actually require, then check whether half the budget can buy it. Usually it can't, and you've paid for two shrugs instead of one answer. Proving one channel cleanly, then funding the second properly, gets you to a two-channel programme faster than starting there.</p>
 
     <h2>The tracking prerequisite for either platform</h2>
     <p>Whichever you pick, the platform's own reporting is an interested party, not a source of truth. The two are measured separately: Google Ads has its own conversion tracking, Meta has the pixel plus the Conversions API, and each is configured in its own place. GA4 sits alongside as an independent reference, counting differently again. Expect the three to disagree — that's normal, not in itself a fault — but know which number you're deciding with and be able to explain the gap. Getting that architecture right before spend scales is what <a href="/services/growth-strategy-measurement/">measurement work</a> is for; running the channel well afterwards is <a href="/services/paid-media/">paid media</a>. Before committing budget to either, run a quick <a href="/insights/audit-your-ad-spend/">ad spend self-audit</a>.</p>`
@@ -4073,16 +4059,16 @@ export const insightArticles = [
     readTime: "8 min read",
     date: "23 Jun 2026",
     h1: `How much does a digital marketing agency cost in India?`,
-    standfirst: `It's the first question every founder asks and the hardest to get a straight answer to. Here's an honest breakdown of what a digital marketing agency costs in India — the ranges you'll actually be quoted, why no authoritative source for them exists, what separates fee from ad spend, and the questions that make two quotes comparable.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    standfirst: `It's the first question every founder asks and the hardest to get a straight answer to. Here's an honest breakdown of what a digital marketing agency costs in India — illustrative budgeting scenarios, why scope matters, what separates fee from ad spend, and the questions that make two quotes comparable.`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "How Much Does a Digital Marketing Agency Cost in India? (2026 Guide) | Tilth",
-      "description": "What a digital marketing agency costs in India: the retainer ranges you'll be quoted, why no authoritative pricing source exists, fee versus ad spend, pricing models, and what really drives the number.",
+      "description": "What a digital marketing agency costs in India: illustrative retainer budgets, why scope matters, fee versus ad spend, pricing models, and what really drives the number.",
       "canonical": "https://wearetilth.com/insights/marketing-agency-cost-india/",
       "robots": "index, follow",
       "ogTitle": "How much does a digital marketing agency cost in India? (2026 guide)",
-      "ogDescription": "The retainer ranges you'll actually be quoted, why no authoritative source exists, fee versus ad spend, and what really drives the number.",
+      "ogDescription": "Illustrative retainer budgets, why scope matters, fee versus ad spend, and what really drives the number.",
       "ogType": "article",
       "ogImage": "https://wearetilth.com/assets/insight-cards/marketing-agency-cost-india.webp",
       "ogLocale": null,
@@ -4120,10 +4106,10 @@ export const insightArticles = [
                   {
                         "@type": "BlogPosting",
                         "headline": "How much does a digital marketing agency cost in India? (2026 guide)",
-                        "description": "What a digital marketing agency costs in India: the retainer ranges you will be quoted, why no authoritative pricing source exists, fee versus ad spend, pricing models, and what really drives the number.",
+                        "description": "What a digital marketing agency costs in India: illustrative retainer budgets, why scope matters, fee versus ad spend, pricing models, and what really drives the number.",
                         "image": "https://wearetilth.com/assets/insight-cards/marketing-agency-cost-india.webp",
                         "datePublished": "2026-06-23",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/marketing-agency-cost-india/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/marketing-agency-cost-india/",
@@ -4138,9 +4124,8 @@ export const insightArticles = [
                         "wordCount": 1670,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -4192,7 +4177,7 @@ export const insightArticles = [
                                     "name": "How much should a small business or startup budget for marketing in India?",
                                     "acceptedAnswer": {
                                           "@type": "Answer",
-                                          "text": "Work from what the business can sustain for several months rather than a published range, split it explicitly into agency fee and media budget, and make sure both can run long enough to evaluate the objective you actually agreed. Where that objective is bidding performance, Google's 30-conversion guidance (50 for Target ROAS) is one useful signal. For low-volume or long-cycle businesses, whether those conversions became qualified pipeline and revenue usually matters more than reaching any particular count."
+                                          "text": "Work from what the business can sustain for several months rather than a published range, split it explicitly into agency fee and media budget, and make sure both can run long enough to evaluate the objective you actually agreed. Where that objective is bidding performance, <a href=\"https://support.google.com/google-ads/answer/7065882\">Google's 30-conversion guidance</a> (50 for Target ROAS) is one useful signal. For low-volume or long-cycle businesses, whether those conversions became qualified pipeline and revenue usually matters more than reaching any particular count."
                                     }
                               },
                               {
@@ -4211,7 +4196,7 @@ export const insightArticles = [
     faqHeading: `Marketing agency cost in India — FAQs`,
     faq: [
       { q: `How much does a digital marketing agency cost in India per month?`,
-        a: `<p>Published figures cluster around ₹25,000–₹2,50,000 a month, with small businesses quoted at the lower end and multi-channel programmes above it. Treat that as the range you're likely to be <em>quoted</em>, not an established fact — there's no independent survey of Indian agency pricing, and nearly every public figure is published by an agency. The fee is normally separate from ad spend.</p>` },
+        a: `<p>There is no single verified market rate in this guide. Our illustrative monthly fee budgets span ₹15,000 to ₹2,50,000+ for different scopes; they are not market averages or actual quotations. Ask for a written scope and confirm whether media spend is excluded.</p>` },
       { q: `Is ad spend included in the agency fee?`,
         a: `<p>Usually no. You pay a management fee or retainer for strategy and execution, and the ad budget goes directly to Google, Meta or other platforms on top. Always confirm whether a quote includes media spend — and whether tools, creative production and landing pages sit inside or outside the fee.</p>` },
       { q: `Why do agency prices vary so much?`,
@@ -4219,30 +4204,30 @@ export const insightArticles = [
       { q: `Is a cheaper agency a good idea?`,
         a: `<p>Sometimes, if the scope genuinely matches what you need. The risk isn't the price but what gets quietly left out at that price — usually the unglamorous foundation work. You pay less monthly and lose more ad spend to decisions made on numbers you can't trust.</p>` },
       { q: `How much should a small business or startup budget?`,
-        a: `<p>Work from what you can sustain for several months, split explicitly into fee and media budget, and make sure both can run long enough to evaluate the objective you actually agreed. Where that objective is bidding performance, Google's 30-conversion guidance (50 for Target ROAS) is one useful signal. For low-volume or long-cycle businesses, whether those conversions became qualified pipeline and revenue usually matters more than reaching any particular count.</p>` },
+        a: `<p>Work from what you can sustain for several months, split explicitly into fee and media budget, and make sure both can run long enough to evaluate the objective you actually agreed. Where that objective is bidding performance, <a href=\"https://support.google.com/google-ads/answer/7065882\">Google's 30-conversion guidance</a> (50 for Target ROAS) is one useful signal. For low-volume or long-cycle businesses, whether those conversions became qualified pipeline and revenue usually matters more than reaching any particular count.</p>` },
       { q: `How much does Tilth charge?`,
         a: `<p>The first conversation is free, so pricing reflects what actually needs fixing — not a one-size package. If the problem needs deeper diagnosis, we’ll scope a paid <a href="/contact/">Foundation Audit</a> around it. A typical audit takes 1–2 weeks, depending on scope.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Find out what you actually need to spend`, body: `A Foundation Audit shows you what's working, what's leaking, and what's worth paying to fix first — so you scope an agency around reality, not a guess. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Ask five agencies what they charge and you'll get five wildly different numbers — ₹15,000 here, ₹2,00,000 there — for what sounds like the same thing. The confusion is real and it's expensive: brands either overpay for a thin retainer or underpay for a package that quietly does very little. This guide sets out what a <strong>digital marketing agency costs in India</strong>, where those numbers come from, and how to make two quotes actually comparable.</p>
 
     <h2>First, an honest note about the numbers</h2>
-    <p>There is no authoritative source for Indian agency pricing. No industry body publishes a rate survey. Every figure you'll find — including the range below — comes from agencies publishing their own guides, each with a commercial interest in where the number sits. Checking current published sources for this update, they disagreed substantially: retainer floors quoted anywhere from ₹5,000 to ₹25,000, ceilings from ₹2,50,000 to several lakh. So treat any range, ours included, as <strong>what you're likely to be quoted</strong> rather than what things cost. The structural part of this guide — what drives the price, and what to ask — is far more durable than the figures.</p>
+    <p>Agency fees vary with scope, seniority and the work included. We do not have a representative independent survey of Indian agency rates to establish a market average. The examples below are <strong>illustrative budgeting scenarios</strong>, not measured market rates, vendor quotations or Tilth's pricing. The useful comparison is the actual scope, deliverables and exclusions in a written quote.</p>
 
-    <h2>The range you'll actually be quoted</h2>
-    <p>With that caveat in place: across current published Indian sources, monthly retainers cluster roughly between <strong>₹25,000 and ₹2,50,000</strong>, broadly as follows.</p>
+    <h2>Illustrative monthly fee budgets</h2>
+    <p>The following hypothetical budgets show how you might compare differently scoped engagements. They are starting points for a budgeting discussion, not verified market benchmarks.</p>
 
     <div data-tbl><table class="price-table">
       <thead>
-        <tr><th>Type of engagement</th><th>Commonly quoted monthly fee</th></tr>
+        <tr><th>Type of engagement</th><th>Illustrative monthly fee budget</th></tr>
       </thead>
       <tbody>
-        <tr><td data-th="Type of engagement">Freelancer / solo specialist</td><td data-th="Commonly quoted monthly fee">₹15,000 – ₹50,000</td></tr>
-        <tr><td data-th="Type of engagement">Small business / early-stage startup</td><td data-th="Commonly quoted monthly fee">₹25,000 – ₹75,000</td></tr>
-        <tr><td data-th="Type of engagement">Growing brand, multi-channel</td><td data-th="Commonly quoted monthly fee">₹75,000 – ₹1,50,000</td></tr>
-        <tr><td data-th="Type of engagement">Established brand, full programme</td><td data-th="Commonly quoted monthly fee">₹1,50,000 – ₹2,50,000+</td></tr>
+        <tr><td data-th="Type of engagement">Freelancer / solo specialist</td><td data-th="Illustrative monthly fee budget">₹15,000 – ₹50,000</td></tr>
+        <tr><td data-th="Type of engagement">Small business / early-stage startup</td><td data-th="Illustrative monthly fee budget">₹25,000 – ₹75,000</td></tr>
+        <tr><td data-th="Type of engagement">Growing brand, multi-channel</td><td data-th="Illustrative monthly fee budget">₹75,000 – ₹1,50,000</td></tr>
+        <tr><td data-th="Type of engagement">Established brand, full programme</td><td data-th="Illustrative monthly fee budget">₹1,50,000 – ₹2,50,000+</td></tr>
       </tbody>
     </table><p class="price-note">Agency fees only, drawn from current published market sources — market observation, not established fact, and not a Tilth price list. Outliers in both directions are common.</p></div>
 
@@ -4262,7 +4247,7 @@ export const insightArticles = [
     <ul>
       <li><strong>Monthly retainer.</strong> A fixed fee for an agreed scope — most common, easiest to budget for. The risk is scope drift, so the scope document matters more than the number.</li>
       <li><strong>Project-based.</strong> A one-off fee for a defined deliverable: a website, a campaign build, an audit. Good for bounded needs, and for testing a relationship before committing to a retainer.</li>
-      <li><strong>Percentage of media spend.</strong> Published bands in India commonly fall somewhere between roughly 10% and 20%, usually lower as spend rises and almost always with a minimum fee underneath — though sources disagree enough that you should treat the percentage as negotiable, not standard. The structural caution: it pays more when you spend more, which is a weak incentive at exactly the moment you want someone arguing for restraint.</li>
+      <li><strong>Percentage of media spend.</strong> The fee is a negotiated percentage of media spend, sometimes with a minimum fee. For example, at an illustrative 10% of ₹5 lakh in monthly media spend, the management fee would be ₹50,000; this is arithmetic, not a market rate. The structural caution: it pays more when you spend more, which is a weak incentive at exactly the moment you want someone arguing for restraint.</li>
       <li><strong>Performance-linked or hybrid.</strong> A lower base plus a share of results. Attractive in principle, and only as honest as the tracking that measures the result — so the measurement needs to be independent of whoever gets paid on it. Agree the data source before the percentage.</li>
     </ul>
 
@@ -4296,7 +4281,7 @@ export const insightArticles = [
     <p>A very cheap retainer isn't automatically bad; it's automatically narrow. Something was left out to reach that price, and in our experience it's rarely the visible work — the posts, the campaign launches — and almost always the invisible work: tracking, attribution, targeting discipline. You save on the fee and lose a multiple of it on media spent against numbers nobody verified. When founders tell me their marketing "isn't working", the retainer size is rarely the cause; it's that <a href="/insights/ga4-conversion-tracking/">the numbers underneath were never right</a>. Which is why <a href="/services/performance-marketing/">performance marketing</a> that can't show you its own measurement isn't performance marketing.</p>
 
     <h2>How to budget if you're just starting</h2>
-    <p>Rather than anchoring on a published range, work from two things you control. What can the business sustain for several months without flinching — because a relationship cancelled in month two costs the full fee and produces no conclusion. And can the fee and the media budget both run long enough to evaluate whatever you actually agreed to measure? Where that's bidding performance, Google's 30-conversion guidance is one reference point; if you sell few, large deals, whether those conversions became qualified pipeline will tell you more than the count. Either way, if the plan can't fund a fair evaluation of its own objective, the retainer size is the wrong thing to be negotiating. Then, before committing to anyone, get an independent read on whether your tracking and targeting are sound — which is exactly what a <a href="/insights/marketing-foundation-audit/">foundation audit</a> is for.</p>`
+    <p>Rather than anchoring on a published range, work from two things you control. What can the business sustain for several months without flinching — because a relationship cancelled in month two costs the full fee and produces no conclusion. And can the fee and the media budget both run long enough to evaluate whatever you actually agreed to measure? Where that's bidding performance, <a href=\"https://support.google.com/google-ads/answer/7065882\">Google's 30-conversion guidance</a> is one reference point; if you sell few, large deals, whether those conversions became qualified pipeline will tell you more than the count. Either way, if the plan can't fund a fair evaluation of its own objective, the retainer size is the wrong thing to be negotiating. Then, before committing to anyone, get an independent read on whether your tracking and targeting are sound — which is exactly what a <a href="/insights/marketing-foundation-audit/">foundation audit</a> is for.</p>`
   },
   {
     slug: "marketing-agency-for-d2c-brands",
@@ -4305,8 +4290,8 @@ export const insightArticles = [
     date: "27 Jun 2026",
     h1: `How to choose a marketing agency for your D2C brand in India`,
     standfirst: `D2C marketing fails differently from B2B — and most agencies pitch the same generic deck either way. Here's what actually matters when choosing a marketing agency for a D2C brand in India: what to look for, the questions to ask, and the red flags that should make you walk.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "How to Choose a Marketing Agency for Your D2C Brand in India | Tilth",
       "description": "How to choose a marketing agency for a D2C brand in India — what to look for, the questions that matter, and the red flags to avoid. A founder's honest buyer's guide.",
@@ -4354,7 +4339,7 @@ export const insightArticles = [
                         "description": "What to look for when choosing a marketing agency for a D2C brand in India — D2C experience, full-funnel and retention focus, honest tracking, transparent reporting, and the red flags to avoid.",
                         "image": "https://wearetilth.com/assets/insight-cards/marketing-agency-for-d2c-brands.webp",
                         "datePublished": "2026-06-27",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/marketing-agency-for-d2c-brands/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/marketing-agency-for-d2c-brands/",
@@ -4369,9 +4354,8 @@ export const insightArticles = [
                         "wordCount": 1120,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -4436,7 +4420,7 @@ export const insightArticles = [
       { q: `How do I choose a marketing agency for my D2C brand?`,
         a: `<p>Look for genuine D2C experience with similar brands, a full-funnel approach that values retention (not just acquisition), honest tracking and attribution, reporting tied to revenue and margin, and clear answers on who runs your account. Audit your own measurement first so you can judge their claims against reality.</p>` },
       { q: `How much should a D2C marketing agency cost in India?`,
-        a: `<p>Published figures cluster between roughly ₹25,000 and ₹2,50,000 a month in fees, separate from ad spend — but treat that as the range you're likely to be <em>quoted</em> rather than an established market rate, since no independent survey exists. <a href="/insights/marketing-agency-cost-india/">More on pricing here</a>.</p>` },
+        a: `<p>Fees depend on channel scope, creative production, measurement and team seniority. Compare written quotes and separate agency fees from paid-media budgets. Our pricing guide includes illustrative budgets, not a verified market rate. <a href="/insights/marketing-agency-cost-india/">More on pricing here</a>.</p>` },
       { q: `Should a D2C brand hire a specialist or a full-service agency?`,
         a: `<p>Early on, a specialist or small full-funnel agency is usually enough. As you scale across paid, SEO, email, and influencer, an integrated agency or a hybrid setup becomes more efficient. Breadth of need decides it, not agency size.</p>` },
       { q: `What's the most important thing to check before hiring?`,
@@ -4444,7 +4428,7 @@ export const insightArticles = [
       { q: `Does Tilth work with D2C brands?`,
         a: `<p>Yes — <a href="/marketing-agency-bengaluru/">Tilth</a> is a foundation-first agency in Bengaluru working with D2C brands and startups in India and the US. Every engagement starts with a free conversation.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries — building and auditing the marketing engines behind consumer brands. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Choosing a D2C agency? Start with the truth.`, body: `A Foundation Audit gives you an honest read on your tracking, attribution, and channel performance — so you can hire (us or anyone) for the real gap, not a guessed one. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>For a direct-to-consumer brand, marketing isn't a support function — it <em>is</em> the business. You live and die by acquisition cost, repeat purchase rate and contribution margin, so the wrong <strong>marketing agency for your D2C brand</strong> doesn't just waste a retainer; it burns the ad budget that is your growth. Here's the buyer's guide I'd give a founder choosing one in India.</p>
@@ -4492,8 +4476,8 @@ export const insightArticles = [
     date: "18 May 2026",
     h1: `Marketing attribution for small businesses, explained simply`,
     standfirst: `"Attribution" sounds like a word built to confuse founders into hiring someone. It's actually a simple idea: which marketing touchpoint gets the credit when a customer interacted with several before buying? Here's what that means in plain English, why your platforms rarely match exactly, and the one thing attribution can't tell you however good it gets.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Marketing Attribution for Small Businesses, Explained Simply | Tilth",
       "description": "What marketing attribution actually means, the models GA4 and Meta currently offer, why platform numbers often differ, and why attribution can't prove incrementality.",
@@ -4541,7 +4525,7 @@ export const insightArticles = [
                         "description": "What marketing attribution actually means, the models GA4 and Meta currently offer, why platform numbers often differ, and why attribution cannot prove incrementality.",
                         "image": "https://wearetilth.com/assets/insight-cards/marketing-attribution-explained-simply.webp",
                         "datePublished": "2026-05-18",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/marketing-attribution-explained-simply/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/marketing-attribution-explained-simply/",
@@ -4556,9 +4540,8 @@ export const insightArticles = [
                         "wordCount": 1540,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -4631,7 +4614,7 @@ export const insightArticles = [
       { q: `Why does my attribution data look wrong?`,
         a: `<p>Usually it's incomplete or broken conversion tracking feeding it bad data, not the attribution model itself. Verify GA4 events fire correctly across channels first.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Get an honest read on what's actually driving sales`, body: `A Foundation Audit checks whether your tracking captures every channel correctly, so your attribution data reflects reality — not just whichever channel happens to close the sale.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Ask ten founders what "marketing attribution" means and most will give a vague answer involving dashboards and jargon. The actual idea is simple: a customer rarely buys from the very first ad they see. They might see an Instagram post, search your brand name a week later, click a Google ad, and finally buy after an email reminder. <strong>Marketing attribution</strong> is just the method for deciding which of those touchpoints gets credit for the sale — and that choice changes which channels look like they're working.</p>
@@ -4648,7 +4631,7 @@ export const insightArticles = [
     <p>Rather than a fixed rule, it uses patterns in your own conversion data to estimate how much each touchpoint contributed. The most realistic of the common models, provided the data feeding it is accurate.</p>
     <h3>First-click, linear, time-decay, position-based</h3>
     <p>Worth knowing mainly so you don't go hunting for them: Google removed all four from GA4 reporting in November 2023. Plenty of guides still describe them as GA4 options. They aren't.</p>
-    <p>So GA4 offers three: <strong>data-driven attribution</strong>, <strong>paid and organic last click</strong>, and <strong>Google paid channels last click</strong>. <strong>Data-driven is the default</strong> — Google's documentation says that for event-scoped dimensions, Analytics uses the model you select but defaults to data-driven, and you can change that property setting. Lookback defaults to 30 days for acquisition key events and 90 days for everything else.</p>
+    <p>So <a href="https://support.google.com/analytics/answer/10596866">GA4 offers three</a>: <strong>data-driven attribution</strong>, <strong>paid and organic last click</strong>, and <strong>Google paid channels last click</strong>. <strong>Data-driven is the default</strong> — <a href="https://support.google.com/analytics/answer/11080067">Google's documentation says that for event-scoped dimensions</a>, Analytics uses the model you select but defaults to data-driven, and you can change that property setting. Lookback defaults to 30 days for acquisition key events and 90 days for everything else.</p>
     <p>One wrinkle catches people out: that model only governs <strong>event-scoped</strong> traffic dimensions. User-scoped and session-scoped dimensions — "Session source", "First user medium" — always use paid and organic last click, and Google states they're unaffected by changes to the attribution model. So switching the property setting moves some of your numbers and leaves others exactly where they were. Not a bug, but a common source of "our own reports disagree with each other".</p>
     <p>Meta works differently again: <strong>standard</strong>, <strong>incremental</strong> and <strong>custom</strong> models at ad set level, where standard counts clicks within 1 or 7 days, views within 1 day of an impression, and engagements within 1 day.</p>
 
@@ -4685,8 +4668,8 @@ export const insightArticles = [
     date: "22 Jun 2026",
     h1: `What a marketing foundation audit actually checks`,
     standfirst: `Most marketing budgets are scaled on numbers nobody has checked. A marketing foundation audit looks under the spend — at the tracking, attribution, targeting, and partnerships — and tells you honestly what's broken before you put more money behind it. Here's exactly what a marketing audit reviews, and why it comes first.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "What a Marketing Foundation Audit Checks (and Why It's First) | Tilth",
       "description": "A marketing foundation audit checks the tracking, attribution, targeting, and partnerships under your spend — before you scale. Here's exactly what a marketing audit reviews and why it comes first.",
@@ -4734,7 +4717,7 @@ export const insightArticles = [
                         "description": "A marketing foundation audit reviews the tracking, attribution, targeting, channels, and partnerships under your spend before you scale. Here is exactly what a marketing audit checks.",
                         "image": "https://wearetilth.com/assets/insight-cards/marketing-foundation-audit.webp",
                         "datePublished": "2026-06-22",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/marketing-foundation-audit/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/marketing-foundation-audit/",
@@ -4749,9 +4732,8 @@ export const insightArticles = [
                         "wordCount": 1040,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -4824,7 +4806,7 @@ export const insightArticles = [
       { q: `Do I need to change agencies to get an audit?`,
         a: `<p>No. A foundation audit is independent of who runs your channels — many brands use it as a second opinion on an existing agency or in-house team.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries — auditing and rebuilding the foundations under marketing spend. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Start with a conversation`, body: `We'll review your tracking, attribution, targeting, and partnerships, and tell you honestly what's broken and what's worth fixing first. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Ask ten brands what's in their marketing audit and you'll get ten answers — a creative review here, an SEO crawl there, a slide on competitor positioning. Useful, but all of it sits on top of one assumption: that the data underneath is true. A <strong>marketing foundation audit</strong> tests that assumption first. Before anyone debates a headline or a bid, it asks a blunter question — <em>can you actually trust the numbers you're about to spend against?</em></p>
@@ -4861,8 +4843,8 @@ export const insightArticles = [
     date: "23 May 2026",
     h1: `How to measure influencer marketing ROI properly`,
     standfirst: `"It got a lot of engagement" is not an ROI number. Here's how to measure influencer marketing properly — the metrics that actually predict revenue, the tracking setup that has to happen before you brief anyone, and why attributed revenue still isn't the same as incremental revenue.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "How to Measure Influencer Marketing ROI Properly | Tilth",
       "description": "A practical guide to measuring influencer marketing ROI: which metrics predict revenue, how to set up trackable links before you brief anyone, and a simple ROI formula.",
@@ -4910,7 +4892,7 @@ export const insightArticles = [
                         "description": "A practical guide to measuring influencer marketing ROI: which metrics predict revenue, how to set up trackable links before you brief anyone, and a simple ROI formula.",
                         "image": "https://wearetilth.com/assets/insight-cards/measure-influencer-marketing-roi.webp",
                         "datePublished": "2026-05-23",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/measure-influencer-marketing-roi/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/measure-influencer-marketing-roi/",
@@ -4925,9 +4907,8 @@ export const insightArticles = [
                         "wordCount": 1100,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -5000,7 +4981,7 @@ export const insightArticles = [
       { q: `What attribution model should I use?`,
         a: `<p>Last-click alone tends to undercount influencer contribution, since the content often introduces someone who converts later through search or direct. Combine GA4's path and attribution reporting with code and link data, and add a post-purchase "how did you hear about us?" question — for this channel it often beats the analytics.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Set up influencer tracking that actually holds up`, body: `A Foundation Audit checks whether your GA4 and attribution setup can accurately measure influencer, affiliate, and paid campaigns — before your next brief goes out.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Influencer marketing has a measurement problem that other channels mostly solved years ago. A brand can run five campaigns, get glowing engagement reports from each influencer, and still have no idea which ones actually drove revenue. That's not because influencer ROI is unmeasurable — it's because most campaigns are briefed without the tracking in place to measure it. This guide covers how to <strong>measure influencer marketing ROI</strong> properly, starting before the campaign, not after.</p>
@@ -5046,9 +5027,9 @@ export const insightArticles = [
     readTime: "6 min read",
     date: "17 Jun 2026",
     h1: `Meta Ads not converting? A 7-point tracking audit`,
-    standfirst: `When Meta Ads stop converting, the instinct is to change the creative or the audience. Half the time the ads are fine — Meta just can't see the conversions. Before you touch anything else, rule out tracking with these seven checks.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    standfirst: `When Meta Ads stop converting, the instinct is to change the creative or the audience. Sometimes the ads are working but the conversion signal is incomplete. Before you touch anything else, rule out tracking with these seven checks.`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Meta Ads not converting? A 7-point tracking audit | Tilth",
       "description": "Before you blame the creative or the audience, rule out tracking. A 7-point audit of your Meta (Facebook/Instagram) Ads setup — pixel, Conversions API, events, and attribution.",
@@ -5096,7 +5077,7 @@ export const insightArticles = [
                         "description": "Before you blame the creative or the audience, rule out tracking. A 7-point audit of your Meta Ads setup: pixel, Conversions API, events, and attribution.",
                         "image": "https://wearetilth.com/assets/insight-cards/meta-ads-not-converting.webp",
                         "datePublished": "2026-06-17",
-                        "dateModified": "2026-11-06",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/meta-ads-not-converting/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/meta-ads-not-converting/",
@@ -5111,9 +5092,8 @@ export const insightArticles = [
                         "wordCount": 900,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -5131,17 +5111,17 @@ export const insightArticles = [
     faqHeading: null,
     faq: [
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of Tilth, a foundation-first marketing agency in Bengaluru. She has 10+ years of hands-on growth experience running paid ads across 10+ industries — and fixing the tracking that quietly breaks them. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Want a second pair of eyes on your Meta setup?`, body: `The Foundation Audit checks your pixel, CAPI, events, and attribution — so you know whether it's the tracking or the ads before you spend another rupee. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Meta optimises against the conversions you report back to it. If those reports are incomplete, duplicated or pointed at the wrong action, the system cannot find buyers — so it spends the budget on the wrong people, results decay, and it looks like the ads stopped working. Most of the time that is a measurement problem wearing a creative problem's costume. Run the checks in this order.</p>
 
     <h2>1. Is the purchase event firing — with a value?</h2>
-    <p>Use Events Manager or the Pixel Helper to confirm a Purchase event fires on the real confirmation step, carrying <code>value</code> and <code>currency</code>. Meta documents both as required for Purchase, with currency as a three-letter ISO 4217 code, and requires <code>value</code> for any event used with value optimisation.</p>
+    <p>Use Events Manager or the Pixel Helper to confirm a Purchase event fires on the real confirmation step, carrying <code>value</code> and <code>currency</code>. <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/">Meta documents both as required for Purchase</a>, with currency as a three-letter ISO 4217 code, and requires <code>value</code> for any event used with value optimisation.</p>
     <p>Two failures are common. A Purchase event sent without value and currency still records that a purchase happened — it simply cannot tell Meta, or your own reporting, what the order was worth. That weakens revenue reporting and takes value optimisation off the table, because every order looks identical in worth. Separately, an event wired to a button click rather than a completed order counts abandoned checkouts as sales, which inflates performance and teaches the system to find people who click buttons.</p>
 
     <h2>2. Is the Conversions API running alongside the pixel?</h2>
-    <p>Browser-side collection is fragile for ordinary technical reasons. Meta's documentation points to events the pixel may lose to network connectivity issues or page loading errors, plus events that happen offline or later and that a browser tag was never going to capture at all. The Conversions API sends those server-to-server, and Meta recommends running it <em>alongside</em> the pixel rather than instead of it — a redundant setup — so the goal is both sources, deduplicated, not a choice between them.</p>
+    <p>Browser-side collection is fragile for ordinary technical reasons. <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/">Meta's documentation points to events</a> the pixel may lose to network connectivity issues or page loading errors, plus events that happen offline or later and that a browser tag was never going to capture at all. The Conversions API sends those server-to-server, and Meta recommends running it <em>alongside</em> the pixel rather than instead of it — a redundant setup — so the goal is both sources, deduplicated, not a choice between them.</p>
     <p>One thing it is not: a way around someone's privacy choice. <a href="/insights/server-side-tracking-worth-it/">Server-side collection</a> is still your collection, and it remains subject to whatever consent and data-use obligations apply to you — Meta documents data processing options such as Limited Data Use for exactly that reason, and expects the advertiser to get this right rather than treating the server path as unrestricted. Use the Conversions API to stop losing events you are entitled to measure, not to re-collect events from people who declined.</p>
 
     <h2>3. Are the two sources actually deduplicated?</h2>
@@ -5178,8 +5158,8 @@ export const insightArticles = [
     date: "23 Jun 2026",
     h1: `12 questions to ask before hiring a marketing agency`,
     standfirst: `The pitch always sounds good. The questions below are how you find out what's underneath it — on strategy, reporting, team, and terms. For each one, here's the answer you want to hear, and the red flag that should make you pause.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "12 Questions to Ask Before Hiring a Marketing Agency (+ Red-Flag Answers) | Tilth",
       "description": "The 12 questions to ask before hiring a marketing agency — on strategy, reporting, team, and terms — plus the red-flag answers that tell you to walk away. A founder's checklist.",
@@ -5227,7 +5207,7 @@ export const insightArticles = [
                         "description": "The 12 questions to ask before hiring a marketing agency — strategy, reporting, team, and terms — plus the red-flag answers that tell you to walk away.",
                         "image": "https://wearetilth.com/assets/insight-cards/questions-before-hiring-marketing-agency.webp",
                         "datePublished": "2026-06-23",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/questions-before-hiring-marketing-agency/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/questions-before-hiring-marketing-agency/",
@@ -5242,9 +5222,8 @@ export const insightArticles = [
                         "wordCount": 1080,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -5317,7 +5296,7 @@ export const insightArticles = [
       { q: `How do I check if their results are real?`,
         a: `<p>Ask for results from similar businesses, tied to revenue rather than impressions, and ask how they were tracked. If they can't explain the measurement, treat the result as marketing, not proof.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries — on both sides of the agency pitch. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Want a benchmark before you choose?`, body: `A Foundation Audit gives you an independent, honest read on your current setup — so you can judge any agency's answers against what's actually true. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Choosing a marketing agency is mostly an exercise in seeing past a good deck. Almost every agency presents well; far fewer do the unglamorous foundation work that decides whether your spend is measurable. These are the questions I'd ask before hiring a marketing agency — grouped by what they reveal — with the green-flag answer and the red flag for each.</p>
@@ -5389,8 +5368,8 @@ export const insightArticles = [
     date: "28 May 2026",
     h1: `Why your SEO isn't bringing leads (and how to fix it)`,
     standfirst: `Traffic is climbing in Search Console. Leads aren't. This is one of the most common complaints we hear, and it's almost never "SEO doesn't work" — it's usually one of five specific, fixable problems. Here's how to find which one you have.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Why Your SEO Isn't Bringing Leads (And How to Fix It) | Tilth",
       "description": "Ranking and getting traffic but no leads? The real reasons SEO traffic doesn't convert — intent mismatch, weak CTAs, broken tracking — and how to diagnose and fix each one.",
@@ -5438,7 +5417,7 @@ export const insightArticles = [
                         "description": "Ranking and getting traffic but no leads? The real reasons SEO traffic doesn't convert, and how to diagnose and fix each one.",
                         "image": "https://wearetilth.com/assets/insight-cards/seo-not-bringing-leads.webp",
                         "datePublished": "2026-05-28",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/seo-not-bringing-leads/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/seo-not-bringing-leads/",
@@ -5453,9 +5432,8 @@ export const insightArticles = [
                         "wordCount": 1250,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -5528,7 +5506,7 @@ export const insightArticles = [
       { q: `Should I stop investing in SEO if it's not generating leads yet?`,
         a: `<p>Usually not immediately. Diagnose whether it's intent mismatch, page experience, tracking, or time first — stopping before diagnosing often means quitting right before it would have worked.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Find out exactly where your SEO is leaking leads`, body: `A Foundation Audit checks keyword intent, landing page match, tracking accuracy, and technical health — so you know precisely what to fix first, not just that "something's wrong."`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>"Our organic traffic is up and leads haven't moved" is one of the most common things founders tell us. It feels like proof that SEO doesn't work. In almost every case we've looked at, it isn't — it's one or two specific, diagnosable problems between the traffic and the lead form. Search Console makes it easy to watch a number rise and assume the business is growing, but a visitor who arrived hasn't bought anything. This guide covers why <strong>SEO traffic isn't converting into leads</strong>, and how to work out which cause is yours.</p>
@@ -5583,7 +5561,7 @@ export const insightArticles = [
     <p>A broader <a href="/insights/marketing-foundation-audit/">marketing foundation audit</a> covers these at once, which is usually faster than fixing them one at a time by trial and error. If the underlying problem is that content and commercial intent were never joined up, that's what <a href="/services/seo-ai-search/">SEO and AI search</a> work is for — and if you can't yet trust the lead numbers at all, start with <a href="/services/growth-strategy-measurement/">measurement</a>.</p>
 
     <h2>What about AI results?</h2>
-    <p>Founders increasingly ask whether AI Overviews and AI Mode have taken the clicks. There's a lot of confident noise, so be precise: Google says its generative AI features are "rooted in our core Search ranking and quality systems", that optimising for them "is optimising for the search experience, and thus still SEO", and that they show clickable links. Google doesn't publish a claim that they reduce clicks. Search Console has a generative AI performance report — measure your own rather than arguing from headlines.</p>
+    <p>Founders increasingly ask whether AI Overviews and AI Mode have taken the clicks. There's a lot of confident noise, so be precise: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says its generative AI features</a> are "rooted in our core Search ranking and quality systems", that optimising for them "is optimising for the search experience, and thus still SEO", and that they show clickable links. Google doesn't publish a claim that they reduce clicks. Search Console has a generative AI performance report — measure your own rather than arguing from headlines.</p>
 
     <h2>On timing</h2>
     <p>Google doesn't publish how long SEO takes to produce leads, and anyone quoting a precise figure is guessing. What it does say is narrower and more useful: some changes take effect within hours, others several months; wait a few weeks before judging whether one helped; and not every change produces a noticeable effect. It also states plainly that nobody can guarantee a number-one ranking. Give real changes weeks rather than days — but months of traffic that converts nothing isn't a patience problem.</p>`
@@ -5595,8 +5573,8 @@ export const insightArticles = [
     date: "12 Jun 2026",
     h1: `How to set up conversion tracking on Shopify (GA4 + Meta Pixel)`,
     standfirst: `Most Shopify stores have "tracking installed" and still can't trust the numbers. Here's how GA4, the Meta pixel and the Conversions API are actually supposed to be set up on Shopify today — including the theme-code method that stopped working, and how to verify each step.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "How to Set Up Conversion Tracking on Shopify (GA4 + Meta Pixel) | Tilth",
       "description": "A step-by-step guide to GA4, Meta pixel and Conversions API tracking on Shopify using the methods Shopify currently supports — plus how to verify every event before you scale ad spend.",
@@ -5644,7 +5622,7 @@ export const insightArticles = [
                         "description": "A step-by-step guide to GA4, Meta pixel and Conversions API tracking on Shopify using the methods Shopify currently supports, plus how to verify every event before scaling ad spend.",
                         "image": "https://wearetilth.com/assets/insight-cards/shopify-conversion-tracking-ga4-meta-pixel.webp",
                         "datePublished": "2026-06-12",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/shopify-conversion-tracking-ga4-meta-pixel/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/shopify-conversion-tracking-ga4-meta-pixel/",
@@ -5659,9 +5637,8 @@ export const insightArticles = [
                         "wordCount": 1700,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -5726,15 +5703,15 @@ export const insightArticles = [
       { q: `Does Shopify have GA4 tracking built in?`,
         a: `<p>Not by default, but it's a setting rather than a build. Install the Google &amp; YouTube sales channel and connect your GA4 property through it. Shopify says that once GA4 tags are set up, certain ecommerce events are tracked automatically — there's no separate "enhanced ecommerce" switch to hunt for. One catch: Shopify notes Google Analytics can't track events until private mode (password protection) is deactivated.</p>` },
       { q: `Do I need Meta Conversions API if I already have the pixel?`,
-        a: `<p>On Shopify it isn't a separate install. In the Facebook &amp; Instagram channel you pick a customer data-sharing level, and Shopify's documentation says <strong>Enhanced</strong> uses the Conversions API as well as the Meta pixel, while <strong>Maximum</strong> adds Meta's latest advertising technology. Standard is pixel only. Meta recommends running the API alongside the pixel, not instead of it.</p>` },
+        a: `<p>On Shopify, the native Meta channel can send browser and server events together. <a href="https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing">Since 11 November 2026 the three previous sharing levels are no longer selectable</a>. A saved Standard or disabled setting from before that date can prevent server events; check your dataset in Events Manager rather than assuming the API is active.</p>` },
       { q: `Why is my GA4 purchase value different from my actual revenue?`,
         a: `<p>Some difference is normal — GA4 and Shopify count differently, and GA4 depends on a tag firing in a browser. Large or growing gaps usually have a specific cause: a purchase event firing more than once, inconsistent tax/shipping, a currency mismatch, or duplicate tracking left in theme code. Each is checkable in DebugView.</p>` },
       { q: `Do I need a developer to set this up?`,
-        a: `<p>Not for a standard store. Both sales channels are admin settings, and the Conversions API comes with the data-sharing level you choose. A developer becomes worthwhile when you need events the standard integrations don't send — a custom pixel in the Customer events section, or GTM loaded through one.</p>` },
+        a: `<p>Not for a standard store. Both sales channels can be configured in the Shopify admin. Verify whether your Meta channel is sending server events, especially on older installations. A developer becomes worthwhile when you need events the standard integrations don't send — a custom pixel in the Customer events section, or GTM loaded through one.</p>` },
       { q: `How do I know if my Shopify tracking is actually working?`,
         a: `<p>Place one real test order. In GA4 DebugView, confirm exactly one purchase event with the right value, currency and transaction ID. In Meta Events Manager, confirm one Purchase event showing both Browser and Server sources rather than two events. Then reload the confirmation page and check it doesn't fire again.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Get your Shopify tracking checked properly`, body: `A Foundation Audit verifies GA4, the Meta pixel and the Conversions API end to end on your live store — so you know exactly what's measured correctly before you scale spend.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Almost every Shopify store we audit has GA4 and the Meta pixel "installed." Fewer have them installed the way Shopify currently supports. Apps report a green tick, events appear somewhere in a dashboard, and everyone assumes the numbers are right — until platform revenue and Shopify's own reports stop agreeing and nobody can say which one is wrong. This guide covers <strong>Shopify conversion tracking</strong> as it works today: GA4, the Meta pixel, the Conversions API, and the older method that no longer reaches checkout at all.</p>
@@ -5745,13 +5722,13 @@ export const insightArticles = [
       <li><strong>Native sales channels</strong> — the Google &amp; YouTube and Facebook &amp; Instagram channels in your admin. Configuration, not code, and the right default for a standard store.</li>
       <li><strong>App pixels and custom pixels</strong> — Shopify's pixel system, managed in the <strong>Customer events</strong> section. App pixels arrive with an app; custom pixels are added manually by a developer.</li>
       <li><strong>Google Tag Manager</strong> — loaded through a custom pixel, subscribing to Shopify's customer events and pushing them into the data layer. Still runs inside the pixel sandbox.</li>
-      <li><strong>Server-side</strong> — Meta's Conversions API, which on Shopify comes with the data-sharing level you choose rather than a separate build.</li>
+      <li><strong>Server-side</strong> — Meta's Conversions API, available through Shopify's native Meta channel integration; check whether server events actually arrive.</li>
     </ul>
     <p>Shopify runs app and custom pixels in a sandbox: an isolated environment that can't render UI and can't scrape the DOM for things like email addresses or scroll depth. Worth knowing before someone promises you an event the sandbox can't produce.</p>
 
     <h2>The theme-code method that stopped working</h2>
     <p>If someone set your tracking up by pasting snippets into <code>theme.liquid</code> or into checkout customisations, there's a good chance it no longer reaches the part of the funnel that matters. Shopify has deprecated <code>checkout.liquid</code>; additional scripts and script tags on the Thank you and Order status pages were sunset for Shopify Plus stores on <strong>28 August 2025</strong>, and script tags on those pages are being sunset for non-Plus stores on <strong>26 August 2026</strong>. The supported replacement is apps, checkout UI extensions and web pixels.</p>
-    <p>The current architecture is better than what it replaced. Shopify's documentation states that pixels automatically load on the storefront, checkout, Thank you page and Order status page — exactly the coverage hand-pasted theme code could never reliably achieve. The fix for a legacy setup isn't more script; it's moving to the channels and the pixel manager.</p>
+    <p>The current architecture is better than what it replaced. <a href="https://help.shopify.com/en/manual/promoting-marketing/pixels/overview">Shopify's documentation states that pixels automatically load</a> on the storefront, checkout, Thank you page and Order status page — exactly the coverage hand-pasted theme code could never reliably achieve. The fix for a legacy setup isn't more script; it's moving to the channels and the pixel manager.</p>
 
     <blockquote>A pixel that fires on your homepage but not at checkout isn't broken. It's telling you nothing about whether ads convert, confidently.</blockquote>
 
@@ -5765,17 +5742,17 @@ export const insightArticles = [
 
     <h2>Setting up GA4 on Shopify</h2>
     <h3>1. Connect through the Google &amp; YouTube channel</h3>
-    <p>Install the <strong>Google &amp; YouTube</strong> sales channel and connect your GA4 property through it rather than pasting a gtag snippet into theme code. You don't need a Google Merchant Center account to complete GA4 setup — Shopify says so explicitly, which saves a step people often think is mandatory.</p>
+    <p>Install the <strong>Google &amp; YouTube</strong> sales channel and connect your GA4 property through it rather than pasting a gtag snippet into theme code. You don't need a Google Merchant Center account to complete GA4 setup — <a href="https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup">Shopify says so explicitly</a>, which saves a step people often think is mandatory.</p>
     <h3>2. Don't go looking for an "enhanced ecommerce" switch</h3>
-    <p>This is where older guides send people in circles. Shopify's current documentation doesn't use that phrase and doesn't describe a toggle: once your GA4 tags are set up, certain ecommerce events are tracked automatically — product views, add-to-cart, purchase. What <em>will</em> silently block everything is private mode: Shopify notes that Google Analytics can't track events until password protection on your online store is deactivated.</p>
+    <p>This is where older guides send people in circles. <a href="https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup">Shopify's current documentation doesn't use that phrase</a> and doesn't describe a toggle: once your GA4 tags are set up, certain ecommerce events are tracked automatically — product views, add-to-cart, purchase. What <em>will</em> silently block everything is private mode: Shopify notes that Google Analytics can't track events until password protection on your online store is deactivated.</p>
     <h3>3. Verify in DebugView, not Realtime</h3>
     <p>Place a test order and watch GA4's DebugView. Confirm exactly one <code>purchase</code> event, with the correct value, currency and transaction ID. This is the step almost everyone skips, and it's where <a href="/insights/ga4-conversion-tracking/">most GA4 tracking problems</a> actually surface.</p>
 
     <h2>Setting up the Meta pixel and Conversions API</h2>
     <h3>1. Install through the Facebook &amp; Instagram channel</h3>
     <p>Add the <strong>Facebook &amp; Instagram</strong> sales channel (the app is listed as Facebook and Instagram by Meta) and connect your pixel there. If a pixel was previously added to theme code, Shopify is explicit that you must remove it first: leaving both means more than one pixel on the store, "which can result in duplicate or incorrect data in your reports."</p>
-    <h3>2. Choose a data-sharing level — this is where CAPI lives</h3>
-    <p>There's no separate "enable Conversions API" button. In the channel's data-sharing settings you choose <strong>Standard</strong>, <strong>Enhanced</strong> or <strong>Maximum</strong>. Shopify states that Standard collects browsing behaviour via the pixel; <strong>Enhanced</strong> uses the Conversions API as well as the pixel; <strong>Maximum</strong> uses the API, the pixel, and Meta's latest advertising technology. Enhanced and Maximum also send additional customer information such as name, location and email address — which is why the level you pick is a privacy decision, not just a performance setting.</p>
+    <h3>2. Verify customer data sharing and server events</h3>
+    <p>Shopify <a href="https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing">removed the Standard, Enhanced and Maximum choices on 11 November 2026</a>. New connections generally use both the Meta pixel and Conversions API. Existing installations with a saved Standard or disabled sharing choice retain it and do not send server events; reconnecting a dataset does not reset that choice. Shopify documents a channel reinstall as the route to server events for those installations, but assess the impact on your connected catalog and shopping features before making that change. Confirm browser and server activity in Meta Events Manager, and review your privacy and consent requirements first.</p>
     <h3>3. Understand what the server-side send does and doesn't do</h3>
     <p>Meta describes the Conversions API as a connection from your server to the systems that optimise targeting and measure outcomes, and recommends implementing it <em>alongside</em> the pixel. That's the accurate framing. It is not a way around consent and it doesn't change what you're allowed to collect — Shopify's own pixel documentation is blunt that merchants remain responsible for consent requirements. In markets configured to require consent, typically the EEA and UK, Shopify states that web pixels run only when visitors have given the required permissions, and that new pixels require Marketing and Analytics permissions by default.</p>
 
@@ -5808,8 +5785,8 @@ export const insightArticles = [
     date: "28 Jun 2026",
     h1: `Marketing budget for an early-stage startup in India`,
     standfirst: `"What percentage should we spend on marketing?" is the question every founder asks first — and it's the wrong one to start with. Here's how to actually set a marketing budget for an early-stage startup in India: what the budget is really made of, the numbers that should size it, and how to budget without setting fire to your runway.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "Marketing Budget for an Early-Stage Startup in India: How to Set It | Tilth",
       "description": "How to set a marketing budget for an early-stage startup in India — what the budget is actually made of, why margin, CAC and payback beat a flat percentage, and how to split test from scale.",
@@ -5857,7 +5834,7 @@ export const insightArticles = [
                         "description": "How to set a marketing budget for an early-stage startup in India: what the budget is actually made of, why margin, CAC and payback period beat a flat percentage, and how to split test from scale.",
                         "image": "https://wearetilth.com/assets/insight-cards/startup-marketing-budget-india.webp",
                         "datePublished": "2026-06-28",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/startup-marketing-budget-india/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/startup-marketing-budget-india/",
@@ -5872,9 +5849,8 @@ export const insightArticles = [
                         "wordCount": 1250,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -5947,7 +5923,7 @@ export const insightArticles = [
       { q: `How do I set my first marketing budget?`,
         a: `<p>Target customers/month × estimated CAC, plus fees and tools, capped at what you can afford to lose while learning — and fix your tracking before you spend it.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries helping startups spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Not sure your numbers can be trusted yet?`, body: `A Foundation Audit checks whether your tracking and attribution are sound — so the budget you set is measured against reality, not a guess. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>Every early-stage founder wants a clean answer: "spend X% of revenue and you're done." The benchmarks exist, and they're a useful gut-check — but if you set your <strong>marketing budget</strong> off a percentage alone, you'll either starve a channel that was about to work or pour money into one you can't even measure. This is how to set a startup marketing budget that's tied to reality, not a rule of thumb.</p>
@@ -5999,8 +5975,8 @@ export const insightArticles = [
     date: "13 May 2026",
     h1: `What is performance marketing (and how it differs from digital marketing)?`,
     standfirst: `The two terms get used interchangeably, and that mix-up leads to real budgeting mistakes. Here's a plain definition of performance marketing, how it fits inside the wider umbrella of digital marketing, and why the entire approach depends on tracking you can actually trust.`,
-    bylineImg: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth, a marketing agency in Bengaluru" loading="lazy" decoding="async">`,
-    bylineWho: `Anuja Founder, Tilth · 10+ years in performance marketing`,
+    bylineImg: ``,
+    bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
       "title": "What Is Performance Marketing? (And How It Differs from Digital Marketing) | Tilth",
       "description": "What performance marketing actually means, how it differs from digital marketing generally, what counts and what doesn't, and why it lives or dies on tracking.",
@@ -6048,7 +6024,7 @@ export const insightArticles = [
                         "description": "What performance marketing actually means, how it differs from digital marketing generally, what counts and what doesn't, and why it lives or dies on tracking.",
                         "image": "https://wearetilth.com/assets/insight-cards/what-is-performance-marketing.webp",
                         "datePublished": "2026-05-13",
-                        "dateModified": "2026-11-08",
+                        "dateModified": "2026-12-23",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/what-is-performance-marketing/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/what-is-performance-marketing/",
@@ -6063,9 +6039,8 @@ export const insightArticles = [
                         "wordCount": 1280,
                         "author": {
                               "@type": "Person",
-                              "name": "Anuja",
-                              "jobTitle": "Founder",
-                              "url": "https://wearetilth.com/about/"
+                              "name": "Sarvesh Pandey",
+                              "jobTitle": "Co-Founder | Growth & Strategy"
                         },
                         "publisher": {
                               "@type": "Organization",
@@ -6138,7 +6113,7 @@ export const insightArticles = [
       { q: `Why is tracking so important for performance marketing?`,
         a: `<p>Because the whole approach rests on decisions answering to measured outcomes. If the measurement is wrong, the mechanism is broken at the root — a campaign optimising on inaccurate data is chasing numbers that don't reflect reality, confidently.</p>` },
     ],
-    bio: { img: `<img src="/anuja.jpg" alt="Anuja, Founder of Tilth" loading="lazy" decoding="async">`, html: `<strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a>` },
+    bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Make sure your performance marketing is measuring the truth`, body: `A Foundation Audit checks whether your tracking is accurate enough to trust the "performance" in performance marketing — before you scale spend on numbers that might be wrong.`,
       href: "/contact/", label: `Discuss your growth project` },
     bodyHtml: `<p>"We want to focus on performance marketing" and "we want to do digital marketing" get said as if they mean the same thing, and they don't quite. The mix-up matters because it shapes what a founder expects an agency or hire to deliver. Here's a clear, plain-English answer to <strong>what performance marketing actually is</strong> and how it's different from digital marketing generally.</p>
@@ -6192,4 +6167,49 @@ export const insightArticles = [
   },
 ];
 
+// Editorial metadata stays derived from the actual page content. The existing
+// hub taxonomy is authoritative; reading time covers standfirst, main article
+// and visible FAQs, excluding the author bio, navigation and conversion CTA.
+// 230 words/minute is an editorial estimate, not an observed user metric.
+function editorialWords(html) {
+  const plain = String(html).replace(/<[^>]*>/g, " ")
+    .replace(/&(?:#x[0-9a-f]+|#\d+|[a-z][a-z0-9]+);/gi, m => {
+      if (m === "&rsquo;" || m === "&apos;" || m === "&#39;") return "'";
+      return " ";
+    });
+  return (plain.match(/[\p{L}\p{N}]+(?:[’'.,-][\p{L}\p{N}]+)*/gu) || []).length;
+}
+const insightCardsBySlug = new Map(insightHub.cards.map(c => [c.slug, c]));
+const postNodes = [];
+for (const article of insightArticles) {
+  const card = insightCardsBySlug.get(article.slug);
+  if (!card) throw new Error("Missing Insights card: " + article.slug);
+  article.section = card.catLabel.replace(/&amp;/g, "&");
+  const words = editorialWords([article.standfirst, article.bodyHtml,
+    article.faqHeading || "", ...article.faq.flatMap(f => [f.q, f.a])].join(" "));
+  article.readTime = Math.max(1, Math.ceil(words / 230)) + " min read";
+  card.meta = article.readTime + " &middot; " + article.date;
+  const post = article.schema.flatMap(g => g["@graph"] || [g])
+    .find(n => n["@type"] === "BlogPosting");
+  if (!post) throw new Error("Missing BlogPosting schema: " + article.slug);
+  post.author = { "@type": "Person", name: "Sarvesh Pandey", jobTitle: "Co-Founder | Growth & Strategy" };
+  post.articleSection = article.section;
+  post.wordCount = words;
+  postNodes.push(post);
+}
+const blogSchema = insightHub.schema.flatMap(g => g["@graph"] || [g])
+  .find(n => n["@type"] === "Blog");
+if (!blogSchema) throw new Error("Missing Insights Blog schema");
+blogSchema.blogPost = postNodes.map(post => ({
+  "@type": "BlogPosting",
+  headline: post.headline,
+  url: post.url,
+  datePublished: post.datePublished,
+  dateModified: post.dateModified,
+  author: post.author
+}));
+for (const category of insightHub.cats) {
+  category.count = String(category.id === "all" ? insightHub.cards.length :
+    insightHub.cards.filter(c => c.cat === category.id).length);
+}
 export const insightArticleBySlug = new Map(insightArticles.map(a => [a.slug, a]));

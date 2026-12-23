@@ -78,11 +78,11 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
       "description": "A step-by-step guide to GA4, Meta pixel and Conversions API tracking on Shopify using the methods Shopify currently supports, plus how to verify every event before scaling ad spend.",
       "image": "https://wearetilth.com/assets/insight-cards/shopify-conversion-tracking-ga4-meta-pixel.webp",
       "datePublished": "2026-06-12",
-      "dateModified": "2026-11-08",
+      "dateModified": "2026-12-23",
       "inLanguage": "en-IN",
       "url": "https://wearetilth.com/insights/shopify-conversion-tracking-ga4-meta-pixel/",
       "mainEntityOfPage": "https://wearetilth.com/insights/shopify-conversion-tracking-ga4-meta-pixel/",
-      "articleSection": "Tracking",
+      "articleSection": "Tracking & Attribution",
       "keywords": [
         "Shopify conversion tracking",
         "GA4 Shopify setup",
@@ -90,12 +90,11 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
         "Shopify Conversions API",
         "Shopify e-commerce tracking"
       ],
-      "wordCount": 1700,
+      "wordCount": 1695,
       "author": {
         "@type": "Person",
-        "name": "Anuja",
-        "jobTitle": "Founder",
-        "url": "https://wearetilth.com/about/"
+        "name": "Sarvesh Pandey",
+        "jobTitle": "Co-Founder | Growth & Strategy"
       },
       "publisher": {
         "@type": "Organization",
@@ -123,7 +122,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "name": "Do I need Meta Conversions API if I already have the pixel?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On Shopify it isn't a separate install. In the Facebook & Instagram channel you pick a customer data-sharing level, and Shopify's documentation says Enhanced uses the Conversions API as well as the Meta pixel, while Maximum adds Meta's latest advertising technology. Standard is pixel only. Meta recommends running the API alongside the pixel, not instead of it."
+            "text": "On Shopify, the native Meta channel can send browser and server events together. Since 11 November 2026 the three previous sharing levels are no longer selectable. A saved Standard or disabled setting from before that date can prevent server events; check your dataset in Events Manager rather than assuming the API is active."
           }
         },
         {
@@ -139,7 +138,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "name": "Do I need a developer to set this up?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not for a standard store. Both sales channels are admin settings, and the Conversions API comes with the data-sharing level you choose. A developer becomes worthwhile when you need events the standard integrations don't send — a custom pixel in the Customer events section, or GTM loaded through one."
+            "text": "Not for a standard store. Both sales channels can be configured in the Shopify admin. Verify whether your Meta channel is sending server events, especially on older installations. A developer becomes worthwhile when you need events the standard integrations don't send — a custom pixel in the Customer events section, or GTM loaded through one."
           }
         },
         {
@@ -220,12 +219,12 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <article data-article id="article" data-depth-label="SHALLOW">
   <div data-acol>
     <header data-ahead>
-      <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Tracking</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>Tracking</span><span data-dot aria-hidden="true">·</span><span>8 min read</span><span data-dot aria-hidden="true">·</span><span>12 Jun 2026</span></div>
+      <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Tracking &amp; Attribution</span></nav>
+      <div data-postmeta data-meta><span data-pm-sec>Tracking &amp; Attribution</span><span data-dot aria-hidden="true">·</span><span>8 min read</span><span data-dot aria-hidden="true">·</span><span>12 Jun 2026</span></div>
       <h1 data-ah1>How to set up conversion tracking on Shopify (GA4 + Meta Pixel)</h1>
       <p data-standfirst>Most Shopify stores have "tracking installed" and still can't trust the numbers. Here's how GA4, the Meta pixel and the Conversions API are actually supposed to be set up on Shopify today — including the theme-code method that stopped working, and how to verify each step.</p>
       <div data-byline>
-        <div data-who><span>Anuja Founder, Tilth · 10+ years in performance marketing</span></div>
+        <div data-who><span>Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy</span></div>
       </div>
     </header>
     <div data-prose>
@@ -237,13 +236,13 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
       <li><strong>Native sales channels</strong> — the Google &amp; YouTube and Facebook &amp; Instagram channels in your admin. Configuration, not code, and the right default for a standard store.</li>
       <li><strong>App pixels and custom pixels</strong> — Shopify's pixel system, managed in the <strong>Customer events</strong> section. App pixels arrive with an app; custom pixels are added manually by a developer.</li>
       <li><strong>Google Tag Manager</strong> — loaded through a custom pixel, subscribing to Shopify's customer events and pushing them into the data layer. Still runs inside the pixel sandbox.</li>
-      <li><strong>Server-side</strong> — Meta's Conversions API, which on Shopify comes with the data-sharing level you choose rather than a separate build.</li>
+      <li><strong>Server-side</strong> — Meta's Conversions API, available through Shopify's native Meta channel integration; check whether server events actually arrive.</li>
     </ul>
     <p>Shopify runs app and custom pixels in a sandbox: an isolated environment that can't render UI and can't scrape the DOM for things like email addresses or scroll depth. Worth knowing before someone promises you an event the sandbox can't produce.</p>
 
     <h2>The theme-code method that stopped working</h2>
     <p>If someone set your tracking up by pasting snippets into <code>theme.liquid</code> or into checkout customisations, there's a good chance it no longer reaches the part of the funnel that matters. Shopify has deprecated <code>checkout.liquid</code>; additional scripts and script tags on the Thank you and Order status pages were sunset for Shopify Plus stores on <strong>28 August 2025</strong>, and script tags on those pages are being sunset for non-Plus stores on <strong>26 August 2026</strong>. The supported replacement is apps, checkout UI extensions and web pixels.</p>
-    <p>The current architecture is better than what it replaced. Shopify's documentation states that pixels automatically load on the storefront, checkout, Thank you page and Order status page — exactly the coverage hand-pasted theme code could never reliably achieve. The fix for a legacy setup isn't more script; it's moving to the channels and the pixel manager.</p>
+    <p>The current architecture is better than what it replaced. <a href="https://help.shopify.com/en/manual/promoting-marketing/pixels/overview">Shopify's documentation states that pixels automatically load</a> on the storefront, checkout, Thank you page and Order status page — exactly the coverage hand-pasted theme code could never reliably achieve. The fix for a legacy setup isn't more script; it's moving to the channels and the pixel manager.</p>
 
     <blockquote>A pixel that fires on your homepage but not at checkout isn't broken. It's telling you nothing about whether ads convert, confidently.</blockquote>
 
@@ -257,17 +256,17 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <h2>Setting up GA4 on Shopify</h2>
     <h3>1. Connect through the Google &amp; YouTube channel</h3>
-    <p>Install the <strong>Google &amp; YouTube</strong> sales channel and connect your GA4 property through it rather than pasting a gtag snippet into theme code. You don't need a Google Merchant Center account to complete GA4 setup — Shopify says so explicitly, which saves a step people often think is mandatory.</p>
+    <p>Install the <strong>Google &amp; YouTube</strong> sales channel and connect your GA4 property through it rather than pasting a gtag snippet into theme code. You don't need a Google Merchant Center account to complete GA4 setup — <a href="https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup">Shopify says so explicitly</a>, which saves a step people often think is mandatory.</p>
     <h3>2. Don't go looking for an "enhanced ecommerce" switch</h3>
-    <p>This is where older guides send people in circles. Shopify's current documentation doesn't use that phrase and doesn't describe a toggle: once your GA4 tags are set up, certain ecommerce events are tracked automatically — product views, add-to-cart, purchase. What <em>will</em> silently block everything is private mode: Shopify notes that Google Analytics can't track events until password protection on your online store is deactivated.</p>
+    <p>This is where older guides send people in circles. <a href="https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup">Shopify's current documentation doesn't use that phrase</a> and doesn't describe a toggle: once your GA4 tags are set up, certain ecommerce events are tracked automatically — product views, add-to-cart, purchase. What <em>will</em> silently block everything is private mode: Shopify notes that Google Analytics can't track events until password protection on your online store is deactivated.</p>
     <h3>3. Verify in DebugView, not Realtime</h3>
     <p>Place a test order and watch GA4's DebugView. Confirm exactly one <code>purchase</code> event, with the correct value, currency and transaction ID. This is the step almost everyone skips, and it's where <a href="/insights/ga4-conversion-tracking/">most GA4 tracking problems</a> actually surface.</p>
 
     <h2>Setting up the Meta pixel and Conversions API</h2>
     <h3>1. Install through the Facebook &amp; Instagram channel</h3>
     <p>Add the <strong>Facebook &amp; Instagram</strong> sales channel (the app is listed as Facebook and Instagram by Meta) and connect your pixel there. If a pixel was previously added to theme code, Shopify is explicit that you must remove it first: leaving both means more than one pixel on the store, "which can result in duplicate or incorrect data in your reports."</p>
-    <h3>2. Choose a data-sharing level — this is where CAPI lives</h3>
-    <p>There's no separate "enable Conversions API" button. In the channel's data-sharing settings you choose <strong>Standard</strong>, <strong>Enhanced</strong> or <strong>Maximum</strong>. Shopify states that Standard collects browsing behaviour via the pixel; <strong>Enhanced</strong> uses the Conversions API as well as the pixel; <strong>Maximum</strong> uses the API, the pixel, and Meta's latest advertising technology. Enhanced and Maximum also send additional customer information such as name, location and email address — which is why the level you pick is a privacy decision, not just a performance setting.</p>
+    <h3>2. Verify customer data sharing and server events</h3>
+    <p>Shopify <a href="https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing">removed the Standard, Enhanced and Maximum choices on 11 November 2026</a>. New connections generally use both the Meta pixel and Conversions API. Existing installations with a saved Standard or disabled sharing choice retain it and do not send server events; reconnecting a dataset does not reset that choice. Shopify documents a channel reinstall as the route to server events for those installations, but assess the impact on your connected catalog and shopping features before making that change. Confirm browser and server activity in Meta Events Manager, and review your privacy and consent requirements first.</p>
     <h3>3. Understand what the server-side send does and doesn't do</h3>
     <p>Meta describes the Conversions API as a connection from your server to the systems that optimise targeting and measure outcomes, and recommends implementing it <em>alongside</em> the pixel. That's the accurate framing. It is not a way around consent and it doesn't change what you're allowed to collect — Shopify's own pixel documentation is blunt that merchants remain responsible for consent requirements. In markets configured to require consent, typically the EEA and UK, Shopify states that web pixels run only when visitors have given the required permissions, and that new pixels require Marketing and Analytics permissions by default.</p>
 
@@ -301,7 +300,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
         </div>
         <div data-faq-item>
           <h3><button type="button" data-faq-btn id="faq-b1" aria-controls="faq-p1" aria-expanded="false"><span>Do I need Meta Conversions API if I already have the pixel?</span><span data-faq-ic aria-hidden="true">+</span></button></h3>
-          <div data-faq-ans id="faq-p1" role="region" aria-labelledby="faq-b1"><div><p>On Shopify it isn't a separate install. In the Facebook &amp; Instagram channel you pick a customer data-sharing level, and Shopify's documentation says <strong>Enhanced</strong> uses the Conversions API as well as the Meta pixel, while <strong>Maximum</strong> adds Meta's latest advertising technology. Standard is pixel only. Meta recommends running the API alongside the pixel, not instead of it.</p></div></div>
+          <div data-faq-ans id="faq-p1" role="region" aria-labelledby="faq-b1"><div><p>On Shopify, the native Meta channel can send browser and server events together. <a href="https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing">Since 11 November 2026 the three previous sharing levels are no longer selectable</a>. A saved Standard or disabled setting from before that date can prevent server events; check your dataset in Events Manager rather than assuming the API is active.</p></div></div>
         </div>
         <div data-faq-item>
           <h3><button type="button" data-faq-btn id="faq-b2" aria-controls="faq-p2" aria-expanded="false"><span>Why is my GA4 purchase value different from my actual revenue?</span><span data-faq-ic aria-hidden="true">+</span></button></h3>
@@ -309,7 +308,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
         </div>
         <div data-faq-item>
           <h3><button type="button" data-faq-btn id="faq-b3" aria-controls="faq-p3" aria-expanded="false"><span>Do I need a developer to set this up?</span><span data-faq-ic aria-hidden="true">+</span></button></h3>
-          <div data-faq-ans id="faq-p3" role="region" aria-labelledby="faq-b3"><div><p>Not for a standard store. Both sales channels are admin settings, and the Conversions API comes with the data-sharing level you choose. A developer becomes worthwhile when you need events the standard integrations don't send — a custom pixel in the Customer events section, or GTM loaded through one.</p></div></div>
+          <div data-faq-ans id="faq-p3" role="region" aria-labelledby="faq-b3"><div><p>Not for a standard store. Both sales channels can be configured in the Shopify admin. Verify whether your Meta channel is sending server events, especially on older installations. A developer becomes worthwhile when you need events the standard integrations don't send — a custom pixel in the Customer events section, or GTM loaded through one.</p></div></div>
         </div>
         <div data-faq-item>
           <h3><button type="button" data-faq-btn id="faq-b4" aria-controls="faq-p4" aria-expanded="false"><span>How do I know if my Shopify tracking is actually working?</span><span data-faq-ic aria-hidden="true">+</span></button></h3>
@@ -317,7 +316,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
         </div>
       </section>
     <div data-bio data-noportrait>
-      <p><strong>Anuja</strong> is the founder of <a href="/marketing-agency-bengaluru/">Tilth, a foundation-first marketing agency in Bengaluru</a>. She has 10+ years of hands-on growth experience across 10+ industries, helping brands spend on marketing they can actually measure. <a href="/about/">Read her story →</a></p>
+      <p><strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.</p>
     </div>
     <aside data-acta aria-labelledby="acta-h">
       <div data-eyebrow>Next step</div>
