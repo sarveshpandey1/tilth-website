@@ -78,11 +78,11 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
       "description": "Most GA4 conversion setups quietly report the wrong numbers, so every ad decision downstream is wrong. A practical checklist to get conversion tracking right before you scale spend.",
       "image": "https://wearetilth.com/assets/insight-cards/ga4-conversion-tracking.webp",
       "datePublished": "2026-06-17",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-23",
       "inLanguage": "en-IN",
       "url": "https://wearetilth.com/insights/ga4-conversion-tracking/",
       "mainEntityOfPage": "https://wearetilth.com/insights/ga4-conversion-tracking/",
-      "articleSection": "Tracking",
+      "articleSection": "Tracking & Attribution",
       "keywords": [
         "GA4 conversion tracking",
         "GA4 key events",
@@ -90,12 +90,11 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
         "purchase event GA4",
         "conversion tracking"
       ],
-      "wordCount": 880,
+      "wordCount": 1454,
       "author": {
         "@type": "Person",
-        "name": "Anuja",
-        "jobTitle": "Founder",
-        "url": "https://wearetilth.com/about/"
+        "name": "Sarvesh Pandey",
+        "jobTitle": "Co-Founder | Growth & Strategy"
       },
       "publisher": {
         "@type": "Organization",
@@ -175,12 +174,12 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <article data-article id="article" data-depth-label="SHALLOW">
   <div data-acol>
     <header data-ahead>
-      <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Tracking</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>Tracking</span><span data-dot aria-hidden="true">·</span><span>6 min read</span><span data-dot aria-hidden="true">·</span><span>17 Jun 2026</span></div>
+      <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Tracking &amp; Attribution</span></nav>
+      <div data-postmeta data-meta><span data-pm-sec>Tracking &amp; Attribution</span><span data-dot aria-hidden="true">·</span><span>7 min read</span><span data-dot aria-hidden="true">·</span><span>17 Jun 2026</span></div>
       <h1 data-ah1>GA4 conversion tracking: the setup checklist before you scale ads</h1>
       <p data-standfirst>If GA4 is reporting the wrong conversions, every decision downstream — which campaign to scale, which to cut — is built on a lie. Here's the checklist to get it right before you spend more.</p>
       <div data-byline>
-        <div data-who><span>Anuja Founder, Tilth · 10+ years in performance marketing</span></div>
+        <div data-who><span>Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy</span></div>
       </div>
     </header>
     <div data-prose>
@@ -217,19 +216,19 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <h2>8. Understand what consent does to your totals</h2>
     <p>If you ask for analytics consent — and in many markets you must — a share of visitors will decline, and what you can observe about them changes. What happens next depends on how consent mode is implemented and whether the property qualifies for modelling, so this is worth establishing rather than assuming.</p>
-    <p>Under a basic implementation, tags are blocked until someone interacts with the banner and no data is sent for a visitor who declines — not even their consent state. Under an advanced implementation, tags load and send cookieless pings while consent is denied, and full measurement data only once consent is granted. Google documents that the advanced route is what enables modelling, and that blocking tags means you will not get modelled data filling the gaps.</p>
+    <p><a href="https://developers.google.com/tag-platform/security/concepts/consent-mode">Under a basic implementation</a>, tags are blocked until someone interacts with the banner and no data is sent for a visitor who declines — not even their consent state. Under an advanced implementation, tags load and send cookieless pings while consent is denied, and full measurement data only once consent is granted. Google documents that the advanced route is what enables modelling, and that blocking tags means you will not get modelled data filling the gaps.</p>
     <p>Where a property is eligible, GA4 can include modelled users and modelled key events in supported reports — core reports and explorations with event-scoped dimensions — and the data-quality icon tells you when estimated data is included. Eligibility has real conditions: consent mode implemented across the whole site, meaningful volumes of both denied and granted traffic over a rolling period, and the Blended reporting identity selected before modelled data is shown at all. Meeting the published thresholds still does not guarantee it. Modelling is also not applied everywhere — audiences, retention, user-level explorations, predictive metrics and BigQuery export are outside it.</p>
     <p>So treat consent state and modelling eligibility as part of reconciliation rather than assuming the shortfall equals your opt-out rate. Google publishes no figure for the size of that gap, and the honest position is that it depends on your implementation. Your order system remains the truth for revenue either way, and a period measured under different consent or modelling conditions is not directly comparable with this one.</p>
 
     <h2>9. Import to Google Ads deliberately</h2>
-    <p>You can create a Google Ads conversion from a GA4 key event. Import one — the revenue event — and be aware that Google Ads conversions do not appear in standard GA4 reports, so the two interfaces are not meant to tie out line for line. Importing several overlapping events is how bidding ends up optimising toward the same customer counted three ways.</p>
+    <p><a href="https://support.google.com/analytics/answer/14710559">You can create a Google Ads conversion from a GA4 key event</a>. Import one — the revenue event — and be aware that Google Ads conversions do not appear in standard GA4 reports, so the two interfaces are not meant to tie out line for line. Importing several overlapping events is how bidding ends up optimising toward the same customer counted three ways.</p>
 
     <h2>What must be true before you scale paid media</h2>
     <p>One revenue event, marked as a key event, carrying value, currency and a transaction ID. Count reconciled against the backend within a tolerance you have written down. Cross-domain configured and verified if the journey crosses domains. Payment processors excluded from referrals. The event confirmed firing once in DebugView. One conversion imported to Google Ads. If any of those is missing, extra budget buys noise at scale.</p>
     <p>Getting a property to that state is the first half of <a href="/services/growth-strategy-measurement/">growth strategy and measurement</a>, and it is deliberately the work we do before touching <a href="/services/performance-marketing/">performance marketing</a> budgets. If you are chasing this because a channel stopped converting, <a href="/insights/meta-ads-not-converting/">the Meta-side version of the same audit</a> is the companion piece, and <a href="/insights/audit-your-ad-spend/">auditing whether that spend is profitable</a> is the step after both.</p>
     </div>
     <div data-bio data-noportrait>
-      <p><strong>Anuja</strong> is the founder of Tilth, a foundation-first marketing agency in Bengaluru. She has 10+ years of hands-on growth experience across 10+ industries — rebuilding tracking and scaling spend against numbers teams can actually trust. <a href="/about/">Read her story →</a></p>
+      <p><strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.</p>
     </div>
     <aside data-acta aria-labelledby="acta-h">
       <div data-eyebrow>Next step</div>
