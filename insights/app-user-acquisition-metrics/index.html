@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(){try{var t=localStorage.getItem("tilth-theme");if(t==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}})();</script>
+<!-- Google tag (gtag.js) — consent-gated, deferred loader -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+window.__tilthGaId='G-1MJEZ4VK26';
+window.__tilthEnableGa=function(){if(window.__tilthGaStarted)return;window.__tilthGaStarted=true;
+gtag('consent','update',{analytics_storage:'granted'});gtag('js',new Date());gtag('config',window.__tilthGaId);
+var done=false;function load(){if(done)return;done=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+window.__tilthGaId;document.head.appendChild(s);}
+if(document.readyState==='complete'){setTimeout(load,0);}else{addEventListener('load',function(){setTimeout(load,0);});}
+['pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});};
+(function(){var c='unset';try{c=localStorage.getItem('tilth-analytics-consent')||'unset';}catch(e){}
+window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();</script>
+<title>App User Acquisition Metrics: When Cheap Installs Cost More | Tilth</title>
+<meta name="description" content="Learn how to evaluate app user acquisition with activation, retention, paying customers and cohort economics before increasing paid media spend.">
+<link rel="canonical" href="https://wearetilth.com/insights/app-user-acquisition-metrics/">
+
+<meta name="robots" content="index, follow">
+<meta property="og:site_name" content="Tilth">
+<meta name="twitter:site" content="@Anuja_tilth">
+<meta name="theme-color" content="#101310">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:title" content="App user acquisition metrics: when cheap installs cost more">
+<meta property="og:description" content="Learn how to evaluate app user acquisition with activation, retention, paying customers and cohort economics before increasing paid media spend.">
+<meta property="og:url" content="https://wearetilth.com/insights/app-user-acquisition-metrics/">
+<meta property="og:image" content="https://wearetilth.com/assets/insight-cards/app-user-acquisition-metrics.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="App user acquisition metrics: when cheap installs cost more">
+<meta name="twitter:description" content="Learn how to evaluate app user acquisition with activation, retention, paying customers and cohort economics before increasing paid media spend.">
+<meta name="twitter:image" content="https://wearetilth.com/assets/insight-cards/app-user-acquisition-metrics.webp">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/syne-800-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/chivo-variable.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/brand-v3.css">
+<link rel="stylesheet" href="/assets/consent.css">
+<link rel="stylesheet" href="/assets/core-company.css">
+<link rel="stylesheet" href="/assets/insights.css">
+<script type="module" src="/insights-article.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://wearetilth.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://wearetilth.com/insights/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "App user acquisition metrics: when cheap installs cost more",
+          "item": "https://wearetilth.com/insights/app-user-acquisition-metrics/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "App user acquisition metrics: when cheap installs cost more",
+      "description": "Learn how to evaluate app user acquisition with activation, retention, paying customers and cohort economics before increasing paid media spend.",
+      "image": "https://wearetilth.com/assets/insight-cards/app-user-acquisition-metrics.webp",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "inLanguage": "en-IN",
+      "url": "https://wearetilth.com/insights/app-user-acquisition-metrics/",
+      "mainEntityOfPage": "https://wearetilth.com/insights/app-user-acquisition-metrics/",
+      "articleSection": "Tracking & Attribution",
+      "keywords": [
+        "app user acquisition metrics",
+        "cost per activated user",
+        "cost per paying user",
+        "app retention metrics",
+        "app cohort analysis",
+        "cost per install"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Sarvesh Pandey",
+        "jobTitle": "Co-Founder | Growth & Strategy"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tilth",
+        "url": "https://wearetilth.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
+        }
+      },
+      "wordCount": 1506
+    }
+  ]
+}
+</script>
+</head>
+<body class="v3 v3-core v3-ins v3-article">
+<header class="v3-headwrap">
+  <div class="v3-head" data-v3-head>
+    <a href="/" class="v3-brandlink" aria-label="Tilth — home">
+      <img class="v3-logo" data-v3-logo src="/assets/brand/logo-bone.png" alt="Tilth" width="72" height="21">
+    </a>
+    <nav class="v3-navlinks" aria-label="Primary">
+      <a class="v3-navitem" href="/services/">Services</a>
+      <a class="v3-navitem" href="/industries/">Industries</a>
+      <a class="v3-navitem" href="/work/">Work</a>
+      <a class="v3-navitem" href="/approach/">Approach</a>
+      <a class="v3-navitem" href="/insights/" aria-current="true">Insights</a>
+      <a class="v3-navitem" href="/about/">About</a>
+    </nav>
+    <div class="v3-headright">
+      <span class="v3-depth" data-v3-depth aria-hidden="true">SURFACE</span>
+      <button class="v3-themebtn" data-v3-theme type="button" aria-pressed="false" aria-label="Switch between dark and light theme">
+        <span class="v3-theme-dot" aria-hidden="true"></span>
+      </button>
+      <a class="v3-navcta" href="/contact/">Discuss your growth</a>
+      <button class="v3-burger" data-v3-menu-open type="button" aria-expanded="false" aria-controls="v3-menu">MENU</button>
+    </div>
+  </div>
+</header>
+
+<div class="v3-menu" id="v3-menu" data-v3-menu hidden>
+  <div class="v3-menu__top">
+    <img class="v3-logo" data-v3-logo src="/assets/brand/logo-bone.png" alt="Tilth" width="72" height="21">
+    <button class="v3-menu__close" data-v3-menu-close type="button">CLOSE</button>
+  </div>
+  <div class="v3-menu__grid">
+    <nav class="v3-menu__links" aria-label="Menu">
+      <a href="/services/">Services</a>
+      <a href="/industries/">Industries</a>
+      <a href="/work/">Work</a>
+      <a href="/approach/">Approach</a>
+      <a href="/insights/">Insights</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div class="v3-menu__col">
+      <h2>SERVICES</h2>
+      <a href="/services/growth-strategy-measurement/">Growth Strategy &amp; Measurement</a>
+      <a href="/services/performance-marketing/">Performance Marketing</a>
+      <a href="/services/paid-media/">Paid Media</a>
+      <a href="/services/seo-ai-search/">SEO, Content &amp; AI Search</a>
+      <a href="/services/affiliate-partnerships/">Affiliate &amp; Partnership Marketing</a>
+      <a href="/services/website-design-development/">Website Design, Development &amp; CRO</a>
+      <a href="/services/brand-creative/">Brand Strategy &amp; Performance Creative</a>
+      <a href="/services/influencer-pr-events/">Influencer, PR &amp; Events</a>
+    </div>
+    <div class="v3-menu__col">
+      <h2>CONTACT</h2>
+      <a class="is-plain" href="mailto:anuja@wearetilth.com">anuja@wearetilth.com</a>
+      <a class="is-plain" href="tel:+918197303330">+91 81973 03330</a>
+    </div>
+  </div>
+  <a class="v3-menu__cta" href="/contact/">Discuss your growth <span aria-hidden="true">→</span></a>
+</div>
+<main id="main">
+
+<article data-article id="article" data-depth-label="SHALLOW">
+  <div data-acol>
+    <header data-ahead>
+      <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Tracking &amp; Attribution</span></nav>
+      <div data-postmeta data-meta><span data-pm-sec>Tracking &amp; Attribution</span><span data-dot aria-hidden="true">·</span><span>7 min read</span><span data-dot aria-hidden="true">·</span><span>28 Dec 2026</span></div>
+      <h1 data-ah1>App user acquisition metrics: when cheap installs cost more</h1>
+      <p data-standfirst>A campaign that cuts your cost per install can still make each paying customer more expensive. Before increasing an app marketing budget, compare what different groups of acquired users actually do after installing. The campaign that looks best in the advertising dashboard may be the one consuming cash.</p>
+      <div data-byline>
+        <div data-who><span>Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy</span></div>
+      </div>
+    </header>
+    <div data-prose>
+<h2 id="the-install-is-a-useful-signal-not-the-final-outcome">The install is a useful signal, not the final outcome</h2>
+
+    <p>Cost per install (CPI) helps you understand how efficiently media spend produces attributed installs. It belongs in the report. The trouble starts when it becomes the only number used to make budget decisions.</p>
+
+    <p>An install does not necessarily mean someone has discovered why your app is worth using. They may abandon onboarding, never try the core feature or complete a free trial without returning. Three questions matter more than the install count:</p>
+
+    <ul>
+<li>Did the person reach an action that demonstrates the product's value?</li>
+<li>Did they return or complete a meaningful outcome within the period you care about?</li>
+<li>Did their contribution to the business justify the amount spent to acquire them?</li>
+</ul>
+
+    <p>The answers depend on your app and its revenue model. A free utility with ad revenue, a subscription product and an on-demand marketplace should not use identical definitions of success.</p>
+
+    <h2 id="two-campaigns-the-same-budget-very-different-results">Two campaigns, the same budget, very different results</h2>
+
+    <p>Suppose an app team allocates ₹60,000 to each of two acquisition campaigns. Both acquire new users over the same week. The team then follows each user's subsequent behaviour for 30 days.</p>
+
+    <p>The figures below are hypothetical, not a Tilth client result or an industry benchmark. Assume identical attribution rules and one attributed install per newly acquired user in both campaigns. Activation means completing the agreed first-value event within seven days; day-7 retention means performing at least one designated meaningful action on the seventh day after acquisition.</p>
+
+    <div data-tbl=""><table data-stack="" class="price-table">
+<thead>
+<tr>
+<th scope="col">Metric</th>
+<th scope="col">Campaign A</th>
+<th scope="col">Campaign B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="Metric">Media spend</td>
+<td data-th="Campaign A">₹60,000</td>
+<td data-th="Campaign B">₹60,000</td>
+</tr>
+<tr>
+<td data-th="Metric">Attributed new installs</td>
+<td data-th="Campaign A">4,000</td>
+<td data-th="Campaign B">2,500</td>
+</tr>
+<tr>
+<td data-th="Metric">Cost per install</td>
+<td data-th="Campaign A">₹15</td>
+<td data-th="Campaign B">₹24</td>
+</tr>
+<tr>
+<td data-th="Metric">Activated users within 7 days</td>
+<td data-th="Campaign A">1,200</td>
+<td data-th="Campaign B">1,000</td>
+</tr>
+<tr>
+<td data-th="Metric">Install-to-activation rate</td>
+<td data-th="Campaign A">30%</td>
+<td data-th="Campaign B">40%</td>
+</tr>
+<tr>
+<td data-th="Metric">Media cost per activated user</td>
+<td data-th="Campaign A">₹50</td>
+<td data-th="Campaign B">₹60</td>
+</tr>
+<tr>
+<td data-th="Metric">Active on day 7</td>
+<td data-th="Campaign A">360</td>
+<td data-th="Campaign B">500</td>
+</tr>
+<tr>
+<td data-th="Metric">Day-7 retention (of acquired installs)</td>
+<td data-th="Campaign A">9%</td>
+<td data-th="Campaign B">20%</td>
+</tr>
+<tr>
+<td data-th="Metric">First-time paying users within 30 days</td>
+<td data-th="Campaign A">120</td>
+<td data-th="Campaign B">200</td>
+</tr>
+<tr>
+<td data-th="Metric">Install-to-payer rate</td>
+<td data-th="Campaign A">3%</td>
+<td data-th="Campaign B">8%</td>
+</tr>
+<tr>
+<td data-th="Metric">Media cost per new paying user</td>
+<td data-th="Campaign A">₹500</td>
+<td data-th="Campaign B">₹300</td>
+</tr>
+</tbody>
+</table>
+</div>
+    <p>Campaign A is cheaper per install and even cheaper per activated user. If activation is the optimisation goal, the report could mistakenly suggest putting more money into A.</p>
+
+    <p>But when the business needs paying customers, B is more efficient on media cost per new paying user. This is not the company’s full customer acquisition cost (CAC), which should include other relevant acquisition costs. This is why replacing CPI with a single activation KPI is not enough. An early event is useful only if it has a credible relationship with the outcome you want.</p>
+
+    <h2 id="define-the-outcome-before-choosing-a-bidding-event">Define the outcome before choosing a bidding event</h2>
+
+    <p>Start by asking what action indicates that someone received value from the app. A signup is usually easier to measure than product value, but they are not necessarily the same thing.</p>
+
+    <div data-tbl=""><table data-stack="" class="price-table">
+<thead>
+<tr>
+<th scope="col">App type</th>
+<th scope="col">Possible activation event</th>
+<th scope="col">Commercial or longer-term outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="App type">AI productivity app</td>
+<td data-th="Possible activation event">Completes a first useful task, such as exporting a document</td>
+<td data-th="Commercial or longer-term outcome">First paid subscription and subsequent renewal</td>
+</tr>
+<tr>
+<td data-th="App type">Marketplace</td>
+<td data-th="Possible activation event">Completes a meaningful search or sends a first enquiry</td>
+<td data-th="Commercial or longer-term outcome">Fulfilled order or repeat transaction</td>
+</tr>
+<tr>
+<td data-th="App type">Learning app</td>
+<td data-th="Possible activation event">Completes a first lesson</td>
+<td data-th="Commercial or longer-term outcome">Paid course enrolment or continued learning</td>
+</tr>
+<tr>
+<td data-th="App type">Subscription fitness app</td>
+<td data-th="Possible activation event">Completes a first recorded workout</td>
+<td data-th="Commercial or longer-term outcome">Subscription conversion and sustained engagement</td>
+</tr>
+</tbody>
+</table>
+</div>
+    <p>These are candidate events, not universal recommendations. Validate them against your own users. For example, compare subsequent payment or retention rates for users who complete a candidate event and those who do not. Account for how much time each group has had to reach the outcome. A correlation is a useful starting point, not proof that forcing the event will cause more revenue.</p>
+
+    <p>Choose an event that is relevant, reliably measured and frequent enough to support campaign optimisation. If a purchase is too infrequent for a new account, an earlier action may be a sensible bidding signal while purchase and retention remain evaluation metrics.</p>
+
+    <p>Google Ads supports app campaign objectives for installation and in-app events, and value-based bidding where appropriate. Its <a href="https://support.google.com/google-ads/answer/7100895?hl=en">App campaigns bidding documentation</a> explains the available options. Select the objective that matches your measurement maturity instead of assuming the most downstream event is always the best immediate bidding choice.</p>
+
+    <h2 id="how-much-can-you-afford-to-pay-for-an-install">How much can you afford to pay for an install?</h2>
+
+    <p>Work backwards from the economics of the acquired user.</p>
+
+    <p>In the illustrative example, assume each first-time payer contributes ₹450 within 30 days, after refunds, payment and variable servicing costs, but before advertising spend. Assume non-payers contribute nothing in that period. This is a 30-day media contribution calculation, not lifetime value or total company profit.</p>
+
+    <div data-tbl=""><table data-stack="" class="price-table">
+<thead>
+<tr>
+<th scope="col">Calculation</th>
+<th scope="col">Campaign A</th>
+<th scope="col">Campaign B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="Calculation">30-day contribution before media</td>
+<td data-th="Campaign A">₹54,000</td>
+<td data-th="Campaign B">₹90,000</td>
+</tr>
+<tr>
+<td data-th="Calculation">Less media spend</td>
+<td data-th="Campaign A">₹60,000</td>
+<td data-th="Campaign B">₹60,000</td>
+</tr>
+<tr>
+<td data-th="Calculation">Contribution after media</td>
+<td data-th="Campaign A">−₹6,000</td>
+<td data-th="Campaign B">₹30,000</td>
+</tr>
+<tr>
+<td data-th="Calculation">Indicative break-even CPI for that period</td>
+<td data-th="Campaign A">₹13.50</td>
+<td data-th="Campaign B">₹36.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+    <p>The indicative break-even CPI here is the average contribution per acquired install. With an 8% install-to-payer rate and ₹450 contribution per payer, Campaign B can spend ₹36 per install before its 30-day contribution after media falls to zero, assuming those rates stay unchanged.</p>
+
+    <p>That does not make ₹36 a sensible bid target. At break-even, nothing remains to cover other acquisition costs, fixed overhead or a profit buffer. If acquisition volume changes, payer conversion and marginal cost may change too. Work with a lower ceiling that reflects your desired contribution and uncertainty.</p>
+
+    <p>For a deeper explanation of advertising economics, see our guide to <a href="/insights/break-even-roas/">break-even ROAS</a>.</p>
+
+    <h2 id="set-up-the-measurement-before-reallocating-spend">Set up the measurement before reallocating spend</h2>
+
+    <p>A budget review is only as useful as the data underneath it. Before comparing campaigns, agree on the following definitions:</p>
+
+    <ol type="1">
+<li><strong>Acquisition cohort.</strong> Group newly acquired users by acquisition date, campaign, operating system and, where appropriate, market. Separate new acquisition from re-engagement and returning users.</li>
+<li><strong>Outcome definition.</strong> Define the activation event, first paying customer and the activity used to measure retention. Count distinct eligible users, not event occurrences, when calculating cost per user.</li>
+<li><strong>Observation window.</strong> Compare users at equivalent ages. A cohort acquired yesterday cannot be compared on 30-day payment behaviour with a cohort acquired a month ago.</li>
+<li><strong>Attribution rules.</strong> Record the conversion source, attribution window, reporting timezone and deduplication rules. Keep spend and outcomes within the same paid cohort. Do not divide paid spend by a denominator including organic customers unless you intentionally report and label a blended metric.</li>
+<li><strong>Source of truth.</strong> Reconcile acquisition reports with product events and verified payment records. Investigate missing events, duplicate transactions, reinstall classifications and refunds before making a financial decision.</li>
+</ol>
+
+    <p>There is an important measurement distinction here: Google Analytics documents first_open as an app launch after installation or reinstallation, not a store download. See its <a href="https://support.google.com/analytics/answer/9234069?hl=en-GB">automatically collected events reference</a>. Do not silently treat those counts as interchangeable or count a reinstall as a new customer without a suitable definition.</p>
+
+    <p><a href="https://support.appsflyer.com/marketers/docs/cohort-and-retention-dashboard">AppsFlyer's cohort documentation</a> describes how user cohorts can be compared by acquisition date and campaign. Your mobile measurement partner (MMP) can help attribute acquisition; product analytics and payment data help establish what users actually did.</p>
+
+    <p>Privacy-preserving measurement can also constrain individual attribution. Accept the available granularity, distinguish observed and modelled outcomes, and compare consistent reporting methods. Do not try to reconstruct identifiers or force a complete user-level match when it is unavailable.</p>
+
+    <h2 id="what-to-do-in-a-weekly-budget-review">What to do in a weekly budget review</h2>
+
+    <p>Use the report to decide which action is actually justified. A lower cost number is not itself a reason to scale.</p>
+
+    <div data-tbl=""><table data-stack="" class="price-table">
+<thead>
+<tr>
+<th scope="col">What the comparable cohorts show</th>
+<th scope="col">Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="What the comparable cohorts show">CPI falls and downstream contribution meets the agreed target</td>
+<td data-th="Decision">Test a controlled increase; monitor marginal economics</td>
+</tr>
+<tr>
+<td data-th="What the comparable cohorts show">CPI falls but activation deteriorates</td>
+<td data-th="Decision">Check audience quality, the promise made in the creative, onboarding and tracking before expanding</td>
+</tr>
+<tr>
+<td data-th="What the comparable cohorts show">Activation looks healthy but payment conversion is weak</td>
+<td data-th="Decision">Investigate the activation definition, paywall, pricing and conversion path</td>
+</tr>
+<tr>
+<td data-th="What the comparable cohorts show">Early metrics improve but the payment cohort is immature</td>
+<td data-th="Decision">Keep the test within its agreed budget and review when the observation window matures</td>
+</tr>
+<tr>
+<td data-th="What the comparable cohorts show">Paid outcomes cannot be reconciled across systems</td>
+<td data-th="Decision">Hold major budget changes until the measurement issue is understood</td>
+</tr>
+</tbody>
+</table>
+</div>
+    <p>Choose a decision window and a limit on acceptable test losses before launching. Compare like-for-like cohorts and check whether the sample is large enough to support the magnitude of change you are contemplating. Avoid announcing channels as winners on the basis of a handful of conversions.</p>
+
+    <p>When a campaign passes those checks, scale in increments and reevaluate the newly acquired cohort rather than assuming yesterday's economics will persist. Where the decision is large enough to justify it, test incrementality as well: an attributed customer is not automatically a customer the advertising caused. Our <a href="/insights/geo-holdout-test-marketing/">geo holdout testing guide</a> explains one way to assess that distinction.</p>
+
+    <h2 id="the-question-to-bring-to-your-next-growth-meeting">The question to bring to your next growth meeting</h2>
+
+    <p>Instead of asking which channel delivered the most installs, ask which channel acquired the right users at a cost the business can sustain, and whether the team has enough reliable evidence to increase spend.</p>
+
+    <p>That moves app acquisition from a volume target to a measurable business decision. CPI still has a place, but it is only one part of the answer.</p>
+
+    </div>
+    <div data-bio data-noportrait>
+      <p><strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.</p>
+    </div>
+    <aside data-acta aria-labelledby="acta-h">
+      <div data-eyebrow>Next step</div>
+      <h2 id="acta-h">Make the next acquisition decision with confidence</h2>
+      <p>If your acquisition report stops at installs and you cannot trace spend to activated users, retained cohorts or valuable outcomes, start with the measurement foundation. Explore Tilth's <a href="/services/growth-strategy-measurement/">growth strategy and measurement services</a> to identify what should be measured before changing your media budget.</p>
+      <a data-btn href="/contact/"><span>Discuss your growth project</span> <span aria-hidden="true">&rarr;</span></a>
+    </aside>
+  </div>
+</article>
+
+</main>
+<footer class="v3-foot">
+  <h2 class="v3-foot__k">WORKING ACROSS TIME ZONES</h2>
+  <div class="v3-clocks">
+    <div class="v3-clock" data-v3-clock="Asia/Kolkata">
+      <span class="v3-clock__city"><span class="v3-clock__dot" aria-hidden="true"></span>BENGALURU</span>
+      <span class="v3-clock__t" data-time>—<span class="v3-clock__suffix"></span></span>
+    </div>
+    <div class="v3-clock" data-v3-clock="Asia/Dubai">
+      <span class="v3-clock__city"><span class="v3-clock__dot" aria-hidden="true"></span>DUBAI</span>
+      <span class="v3-clock__t" data-time>—<span class="v3-clock__suffix"></span></span>
+    </div>
+    <div class="v3-clock" data-v3-clock="Europe/London">
+      <span class="v3-clock__city"><span class="v3-clock__dot" aria-hidden="true"></span>LONDON</span>
+      <span class="v3-clock__t" data-time>—<span class="v3-clock__suffix"></span></span>
+    </div>
+    <div class="v3-clock" data-v3-clock="America/New_York">
+      <span class="v3-clock__city"><span class="v3-clock__dot" aria-hidden="true"></span>NEW YORK</span>
+      <span class="v3-clock__t" data-time>—<span class="v3-clock__suffix"></span></span>
+    </div>
+  </div>
+  <!-- Register G-2: /terms/ and /cookie-policy/ join /privacy/ in COMPANY so all
+       three legal documents are crawlable from every v3 page. The legacy footer
+       already linked all three, so without this the two non-privacy documents
+       lost an inbound link on every page that migrated to v3. -->
+  <div class="v3-footgrid">
+    <div class="v3-footcol"><h2>EXPLORE</h2><a href="/services/">Services</a><a href="/approach/">Approach</a><a href="/insights/">Insights</a><a href="/tools/">Tools</a></div>
+    <div class="v3-footcol"><h2>COMPANY</h2><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/work/">Work</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a><a href="/cookie-policy/" data-tilth-consent-open>Cookie settings</a></div>
+    <div class="v3-footcol"><h2>ELSEWHERE</h2><a href="https://www.linkedin.com/company/tilth-in/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/wearetilth/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61590502284155" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/Anuja_tilth" target="_blank" rel="noopener">X / Twitter</a></div>
+    <div class="v3-footcol"><h2>WHERE</h2><span>Bengaluru, India</span><span>Working across India and the US</span></div>
+  </div>
+  <div class="v3-wordmarkwrap">
+    <div class="v3-wordmark" data-v3-wordmark>
+      <img data-v3-logo-big src="/assets/brand/logo-bone.png" alt="" width="600" height="150">
+      <div class="v3-wm-veil" data-v3-wm-veil aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+  <div class="v3-footbottom"><span>© 2026 TILTH</span><span>DEPTH BEFORE GROWTH</span></div>
+</footer>
+<script src="/brand-v3.js" defer></script>
+<script src="/analytics.js" defer></script>
+<script src="/consent.js" defer></script>
+</body>
+</html>
