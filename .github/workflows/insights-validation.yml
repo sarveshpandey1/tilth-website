@@ -1,0 +1,46 @@
+name: Tilth pre-merge validation
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tilth-validation-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Tilth publish validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out proposed merge
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify committed generated HTML
+        run: |
+          set -euo pipefail
+          node build.mjs
+          git diff --exit-code
+          test -z "$(git status --porcelain --untracked-files=all)"
+          node build.mjs
+          git diff --exit-code
+          test -z "$(git status --porcelain --untracked-files=all)"
+
+      # This suite assembles the exact publish artifact using the steps in
+      # pages.yml, validates it, and checks that damaged artifacts fail.
+      # Nothing is uploaded or deployed during a pull request.
+      - name: Validate exact production artifact and guard regression tests
+        run: node .github/scripts/assert-publish-dir.test.mjs
