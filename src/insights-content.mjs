@@ -268,6 +268,15 @@ export const insightHub = {
   ],
   cards: [
     {
+      slug: "app-user-acquisition-metrics", href: "/insights/app-user-acquisition-metrics/", cat: "tracking",
+      catLabel: `Tracking &amp; Attribution`,
+      title: "App user acquisition metrics: when cheap installs cost more",
+      excerpt: "The campaign with the cheapest installs can have the most expensive customers. How to compare app campaigns on paying users, set a break-even CPI and spot when scaling stops paying.",
+      meta: `8 min read &middot; 28 Dec 2026`,
+      read: `Read the article &rarr;`,
+      img: `<img class="blog-card__media" src="/assets/insight-cards/app-user-acquisition-metrics.webp" alt="" loading="lazy" width="1200" height="630">`
+    },
+    {
       slug: "paid-media-testing-budget", href: "/insights/paid-media-testing-budget/", cat: "paid-ads",
       catLabel: `Paid Ads`,
       title: `How to build a paid-media testing budget`,
@@ -505,6 +514,107 @@ export const insightHub = {
 };
 
 export const insightArticles = [
+{
+  "slug": "app-user-acquisition-metrics",
+  "section": "Tracking & Attribution",
+  "readTime": "8 min read",
+  "date": "28 Dec 2026",
+  "h1": "App user acquisition metrics: when cheap installs cost more",
+  "standfirst": "A campaign that cuts your cost per install can still make each paying customer more expensive. Here is how to compare app campaigns on what users do after installing, work out the most you can pay, and tell when scaling has stopped paying.",
+  "bylineImg": "",
+  "bylineWho": "Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy",
+  "meta": {
+    "title": "App User Acquisition Metrics: When Cheap Installs Cost More | Tilth",
+    "description": "Compare app campaigns on activation, retention and paying users. Includes a break-even CPI formula, a worked example and a check for scaling losses.",
+    "canonical": "https://wearetilth.com/insights/app-user-acquisition-metrics/",
+    "robots": "index, follow",
+    "ogTitle": "App user acquisition metrics: when cheap installs cost more",
+    "ogDescription": "Compare app campaigns on activation, retention and paying users. Includes a break-even CPI formula, a worked example and a check for scaling losses.",
+    "ogType": "article",
+    "ogImage": "https://wearetilth.com/assets/insight-cards/app-user-acquisition-metrics.webp",
+    "ogLocale": "en_IN",
+    "twTitle": "App User Acquisition Metrics: When Cheap Installs Cost More",
+    "twDescription": "Compare app campaigns on activation, retention and paying users. Includes a break-even CPI formula, a worked example and a check for scaling losses.",
+    "twImage": "https://wearetilth.com/assets/insight-cards/app-user-acquisition-metrics.webp"
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wearetilth.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Insights",
+              "item": "https://wearetilth.com/insights/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "App user acquisition metrics: when cheap installs cost more",
+              "item": "https://wearetilth.com/insights/app-user-acquisition-metrics/"
+            }
+          ]
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "App user acquisition metrics: when cheap installs cost more",
+          "description": "Compare app campaigns on activation, retention and paying users. Includes a break-even CPI formula, a worked example and a check for scaling losses.",
+          "image": "https://wearetilth.com/assets/insight-cards/app-user-acquisition-metrics.webp",
+          "datePublished": "2026-12-28",
+          "dateModified": "2026-12-28",
+          "inLanguage": "en-IN",
+          "url": "https://wearetilth.com/insights/app-user-acquisition-metrics/",
+          "mainEntityOfPage": "https://wearetilth.com/insights/app-user-acquisition-metrics/",
+          "articleSection": "Tracking & Attribution",
+          "keywords": [
+            "app user acquisition metrics",
+            "cost per activated user",
+            "cost per paying user",
+            "app retention metrics",
+            "app cohort analysis",
+            "cost per install"
+          ],
+          "author": {
+            "@type": "Person",
+            "name": "Sarvesh Pandey",
+            "jobTitle": "Co-Founder | Growth & Strategy"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Tilth",
+            "url": "https://wearetilth.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "faqHeading": "",
+  "faq": [],
+  "bio": {
+    "img": "",
+    "html": "<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href=\"/\">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement."
+  },
+  "cta": {
+    "heading": "Know what each paying user costs before you add budget",
+    "body": "If your report stops at installs, the first job is connecting spend to activated and paying users. Our <a href=\"/services/growth-strategy-measurement/\">growth strategy and measurement</a> work starts by agreeing what to measure and checking that the data holds up.",
+    "href": "/contact/",
+    "label": "Discuss your growth project"
+  },
+  "bodyHtml": "<h2 id=\"which-app-user-acquisition-metrics-matter\">Which app user acquisition metrics matter?</h2>\n\n    <p>Read cost per install (CPI) alongside five measures of what the install turned into: activation, retention, cost per paying user, contribution after media, and what the most recent increase in spend returned. Each answers a different budget question, and each can point to a different winner.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr>\n<th scope=\"col\">Metric</th>\n<th scope=\"col\">How to calculate it</th>\n<th scope=\"col\">What it can hide</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Metric\">Cost per install</td>\n<td data-th=\"Calculation\">Media spend ÷ attributed new installs</td>\n<td data-th=\"Can hide\">Whether anyone used the app</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Cost per activated user</td>\n<td data-th=\"Calculation\">Media spend ÷ users completing the first-value event</td>\n<td data-th=\"Can hide\">Whether activation leads to revenue</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Day-7 retention</td>\n<td data-th=\"Calculation\">Users active on day 7 ÷ users in the cohort</td>\n<td data-th=\"Can hide\">Whether returning users ever pay</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Media cost per paying user</td>\n<td data-th=\"Calculation\">Media spend ÷ first-time payers from that spend</td>\n<td data-th=\"Can hide\">What each payer is worth</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Contribution after media</td>\n<td data-th=\"Calculation\">Contribution from the cohort − media spend</td>\n<td data-th=\"Can hide\">Whether the latest spend is still profitable</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Marginal cost per paying user</td>\n<td data-th=\"Calculation\">Extra media spend ÷ extra payers it brought</td>\n<td data-th=\"Can hide\">Whether ads caused the purchase at all</td>\n</tr>\n</tbody>\n</table>\n</div>\n    <h2 id=\"two-campaigns-the-same-budget-very-different-results\">Two campaigns, the same budget, very different results</h2>\n\n    <p>Suppose an app team puts ₹60,000 into each of two campaigns in the same week, then follows both groups of users for 30 days.</p>\n\n    <p>The figures are hypothetical, not a Tilth client result or an industry benchmark. Both campaigns use the same attribution rules, and each install is one new user. Activation means completing the agreed first-value event within seven days. Day-7 retention means performing a meaningful action on the seventh day after install.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr>\n<th scope=\"col\">Metric</th>\n<th scope=\"col\">Campaign A</th>\n<th scope=\"col\">Campaign B</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Metric\">Media spend</td>\n<td data-th=\"Campaign A\">₹60,000</td>\n<td data-th=\"Campaign B\">₹60,000</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Attributed new installs</td>\n<td data-th=\"Campaign A\">4,000</td>\n<td data-th=\"Campaign B\">2,500</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Cost per install</td>\n<td data-th=\"Campaign A\">₹15</td>\n<td data-th=\"Campaign B\">₹24</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Activated within 7 days</td>\n<td data-th=\"Campaign A\">1,200 (30%)</td>\n<td data-th=\"Campaign B\">1,000 (40%)</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Media cost per activated user</td>\n<td data-th=\"Campaign A\">₹50</td>\n<td data-th=\"Campaign B\">₹60</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Active on day 7</td>\n<td data-th=\"Campaign A\">360 (9%)</td>\n<td data-th=\"Campaign B\">500 (20%)</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">First-time payers within 30 days</td>\n<td data-th=\"Campaign A\">120 (3%)</td>\n<td data-th=\"Campaign B\">200 (8%)</td>\n</tr>\n<tr>\n<td data-th=\"Metric\">Media cost per paying user</td>\n<td data-th=\"Campaign A\">₹500</td>\n<td data-th=\"Campaign B\">₹300</td>\n</tr>\n</tbody>\n</table>\n</div>\n    <p>Campaign A is cheaper per install and still cheaper per activated user. A team that has moved from CPI to cost per activation, and feels better for it, would put more money into A. It would be buying payers at ₹500 when ₹300 was available.</p>\n\n    <p>So swapping one early metric for another does not solve the problem. An early event earns its place only when you have checked that it predicts the outcome you want. Note too that ₹300 is media cost alone. Full customer acquisition cost (CAC) would add creative, tools, agency fees and salaries.</p>\n\n    <h2 id=\"how-much-can-you-afford-to-pay-for-an-install\">How much can you afford to pay for an install?</h2>\n\n    <p>Work backwards from what a payer is worth in the period you are judging. Assume each first-time payer contributes ₹450 within 30 days, after refunds, store or payment fees and variable servicing costs, but before advertising. Non-payers contribute nothing.</p>\n\n    <p><strong>Break-even CPI = install-to-payer rate × contribution per payer.</strong> Turn it around and you get the conversion rate a campaign has to beat at its current price: <strong>break-even payer rate = CPI ÷ contribution per payer.</strong></p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr>\n<th scope=\"col\">30-day calculation</th>\n<th scope=\"col\">Campaign A</th>\n<th scope=\"col\">Campaign B</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Calculation\">Contribution before media</td>\n<td data-th=\"Campaign A\">₹54,000</td>\n<td data-th=\"Campaign B\">₹90,000</td>\n</tr>\n<tr>\n<td data-th=\"Calculation\">Contribution after media</td>\n<td data-th=\"Campaign A\">−₹6,000</td>\n<td data-th=\"Campaign B\">₹30,000</td>\n</tr>\n<tr>\n<td data-th=\"Calculation\">Break-even CPI</td>\n<td data-th=\"Campaign A\">₹13.50 (paying ₹15)</td>\n<td data-th=\"Campaign B\">₹36 (paying ₹24)</td>\n</tr>\n<tr>\n<td data-th=\"Calculation\">Break-even payer rate</td>\n<td data-th=\"Campaign A\">3.3% (achieving 3%)</td>\n<td data-th=\"Campaign B\">5.3% (achieving 8%)</td>\n</tr>\n</tbody>\n</table>\n</div>\n    <p>₹36 is a ceiling for Campaign B, not a bid target. At that price nothing is left for other acquisition costs, overheads or profit. The 30-day window is also a choice. A subscription app with proven renewals can justify a longer one, provided the renewal rate comes from its own cohorts and there is cash to wait. The same logic applied to revenue is covered in our guide to <a href=\"/insights/break-even-roas/\">break-even ROAS</a>.</p>\n\n    <h2 id=\"what-happens-when-you-scale-the-winner\">What happens when you scale the winner?</h2>\n\n    <p>Campaign B has won, so the team doubles its budget. The extra ₹60,000 has to reach people who are harder or more expensive to convert. Suppose it buys installs at ₹40, and 7% of them pay.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr>\n<th scope=\"col\">Campaign B</th>\n<th scope=\"col\">First ₹60,000</th>\n<th scope=\"col\">Next ₹60,000</th>\n<th scope=\"col\">Combined</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Campaign B\">Installs</td>\n<td data-th=\"First ₹60,000\">2,500</td>\n<td data-th=\"Next ₹60,000\">1,500</td>\n<td data-th=\"Combined\">4,000</td>\n</tr>\n<tr>\n<td data-th=\"Campaign B\">Cost per install</td>\n<td data-th=\"First ₹60,000\">₹24</td>\n<td data-th=\"Next ₹60,000\">₹40</td>\n<td data-th=\"Combined\">₹30</td>\n</tr>\n<tr>\n<td data-th=\"Campaign B\">First-time payers</td>\n<td data-th=\"First ₹60,000\">200</td>\n<td data-th=\"Next ₹60,000\">105</td>\n<td data-th=\"Combined\">305</td>\n</tr>\n<tr>\n<td data-th=\"Campaign B\">Media cost per paying user</td>\n<td data-th=\"First ₹60,000\">₹300</td>\n<td data-th=\"Next ₹60,000\">₹571</td>\n<td data-th=\"Combined\">₹393</td>\n</tr>\n<tr>\n<td data-th=\"Campaign B\">Contribution after media</td>\n<td data-th=\"First ₹60,000\">₹30,000</td>\n<td data-th=\"Next ₹60,000\">−₹12,750</td>\n<td data-th=\"Combined\">₹17,250</td>\n</tr>\n</tbody>\n</table>\n</div>\n    <p>The combined column is what a campaign average shows, and it looks healthy: ₹393 per payer against ₹450 of contribution. Yet the second ₹60,000 lost ₹12,750. The campaign made more money before it was scaled.</p>\n\n    <p>Whenever you raise a budget, compare the change in spend with the change in payers, not just the new average. This before-and-after comparison is only an estimate, because seasonality, creative and auction prices also move. Raising the budget in steps makes the drop easier to spot while it is still cheap.</p>\n\n    <h2 id=\"how-many-payers-do-you-need-before-deciding\">How many payers do you need before deciding?</h2>\n\n    <p>Probably more than a single week gives you. Say Campaign B were reviewed early, after 400 installs and 20 payers. That is a 5% payer rate, just under its 5.3% break-even, and someone will suggest pausing it.</p>\n\n    <p>With 20 payers from 400 installs, a 95% confidence interval runs from roughly 3.3% to 7.6%. Break-even sits inside that range, so the data cannot yet tell a losing campaign from a profitable one. At 200 payers from 2,500 installs the range narrows to about 7.0% to 9.1%, clear of break-even.</p>\n\n    <p>Apply the same test to Campaign A. Its 120 payers from 4,000 installs give a range of about 2.5% to 3.6%, which includes its 3.3% break-even. The honest reading is that B is clearly better than A, while A's loss is likely but not settled.</p>\n\n    <p>These are Wilson score intervals, which most statistics tools will calculate. They cover sampling noise only, not wrong attribution or a cohort that has not finished converting. If you will never have enough volume to separate the options, our guide to <a href=\"/insights/paid-media-testing-budget/\">sizing a testing budget</a> covers what to do instead.</p>\n\n    <h2 id=\"which-in-app-event-should-you-bid-on\">Which in-app event should you bid on?</h2>\n\n    <p>The event you bid on and the event you judge success by do not have to match. Start with the action that shows someone got value from the app, then check whether it happens often enough for the ad platform to learn from.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr>\n<th scope=\"col\">App type</th>\n<th scope=\"col\">Possible activation event</th>\n<th scope=\"col\">Outcome to judge it by</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"App type\">AI productivity app</td>\n<td data-th=\"Activation\">Completes a first useful task, such as exporting a document</td>\n<td data-th=\"Outcome\">First paid subscription, then renewal</td>\n</tr>\n<tr>\n<td data-th=\"App type\">Marketplace</td>\n<td data-th=\"Activation\">Sends a first enquiry or adds an item to the basket</td>\n<td data-th=\"Outcome\">Fulfilled order, then a repeat order</td>\n</tr>\n<tr>\n<td data-th=\"App type\">Learning app</td>\n<td data-th=\"Activation\">Completes a first lesson</td>\n<td data-th=\"Outcome\">Paid enrolment or continued learning</td>\n</tr>\n<tr>\n<td data-th=\"App type\">Fitness subscription</td>\n<td data-th=\"Activation\">Records a first workout</td>\n<td data-th=\"Outcome\">Paid subscription still active after renewal</td>\n</tr>\n</tbody>\n</table>\n</div>\n    <p>Treat these as candidates to test. Compare later payment rates for users who completed the event and users who did not, giving both groups the same time to pay. A strong link makes the event a useful signal. It does not prove that pushing more people through it will create more revenue.</p>\n\n    <p>On volume, Google's <a href=\"https://support.google.com/google-ads/answer/6167162?hl=en\">App campaign setup guide</a> suggests an in-app action completed by at least 10 different users per day in the campaign. At Campaign B's rates, 10 payers a day needs about 125 installs, or ₹3,000 of daily spend. Ten activations a day needs 25 installs, or ₹600. A team spending ₹1,500 a day on B would therefore bid on activation, provided it has been validated, and still judge the campaign on payers. Google's <a href=\"https://support.google.com/google-ads/answer/7100895?hl=en\">bidding documentation</a> sets out the install, in-app action and value-based options.</p>\n\n    <h2 id=\"set-up-the-measurement-before-moving-budget\">Set up the measurement before moving budget</h2>\n\n    <p>Agree these definitions before anyone compares campaigns:</p>\n\n    <ol type=\"1\">\n<li><strong>Cohort.</strong> Group new users by install date, campaign, operating system and, where relevant, country. Keep re-engaged and returning users separate.</li>\n<li><strong>Outcome.</strong> Define activation, first payment and retention once. Count people, not events, when calculating cost per user.</li>\n<li><strong>Observation window.</strong> Compare users of the same age. Last week's cohort has not had 30 days to pay.</li>\n<li><strong>Attribution.</strong> Record the source, window, timezone and deduplication rules. Do not divide paid spend by a total that includes organic users unless you label the result as blended.</li>\n<li><strong>Source of truth.</strong> Reconcile the acquisition report with product events and settled payments, including refunds, before making a financial decision.</li>\n</ol>\n\n    <p>Two platform details can break these comparisons.</p>\n\n    <p><strong>An install is not always a new user.</strong> Google Analytics records <a href=\"https://support.google.com/analytics/answer/9234069?hl=en-GB\">first_open</a> when someone first launches the app after installing or reinstalling it. It is not a store download count, and a returning customer who reinstalls can look new.</p>\n\n    <p><strong>iPhone campaigns may not give you a 30-day payer count.</strong> Apple's AdAttributionKit reports in <a href=\"https://developer.apple.com/documentation/adattributionkit/receiving-postbacks-in-multiple-conversion-windows\">three windows after first launch</a>: days 0 to 2, 3 to 7 and 8 to 35. Detailed conversion values are available only in the first, and only when the group of similar installs is large enough to protect privacy. The later reports carry a coarse value at most, sent one to six days after the window closes. Where that is your only campaign-level source, compare iOS campaigns on an early signal you have validated and check the total against actual iOS payments. Do not put that estimate beside an Android payer count as if they were the same measure.</p>\n\n    <h2 id=\"what-to-do-in-a-weekly-budget-review\">What to do in a weekly budget review</h2>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr>\n<th scope=\"col\">What comparable cohorts show</th>\n<th scope=\"col\">Decision</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Cohorts show\">Payer rate is above break-even, and so is the whole confidence range</td>\n<td data-th=\"Decision\">Raise the budget one step, then judge the extra spend on its own</td>\n</tr>\n<tr>\n<td data-th=\"Cohorts show\">Break-even sits inside the confidence range</td>\n<td data-th=\"Decision\">Hold at the agreed test budget until more users have had time to pay</td>\n</tr>\n<tr>\n<td data-th=\"Cohorts show\">CPI falls and activation falls with it</td>\n<td data-th=\"Decision\">Check audience, placements and what the ad promised before spending more</td>\n</tr>\n<tr>\n<td data-th=\"Cohorts show\">Activation is healthy but few users pay</td>\n<td data-th=\"Decision\">Recheck the activation event, then the paywall, pricing and payment flow</td>\n</tr>\n<tr>\n<td data-th=\"Cohorts show\">Average cost is fine but the latest increase lost money</td>\n<td data-th=\"Decision\">Return to the previous budget and test new creative or audiences there</td>\n</tr>\n<tr>\n<td data-th=\"Cohorts show\">Reports and settled payments do not reconcile</td>\n<td data-th=\"Decision\">Freeze major budget changes until you know why</td>\n</tr>\n</tbody>\n</table>\n</div>\n    <p>Set the decision date and the maximum acceptable loss before launch, when nobody has a campaign to defend. And remember that attribution assigns credit; it does not prove the ad caused the purchase. When the budget is large enough for that difference to matter, a <a href=\"/insights/geo-holdout-test-marketing/\">geo holdout test</a> is one way to check.</p>\n\n    <h2 id=\"start-with-one-number\">Start with one number</h2>\n\n    <p>Before the next budget meeting, divide each campaign's CPI by your contribution per payer. That gives the payer rate it must beat. If nobody can supply the contribution figure, or say how many payers each campaign brought, settle that before discussing where the next rupee goes.</p>\n"
+},
   {
     slug: "paid-media-testing-budget",
     section: "Paid Ads",
