@@ -170,3 +170,28 @@ Arrive for review already balanced, responsive, content-faithful, motion-conside
 2. Services index — approved
 3. One representative service-detail page ← next
 4. Remaining service details → Industries index → industry detail → Work → Approach → Tools hub → tool → Insights hub → article → About → Contact → US regional → global QA
+
+---
+
+## INSIGHTS PUBLISHING (blog work only)
+
+Applies to work on `/insights/`. The design rules above still govern everything else.
+
+**Scope.** An article change touches only: `src/insights-content.mjs`, `src/insights.mjs`, `tools/generate-insight-cards.py` (one registry row), `assets/insight-cards/<slug>.webp`, and the generated article, hub and `sitemap.xml`. No shared CSS, navigation, footer, tracking, consent, URL or architecture changes. If another file seems necessary, get the owner's approval first.
+
+**Release.** Default is REVIEW: open a draft PR and do not merge. A push to `main` deploys to production through GitHub Pages, so a merge is a publish. Merge only with the owner's approval. At most one new article or substantive refresh per day (IST). Resume an open article PR before starting another.
+
+**Editorial.** Byline, bio and schema author: Sarvesh Pandey, Co-Founder | Growth & Strategy. Never state years of experience. British/Indian English, answer early, no filler, no unnecessary em dashes. Never invent statistics, keyword volumes, clients, results or sources. Label hypothetical figures, recompute all arithmetic and link primary sources in the text. Check existing articles for the same intent before writing.
+
+**Quality gate.** Score at least 9.5/10 with no critical failure and no unresolved critical check. Never raise a score to reach the gate; hold the article and state the blocker.
+
+**Build and check.**
+1. Edit the source files, never generated HTML, then run `node build.mjs` twice and confirm identical output.
+2. Confirm no unrelated generated page changed.
+3. Assemble the publish directory as `.github/workflows/pages.yml` does and run `node .github/scripts/assert-publish-dir.mjs <dir>`. It checks exact page, sitemap and cover counts, so a new article fails deployment until those counts match.
+4. Render the article and hub at 1440, 768, 390 and 375px in both themes. Check overflow, tables, contrast, focus, fonts and images.
+5. Use the actual publication date in the article, schema, index and sitemap.
+
+**Done means verified live.** After an approved merge, check the production article, hub card, sitemap, canonical, schema, byline, date and cover. A merge or successful build is not proof of publication.
+
+**Private records.** This repository is public. Keep registers, QA records, analytics and credentials out of it.
