@@ -9,7 +9,7 @@
 // No `category` field: the site has no article taxonomy and one was not invented.
 
 export const insights = [
-  {"slug": "app-user-acquisition-metrics", "date": "2026-12-28", "title": "App user acquisition metrics: when cheap installs cost more", "excerpt": "Learn how to evaluate app user acquisition with activation, retention, paying customers and cohort economics before increasing paid media spend."},
+  {"slug": "app-user-acquisition-metrics", "date": "2026-12-28", "title": "App user acquisition metrics: when cheap installs cost more", "excerpt": "Compare app campaigns on activation, retention and paying users. Includes a break-even CPI formula, a worked example and a check for scaling losses."},
   { slug: "first-marketing-hire-startup", date: "2026-07-12",
     title: "Your startup's first marketing hire: who to hire first",
     excerpt: "Your startup's first marketing hire shouldn't be a specialist. Here's who to hire first and how to set them up to succeed." },
