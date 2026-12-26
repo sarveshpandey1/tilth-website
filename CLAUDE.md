@@ -179,7 +179,7 @@ Applies to work on `/insights/`. The design rules above still govern everything 
 
 **Scope.** An article change touches only: `src/insights-content.mjs`, `src/insights.mjs`, `tools/generate-insight-cards.py` (one registry row), `assets/insight-cards/<slug>.webp`, and the generated article, hub and `sitemap.xml`. No shared CSS, navigation, footer, tracking, consent, URL or architecture changes. If another file seems necessary, get the owner's approval first.
 
-**Release.** Default is REVIEW: open a draft PR and do not merge. A push to `main` deploys to production through GitHub Pages, so a merge is a publish. Merge only with the owner's approval. At most one new article or substantive refresh per day (IST). Resume an open article PR before starting another.
+**Release.** Default is REVIEW for unscheduled work; open a draft PR and do not merge without owner authorization. The owner has granted standing authorization for the scheduled Tilth editorial publishing routine only, after the publishing guard is operational on `main` and GitHub enforces the required `Tilth publish validation` check on up-to-date PRs with no bypass. A push to `main` deploys through GitHub Pages, so a merge is a publish. Never push directly to `main`. For the authorized routine, merge only an eligible PR after all editorial, technical and required CI checks pass. At most one new article or substantive refresh per day (IST); prioritize existing drafts, retain blocked drafts, and do not create duplicates. Standing authorization does not cover unrelated website, workflow, permission, credential, billing, or security changes. If the guard or required check is unavailable, hold the PR, continue permitted draft work, and report the specific blocker.
 
 **Editorial.** Byline, bio and schema author: Sarvesh Pandey, Co-Founder | Growth & Strategy. Never state years of experience. British/Indian English, answer early, no filler, no unnecessary em dashes. Never invent statistics, keyword volumes, clients, results or sources. Label hypothetical figures, recompute all arithmetic and link primary sources in the text. Check existing articles for the same intent before writing.
 
@@ -188,10 +188,10 @@ Applies to work on `/insights/`. The design rules above still govern everything 
 **Build and check.**
 1. Edit the source files, never generated HTML, then run `node build.mjs` twice and confirm identical output.
 2. Confirm no unrelated generated page changed.
-3. Assemble the publish directory as `.github/workflows/pages.yml` does and run `node .github/scripts/assert-publish-dir.mjs <dir>`. It checks exact page, sitemap and cover counts, so a new article fails deployment until those counts match.
+3. Assemble the publish directory as `.github/workflows/pages.yml` does and run `node .github/scripts/assert-publish-dir.mjs <dir>`. It verifies the expected article slugs, page and cover paths, sitemap, hub, metadata, and permitted published files. New articles must update the source, generated pages, cover and sitemap, not edit the guard to pass. Confirm the `Tilth publish validation` check on the latest up-to-date PR has passed; never bypass failed or missing checks.
 4. Render the article and hub at 1440, 768, 390 and 375px in both themes. Check overflow, tables, contrast, focus, fonts and images.
 5. Use the actual publication date in the article, schema, index and sitemap.
 
-**Done means verified live.** After an approved merge, check the production article, hub card, sitemap, canonical, schema, byline, date and cover. A merge or successful build is not proof of publication.
+**Done means verified live.** After an authorized merge, check the production article, hub card, sitemap, canonical, schema, byline, date and cover. A merge or successful build is not proof of publication.
 
 **Private records.** This repository is public. Keep registers, QA records, analytics and credentials out of it.
