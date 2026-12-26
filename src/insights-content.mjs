@@ -4229,7 +4229,7 @@ export const insightArticles = [
         <tr><td data-th="Type of engagement">Growing brand, multi-channel</td><td data-th="Illustrative monthly fee budget">₹75,000 – ₹1,50,000</td></tr>
         <tr><td data-th="Type of engagement">Established brand, full programme</td><td data-th="Illustrative monthly fee budget">₹1,50,000 – ₹2,50,000+</td></tr>
       </tbody>
-    </table><p class="price-note">Agency fees only, drawn from current published market sources — market observation, not established fact, and not a Tilth price list. Outliers in both directions are common.</p></div>
+    </table><p class="price-note">Agency fees only. These are illustrative budgeting figures, not verified market rates, vendor quotations or Tilth's prices. Actual quotes may be higher or lower.</p></div>
 
     <p>These are <em>agency fees</em> — the cost of strategy and execution. They almost never include the money you spend on ads, which is where most budgets actually blow up.</p>
 
