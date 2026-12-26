@@ -125,7 +125,7 @@ export const insightHub = {
                     },
                     {
                         "@type": "BlogPosting",
-                        "headline": "How much does a digital marketing agency cost in India? (2026 guide)",
+                        "headline": "How much does a digital marketing agency cost in India?",
                         "url": "https://wearetilth.com/insights/marketing-agency-cost-india/",
                         "datePublished": "2026-06-23",
                         "author": {
@@ -388,7 +388,7 @@ export const insightHub = {
       slug: "marketing-agency-cost-india", href: "/insights/marketing-agency-cost-india/", cat: "hiring",
       catLabel: `Hiring &amp; Agencies`,
       title: `How much does a digital marketing agency cost in India?`,
-      excerpt: `An honest 2026 breakdown — illustrative retainer budgets, pricing by scope, what's included versus ad spend, and how to budget without overpaying for a thin package.`,
+      excerpt: `Published monthly fees from named Indian providers, what they leave out, and how to compare two quotes.`,
       meta: `8 min read · 23 Jun 2026`,
       read: `Read the article →`,
       img: `<img class="blog-card__media" src="/assets/insight-cards/marketing-agency-cost-india.webp" alt="" loading="lazy" width="1200" height="630">`
@@ -4059,21 +4059,21 @@ export const insightArticles = [
     readTime: "8 min read",
     date: "23 Jun 2026",
     h1: `How much does a digital marketing agency cost in India?`,
-    standfirst: `It's the first question every founder asks and the hardest to get a straight answer to. Here's an honest breakdown of what a digital marketing agency costs in India — illustrative budgeting scenarios, why scope matters, what separates fee from ad spend, and the questions that make two quotes comparable.`,
+    standfirst: `Most pricing guides give you a range without saying whose prices they are. This one compares monthly fees that named Indian providers publish themselves, then shows what those fees leave out.`,
     bylineImg: ``,
     bylineWho: `Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy`,
     meta: {
-      "title": "How Much Does a Digital Marketing Agency Cost in India? (2026 Guide) | Tilth",
-      "description": "What a digital marketing agency costs in India: illustrative retainer budgets, why scope matters, fee versus ad spend, pricing models, and what really drives the number.",
+      "title": "Digital Marketing Agency Charges in India: Published Prices Compared | Tilth",
+      "description": "Named Indian providers' published monthly fees for SEO, ads and social media, what each price leaves out, and how to work out the full cost with ad spend and GST.",
       "canonical": "https://wearetilth.com/insights/marketing-agency-cost-india/",
       "robots": "index, follow",
-      "ogTitle": "How much does a digital marketing agency cost in India? (2026 guide)",
-      "ogDescription": "Illustrative retainer budgets, why scope matters, fee versus ad spend, and what really drives the number.",
+      "ogTitle": "How much does a digital marketing agency cost in India?",
+      "ogDescription": "Published monthly fees from named Indian providers, what they leave out, and how to compare two quotes.",
       "ogType": "article",
       "ogImage": "https://wearetilth.com/assets/insight-cards/marketing-agency-cost-india.webp",
       "ogLocale": null,
-      "twTitle": "How much does a digital marketing agency cost in India? (2026 guide)",
-      "twDescription": "Typical retainers, pricing models, ad spend vs fees, and how to compare two quotes honestly.",
+      "twTitle": "How much does a digital marketing agency cost in India?",
+      "twDescription": "Published monthly fees from named Indian providers, what they leave out, and how to compare two quotes.",
       "twImage": "https://wearetilth.com/assets/insight-cards/marketing-agency-cost-india.webp"
 },
     schema: [
@@ -4105,11 +4105,11 @@ export const insightArticles = [
                   },
                   {
                         "@type": "BlogPosting",
-                        "headline": "How much does a digital marketing agency cost in India? (2026 guide)",
-                        "description": "What a digital marketing agency costs in India: illustrative retainer budgets, why scope matters, fee versus ad spend, pricing models, and what really drives the number.",
+                        "headline": "How much does a digital marketing agency cost in India?",
+                        "description": "Named Indian providers' published monthly fees for SEO, ads and social media, what each price leaves out, and how to work out the full cost with ad spend and GST.",
                         "image": "https://wearetilth.com/assets/insight-cards/marketing-agency-cost-india.webp",
                         "datePublished": "2026-06-23",
-                        "dateModified": "2026-12-23",
+                        "dateModified": "2026-12-26",
                         "inLanguage": "en-IN",
                         "url": "https://wearetilth.com/insights/marketing-agency-cost-india/",
                         "mainEntityOfPage": "https://wearetilth.com/insights/marketing-agency-cost-india/",
@@ -4193,95 +4193,156 @@ export const insightArticles = [
             ]
       }
 ],
-    faqHeading: `Marketing agency cost in India — FAQs`,
+    faqHeading: `Marketing agency cost in India: FAQs`,
     faq: [
       { q: `How much does a digital marketing agency cost in India per month?`,
-        a: `<p>There is no single verified market rate in this guide. Our illustrative monthly fee budgets span ₹15,000 to ₹2,50,000+ for different scopes; they are not market averages or actual quotations. Ask for a written scope and confirm whether media spend is excluded.</p>` },
+        a: `<p>In the published plans compared here, checked on 26 December 2026, prices start at ₹10,000 a month for local SEO or a small Google Ads account. The largest multi-service programme starts at ₹2,00,000 a month. This is the spread of the plans listed, not a market average, and GST treatment varies.</p>` },
+      { q: `How much does SEO cost in India?`,
+        a: `<p>The five providers compared here publish monthly SEO plans from ₹10,000 up to a starting price of ₹1,20,000. Separately, Nico Digital reports a median of ₹75,000 before GST across 53 SEO and AI search retainers it quoted between March 2025 and November 2026.</p>` },
       { q: `Is ad spend included in the agency fee?`,
-        a: `<p>Usually no. You pay a management fee or retainer for strategy and execution, and the ad budget goes directly to Google, Meta or other platforms on top. Always confirm whether a quote includes media spend — and whether tools, creative production and landing pages sit inside or outside the fee.</p>` },
-      { q: `Why do agency prices vary so much?`,
-        a: `<p>Because "agency" covers wildly different amounts of work. Price moves with channel count, monthly creative volume, whether tracking and analytics are included, whether landing pages and CRO are in scope, geography, reporting depth, how much senior time you actually get, and the media budget being managed.</p>` },
-      { q: `Is a cheaper agency a good idea?`,
-        a: `<p>Sometimes, if the scope genuinely matches what you need. The risk isn't the price but what gets quietly left out at that price — usually the unglamorous foundation work. You pay less monthly and lose more ad spend to decisions made on numbers you can't trust.</p>` },
-      { q: `How much should a small business or startup budget?`,
-        a: `<p>Work from what you can sustain for several months, split explicitly into fee and media budget, and make sure both can run long enough to evaluate the objective you actually agreed. Where that objective is bidding performance, <a href=\"https://support.google.com/google-ads/answer/7065882\">Google's 30-conversion guidance</a> (50 for Target ROAS) is one useful signal. For low-volume or long-cycle businesses, whether those conversions became qualified pipeline and revenue usually matters more than reaching any particular count.</p>` },
+        a: `<p>Not in any of the six ads management plans compared here. You pay the ad budget separately. Ask about creative, landing pages and tools as well, because those may also be extra.</p>` },
+      { q: `Do agency prices in India include GST?`,
+        a: `<p>Some do and some don't. Of the nine price lists compared here, two include GST, five add it on top and two don't say. Ask before you compare, because 18% on a ₹50,000 fee adds ₹9,000 a month.</p>` },
       { q: `How much does Tilth charge?`,
-        a: `<p>The first conversation is free, so pricing reflects what actually needs fixing — not a one-size package. If the problem needs deeper diagnosis, we’ll scope a paid <a href="/contact/">Foundation Audit</a> around it. A typical audit takes 1–2 weeks, depending on scope.</p>` },
+        a: `<p>We don't publish a fixed price, so we aren't in the tables above. The first conversation is free. If the problem needs deeper diagnosis, we'll scope a paid <a href="/contact/">Foundation Audit</a> around it. A typical audit takes 1 to 2 weeks, depending on scope.</p>` },
     ],
     bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
-    cta: { heading: `Find out what you actually need to spend`, body: `A Foundation Audit shows you what's working, what's leaking, and what's worth paying to fix first — so you scope an agency around reality, not a guess. No pitch attached.`,
+    cta: { heading: `Find out what you actually need to spend`, body: `A Foundation Audit shows you what's working, what's leaking, and what's worth paying to fix first, so you scope an agency around reality, not a guess. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
-    bodyHtml: `<p>Ask five agencies what they charge and you'll get five wildly different numbers — ₹15,000 here, ₹2,00,000 there — for what sounds like the same thing. The confusion is real and it's expensive: brands either overpay for a thin retainer or underpay for a package that quietly does very little. This guide sets out what a <strong>digital marketing agency costs in India</strong>, where those numbers come from, and how to make two quotes actually comparable.</p>
+    bodyHtml: `<p>In the published plans compared below, a <strong>digital marketing agency in India</strong> charges from ₹10,000 a month for local SEO or a small Google Ads account. The largest multi-service programme starts at ₹2,00,000 a month. Every ads plan here excludes ad spend, and five of the nine price lists add GST on top.</p>
+    <p>That is the spread of the plans listed on this page. It is not a market average, because agencies that publish their prices may not be typical of those that don't.</p>
 
-    <h2>First, an honest note about the numbers</h2>
-    <p>Agency fees vary with scope, seniority and the work included. We do not have a representative independent survey of Indian agency rates to establish a market average. The examples below are <strong>illustrative budgeting scenarios</strong>, not measured market rates, vendor quotations or Tilth's pricing. The useful comparison is the actual scope, deliverables and exclusions in a written quote.</p>
+    <h2>What Indian agencies publish</h2>
+    <p>We checked these pages on 26 December 2026 and included a price only where the provider states it as its own. We left out general "market ranges" with no named source, and providers whose own pages gave conflicting figures. Plans differ in scope, so read across each row before comparing the last column.</p>
 
-    <h2>Illustrative monthly fee budgets</h2>
-    <p>The following hypothetical budgets show how you might compare differently scoped engagements. They are starting points for a budgeting discussion, not verified market benchmarks.</p>
-
-    <div data-tbl><table class="price-table">
+    <h3>SEO</h3>
+    <div data-tbl><table data-stack class="price-table">
       <thead>
-        <tr><th>Type of engagement</th><th>Illustrative monthly fee budget</th></tr>
+        <tr><th>Provider</th><th>What the price covers</th><th>GST</th><th>Published monthly fee</th></tr>
       </thead>
       <tbody>
-        <tr><td data-th="Type of engagement">Freelancer / solo specialist</td><td data-th="Illustrative monthly fee budget">₹15,000 – ₹50,000</td></tr>
-        <tr><td data-th="Type of engagement">Small business / early-stage startup</td><td data-th="Illustrative monthly fee budget">₹25,000 – ₹75,000</td></tr>
-        <tr><td data-th="Type of engagement">Growing brand, multi-channel</td><td data-th="Illustrative monthly fee budget">₹75,000 – ₹1,50,000</td></tr>
-        <tr><td data-th="Type of engagement">Established brand, full programme</td><td data-th="Illustrative monthly fee budget">₹1,50,000 – ₹2,50,000+</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://codingclave.com/blog/digital-marketing-cost-india">Codingclave</a>, Lucknow</span></td><td data-th="What the price covers">Three plans, starting with local SEO</td><td data-th="GST">Included</td><td data-th="Published monthly fee">₹10,000 / ₹25,000 / ₹45,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://digitalbraino.com/packages/">Digital Braino</a>, Indore</span></td><td data-th="What the price covers">Three plans, from 10 keywords and 8 blogs to 60+ keywords and 25 blogs</td><td data-th="GST">Not stated</td><td data-th="Published monthly fee">₹15,000 to ₹60,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://gauravtiwari.org/freelance-seo-services/">Gaurav Tiwari</a>, freelancer</span></td><td data-th="What the price covers">Three plans; the upper two add content and link building</td><td data-th="GST">Included</td><td data-th="Published monthly fee">₹25,000 / ₹50,000 / ₹1,00,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://www.aerobusinesssolutions.com/packages/">Aero Business Solutions</a>, Bengaluru</span></td><td data-th="What the price covers">Three tiers, described as starting budgets rather than fixed quotes</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">From ₹35,000 / ₹65,000 / ₹1,20,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">Social Orange</a>, Bengaluru</span></td><td data-th="What the price covers">One SEO retainer</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹45,000</td></tr>
       </tbody>
-    </table><p class="price-note">Agency fees only. These are illustrative budgeting figures, not verified market rates, vendor quotations or Tilth's prices. Actual quotes may be higher or lower.</p></div>
+    </table></div>
 
-    <p>These are <em>agency fees</em> — the cost of strategy and execution. They almost never include the money you spend on ads, which is where most budgets actually blow up.</p>
+    <h3>Google and Meta ads management</h3>
+    <div data-tbl><table data-stack class="price-table">
+      <thead>
+        <tr><th>Provider</th><th>What the price covers</th><th>GST</th><th>Published monthly fee</th></tr>
+      </thead>
+      <tbody>
+        <tr><td data-th="Provider"><span><a href="https://codingclave.com/blog/digital-marketing-cost-india">Codingclave</a>, Lucknow</span></td><td data-th="What the price covers">Google Search ads only, by size of ad spend, up to ₹1,50,000</td><td data-th="GST">Included</td><td data-th="Published monthly fee">₹10,000 / ₹15,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://digitalbraino.com/packages/">Digital Braino</a>, Indore</span></td><td data-th="What the price covers">One platform, two platforms, or all platforms</td><td data-th="GST">Not stated</td><td data-th="Published monthly fee">₹15,000 / ₹25,000 / ₹35,000 or 15% of ad spend, whichever is higher</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://www.aerobusinesssolutions.com/packages/">Aero Business Solutions</a>, Bengaluru</span></td><td data-th="What the price covers">Three tiers, described as starting budgets</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">From ₹25,000 / ₹45,000 / ₹75,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">Social Orange</a>, Bengaluru</span></td><td data-th="What the price covers">Management only; with creative; full funnel</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹35,000 / ₹65,000 / ₹1,50,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://kohinoorr.in/performance-marketing-agency/">Kohinoorr</a>, Delhi NCR</span></td><td data-th="What the price covers">Meta alone; Meta and Google together</td><td data-th="GST">Not stated</td><td data-th="Published monthly fee">From ₹35,000 / ₹55,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://digistreetmedia.com/google-ads-agency-india/">Digistreet Media</a>, Noida</span></td><td data-th="What the price covers">Google Ads management. Creative and landing pages are quoted separately</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹50,000 or 15% of ad spend, whichever is higher</td></tr>
+      </tbody>
+    </table><p class="price-note">Management fees only. In all six cases you pay the ad budget separately. Digistreet Media's percentage falls once ad spend reaches ₹20 lakh a month.</p></div>
 
-    <h2>Agency fee vs ad spend — the part everyone confuses</h2>
-    <p>Digital marketing pricing in India is really two numbers stacked together:</p>
+    <h3>Social media</h3>
+    <div data-tbl><table data-stack class="price-table">
+      <thead>
+        <tr><th>Provider</th><th>What the price covers</th><th>GST</th><th>Published monthly fee</th></tr>
+      </thead>
+      <tbody>
+        <tr><td data-th="Provider"><span><a href="https://www.thedigitalsmarts.com/packages-social.php">The Digital Smarts</a>, Siliguri</span></td><td data-th="What the price covers">From one platform and 12 posts to five platforms and 30 posts</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹12,999 / ₹24,999 / ₹49,999</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://www.themediaverse.in/digital-marketing/social-media-marketing">The Mediaverse</a>, Bengaluru</span></td><td data-th="What the price covers">From 12 posts and 4 reels to 20 posts and 12 reels</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹30,000 / ₹55,000 / ₹1,00,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://www.aerobusinesssolutions.com/packages/">Aero Business Solutions</a>, Bengaluru</span></td><td data-th="What the price covers">Three tiers, described as starting budgets</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">From ₹30,000 / ₹55,000 / ₹95,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">Social Orange</a>, Bengaluru</span></td><td data-th="What the price covers">Retainer for B2B companies</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹85,000</td></tr>
+      </tbody>
+    </table></div>
+
+    <p>For several services under one fee, Aero Business Solutions lists digital marketing from ₹75,000, ₹1,25,000 and ₹2,00,000 a month, with taxes extra. Social Orange lists a full package for early-stage D2C brands at ₹95,000 plus GST.</p>
+
+    <h3>What one agency actually quoted</h3>
+    <p>A price list is not a quote. <a href="https://www.nicodigital.com/seo-pricing-india/">Nico Digital</a> has published something rarer: figures from 53 monthly SEO and AI search retainers it quoted between March 2025 and November 2026. The median was ₹75,000 before GST, and the middle half fell between ₹50,000 and ₹1,00,000. The agency says plainly that this is its own pricing, not the market's, and it counts proposals whether or not the client signed.</p>
+
+    <h2>The same price can mean two different bills</h2>
+    <p>Codingclave and Social Orange both list an SEO plan at ₹45,000 a month. Codingclave's price includes 18% GST. Social Orange's doesn't, so the invoice comes to ₹53,100. The scopes differ too, but the tax alone puts ₹8,100 a month between two prices that look identical.</p>
+    <p>Put every quote on the same basis before you compare it. To remove GST from a price that includes it, divide by 1.18. If your business is GST-registered, ask your accountant whether you can claim the tax back, because that decides which figure matters to you.</p>
+
+    <h2>Agency fee and ad spend are separate costs</h2>
     <ul>
-      <li><strong>The agency fee (or retainer):</strong> what you pay the agency to plan, build and run the work.</li>
-      <li><strong>The ad spend (media budget):</strong> what you pay directly to Google, Meta and other platforms to show your ads.</li>
+      <li><strong>The agency fee</strong> pays for planning, building and running the work.</li>
+      <li><strong>The ad spend</strong> goes to Google, Meta or another platform to show your ads.</li>
     </ul>
-    <p>When an agency quotes "₹40,000 a month," ask the next question immediately: <em>does that include ad spend?</em> Almost always it doesn't — and the media budget is yours to lose if the measurement underneath it is wrong. Ask the same about tools, creative production and landing pages.</p>
-
-    <blockquote>The fee is what you pay to run the engine. The ad spend is the fuel. Confusing the two is how budgets quietly double.</blockquote>
+    <p>The fee is the number agencies advertise. Your finance team will see something larger. Here is a made-up month for a small business running ads through an agency:</p>
+    <div data-tbl><table class="budget-table">
+      <thead>
+        <tr><th>Monthly cost</th><th>Example amount</th></tr>
+      </thead>
+      <tbody>
+        <tr><td data-th="Monthly cost">Agency fee</td><td data-th="Example amount">₹50,000</td></tr>
+        <tr><td data-th="Monthly cost">Ad spend</td><td data-th="Example amount">₹1,00,000</td></tr>
+        <tr><td data-th="Monthly cost">Creative production</td><td data-th="Example amount">₹20,000</td></tr>
+        <tr><td data-th="Monthly cost">Subtotal</td><td data-th="Example amount">₹1,70,000</td></tr>
+        <tr><td data-th="Monthly cost">GST at 18%</td><td data-th="Example amount">₹30,600</td></tr>
+        <tr><td data-th="Monthly cost">Total leaving your account</td><td data-th="Example amount">₹2,00,600</td></tr>
+      </tbody>
+    </table><p class="price-note">An invented example to show the arithmetic, not a typical budget. It assumes every supplier charges 18% GST.</p></div>
+    <p>The ₹50,000 fee is about a quarter of what leaves the account. Google applies <a href="https://support.google.com/google-ads/answer/2375370?hl=en">18% GST to advertising bought in India</a>, with exceptions such as Special Economic Zones, so the tax falls on the ad budget as well as the fee.</p>
 
     <h2>The four pricing models</h2>
     <ul>
-      <li><strong>Monthly retainer.</strong> A fixed fee for an agreed scope — most common, easiest to budget for. The risk is scope drift, so the scope document matters more than the number.</li>
-      <li><strong>Project-based.</strong> A one-off fee for a defined deliverable: a website, a campaign build, an audit. Good for bounded needs, and for testing a relationship before committing to a retainer.</li>
-      <li><strong>Percentage of media spend.</strong> The fee is a negotiated percentage of media spend, sometimes with a minimum fee. For example, at an illustrative 10% of ₹5 lakh in monthly media spend, the management fee would be ₹50,000; this is arithmetic, not a market rate. The structural caution: it pays more when you spend more, which is a weak incentive at exactly the moment you want someone arguing for restraint.</li>
-      <li><strong>Performance-linked or hybrid.</strong> A lower base plus a share of results. Attractive in principle, and only as honest as the tracking that measures the result — so the measurement needs to be independent of whoever gets paid on it. Agree the data source before the percentage.</li>
+      <li><strong>Monthly retainer.</strong> A fixed fee for an agreed scope. It is easy to budget for, but the scope can drift, so the document describing the work matters as much as the number.</li>
+      <li><strong>Project fee.</strong> One price for a defined job such as a website, a campaign build or an audit. It suits a bounded need, and it lets you test a working relationship before signing a retainer.</li>
+      <li><strong>Percentage of ad spend.</strong> The fee rises with your budget, often with a minimum. The agency earns more when you spend more, which is awkward when the right advice is to spend less.</li>
+      <li><strong>Performance-linked or hybrid.</strong> A lower base plus a share of results. Agree which system counts the results, and who controls it, before you discuss the percentage.</li>
     </ul>
 
-    <h2>What actually moves the price</h2>
-    <p>Two quotes can differ by ten times for entirely legitimate reasons. Roughly in order of impact:</p>
+    <h3>Check the minimum fee before the percentage</h3>
+    <p>A percentage only tells you the price once your ad spend clears the minimum. Digistreet Media's published rule, the higher of 15% or ₹50,000, works out like this:</p>
+    <div data-tbl><table data-stack class="price-table">
+      <thead>
+        <tr><th>Monthly ad spend</th><th>15% of spend</th><th>Fee charged</th><th>Fee as a share of spend</th></tr>
+      </thead>
+      <tbody>
+        <tr><td data-th="Monthly ad spend">Spend of ₹1,00,000</td><td data-th="15% of spend">₹15,000</td><td data-th="Fee charged">₹50,000</td><td data-th="Fee as a share of spend">50%</td></tr>
+        <tr><td data-th="Monthly ad spend">Spend of ₹2,00,000</td><td data-th="15% of spend">₹30,000</td><td data-th="Fee charged">₹50,000</td><td data-th="Fee as a share of spend">25%</td></tr>
+        <tr><td data-th="Monthly ad spend">Spend of ₹5,00,000</td><td data-th="15% of spend">₹75,000</td><td data-th="Fee charged">₹75,000</td><td data-th="Fee as a share of spend">15%</td></tr>
+      </tbody>
+    </table><p class="price-note">Our arithmetic from the published rule, before GST.</p></div>
+    <p>The 15% rate doesn't apply until you spend about ₹3,33,000 a month. Below that, you are paying a flat ₹50,000. That may be fair for the work involved, but compare it with other flat fees, not with other percentages.</p>
+
+    <h2>What moves the price</h2>
+    <p>The SEO plans above run from ₹10,000 to ₹1,20,000 a month. These are the parts of the scope to check when two quotes are far apart:</p>
     <ul>
-      <li><strong>Number of channels.</strong> One channel done properly costs far less than an integrated programme — and is often the better early buy.</li>
-      <li><strong>Creative volume.</strong> The most underestimated line. A few static assets a month and a continuous video testing cadence are different businesses.</li>
-      <li><strong>Tracking and analytics work.</strong> Real engineering effort. Missing from the quote usually means missing from the work.</li>
-      <li><strong>Landing pages and CRO.</strong> Whether anyone is allowed to change the page the traffic lands on, and whether building and testing it is in scope.</li>
-      <li><strong>Geography.</strong> One city, pan-India, or India plus an international market in parallel.</li>
-      <li><strong>Reporting complexity.</strong> A monthly summary costs less than dashboards, cohort views and a board pack.</li>
-      <li><strong>Seniority and strategy time.</strong> Whether the people who pitched do the work — more often the gap between two identical-looking retainers than anything else.</li>
-      <li><strong>Media spend under management.</strong> Bigger budgets mean more governance: often a lower percentage, a higher absolute fee.</li>
-      <li><strong>Lifecycle and CRM scope.</strong> Email, WhatsApp and retention are a separate discipline; in or out changes the number materially.</li>
+      <li><strong>Channels.</strong> One channel needs less work than a programme across search, social and email.</li>
+      <li><strong>Creative volume.</strong> A few static posts and a steady run of tested video are different jobs. The Mediaverse's plans, for example, step up from 4 reels a month to 12.</li>
+      <li><strong>Tracking and analytics.</strong> If setup and checks aren't in the quote, ask who will do them.</li>
+      <li><strong>Landing pages.</strong> Find out whether the agency can change the page your ads lead to, and whether that work is included.</li>
+      <li><strong>Seniority.</strong> Ask how many hours you get from the people who pitched to you.</li>
+      <li><strong>Markets.</strong> Extra cities, languages or countries add research, creative and reporting.</li>
+      <li><strong>Reporting.</strong> A monthly summary takes less time than dashboards and a board pack.</li>
     </ul>
-    <p>Most of these are scope questions, not quality questions — which is the useful insight. You can't tell whether a price is fair until you know which of the nine it covers. The full span of what might be in scope is laid out across our <a href="/services/">growth marketing services</a>, and that's a fair checklist to take into any agency conversation, including ones that aren't with us.</p>
+    <p>Our <a href="/services/">growth marketing services</a> page shows the range of work that could be in scope. Use it as a checklist with any agency.</p>
 
-    <h2>How to make two quotes comparable</h2>
-    <p>Most founders compare the monthly figure and nothing else, which is how a cheap retainer wins and then disappoints. Five questions do most of the work:</p>
+    <h2>How to compare two quotes</h2>
+    <p>Ask each agency the same questions and put the answers side by side:</p>
     <ol>
-      <li><strong>What's inside the fee and what's billed separately?</strong> Media, tools, creative, landing pages, tracking.</li>
-      <li><strong>Who does the work, and how much of their month do I get?</strong> Named people and rough hours, not titles.</li>
-      <li><strong>What happens in month one?</strong> A credible answer <a href="/insights/first-90-days-new-ad-account/">audits and fixes measurement before scaling spend</a>. "We'll launch campaigns in week one" is a warning, not a feature.</li>
-      <li><strong>What are we measuring, and in whose system?</strong> If the agency's dashboard is the only scoreboard, you don't have one.</li>
-      <li><strong>What's the exit?</strong> Notice period, and who owns the accounts, pixels, tags and creative files afterwards. In writing.</li>
+      <li><strong>Is GST included?</strong> Convert both prices to the same basis.</li>
+      <li><strong>What is billed separately?</strong> Check ad spend, creative, landing pages, tools and setup.</li>
+      <li><strong>Is there a minimum fee?</strong> Work out what you would pay at your real ad budget.</li>
+      <li><strong>Who does the work, and for how long?</strong> Ask for names and rough hours.</li>
+      <li><strong>What happens in month one?</strong> Look for <a href="/insights/first-90-days-new-ad-account/">measurement checks before any increase in spend</a>.</li>
+      <li><strong>How will we see what the platform charged?</strong> Google's <a href="https://support.google.com/adspolicy/answer/6086450?hl=en-GB">third-party policy</a> requires agencies that charge a management fee to tell new customers in writing before the first sale. When they share Google cost data, it must show the exact amount Google charged, without their own fees.</li>
+      <li><strong>What happens if we leave?</strong> Get the notice period in writing, along with who owns the ad accounts, tags and creative files.</li>
     </ol>
-    <p>We've written separately on <a href="/insights/questions-before-hiring-marketing-agency/">the questions worth asking before you hire</a> and on <a href="/insights/agency-vs-freelancer-vs-inhouse/">choosing between an agency, a freelancer and an in-house hire</a> — often the real decision hiding behind a pricing question.</p>
+    <p>If you're still choosing a provider, see our <a href="/insights/questions-before-hiring-marketing-agency/">questions to ask before hiring a marketing agency</a>. If you aren't sure an agency is the right answer, compare <a href="/insights/agency-vs-freelancer-vs-inhouse/">an agency, a freelancer and an in-house hire</a> first.</p>
 
-    <h2>Why the cheapest option is often the most expensive</h2>
-    <p>A very cheap retainer isn't automatically bad; it's automatically narrow. Something was left out to reach that price, and in our experience it's rarely the visible work — the posts, the campaign launches — and almost always the invisible work: tracking, attribution, targeting discipline. You save on the fee and lose a multiple of it on media spent against numbers nobody verified. When founders tell me their marketing "isn't working", the retainer size is rarely the cause; it's that <a href="/insights/ga4-conversion-tracking/">the numbers underneath were never right</a>. Which is why <a href="/services/performance-marketing/">performance marketing</a> that can't show you its own measurement isn't performance marketing.</p>
+    <h2>When a cheap plan is enough</h2>
+    <p>A low price usually means a narrow scope, and a narrow scope can be exactly right. A local business that needs one channel looked after has little use for a six-figure retainer.</p>
+    <p>The trouble starts when the plan leaves out something you depend on. If nobody is responsible for tracking, a saving on the fee can be lost in ad spend you can't evaluate. Before you sign a low-cost ads plan, <a href="/insights/ga4-conversion-tracking/">check that your conversions are recorded correctly</a> or agree who will do it. The same check belongs in any <a href="/services/performance-marketing/">performance marketing</a> scope, whatever it costs.</p>
 
-    <h2>How to budget if you're just starting</h2>
-    <p>Rather than anchoring on a published range, work from two things you control. What can the business sustain for several months without flinching — because a relationship cancelled in month two costs the full fee and produces no conclusion. And can the fee and the media budget both run long enough to evaluate whatever you actually agreed to measure? Where that's bidding performance, <a href=\"https://support.google.com/google-ads/answer/7065882\">Google's 30-conversion guidance</a> is one reference point; if you sell few, large deals, whether those conversions became qualified pipeline will tell you more than the count. Either way, if the plan can't fund a fair evaluation of its own objective, the retainer size is the wrong thing to be negotiating. Then, before committing to anyone, get an independent read on whether your tracking and targeting are sound — which is exactly what a <a href="/insights/marketing-foundation-audit/">foundation audit</a> is for.</p>`
+    <h2>Setting your own budget</h2>
+    <p>Start with the total you can sustain for several months, then divide it between the fee, the media and GST. Leaving after two months costs you both fees and may teach you nothing.</p>
+    <p>Next, check that the media share can produce enough results to judge. When evaluating Smart Bidding, Google recommends a period with <a href="https://support.google.com/google-ads/answer/7065882">at least 30 conversions, or 50 for Target ROAS</a>. If you make a few large sales, look at qualified opportunities instead of the raw count.</p>
+    <p>If the budget can't cover both a fee and a fair test, reduce the scope before you haggle over the price. A <a href="/insights/marketing-foundation-audit/">foundation audit</a> can help you decide what to fix first.</p>`
   },
   {
     slug: "marketing-agency-for-d2c-brands",
@@ -4420,7 +4481,7 @@ export const insightArticles = [
       { q: `How do I choose a marketing agency for my D2C brand?`,
         a: `<p>Look for genuine D2C experience with similar brands, a full-funnel approach that values retention (not just acquisition), honest tracking and attribution, reporting tied to revenue and margin, and clear answers on who runs your account. Audit your own measurement first so you can judge their claims against reality.</p>` },
       { q: `How much should a D2C marketing agency cost in India?`,
-        a: `<p>Fees depend on channel scope, creative production, measurement and team seniority. Compare written quotes and separate agency fees from paid-media budgets. Our pricing guide includes illustrative budgets, not a verified market rate. <a href="/insights/marketing-agency-cost-india/">More on pricing here</a>.</p>` },
+        a: `<p>Fees depend on channel scope, creative production, measurement and team seniority. Compare written quotes and separate agency fees from paid-media budgets. Our pricing guide compares fees that named providers publish, with the date checked. <a href="/insights/marketing-agency-cost-india/">More on pricing here</a>.</p>` },
       { q: `Should a D2C brand hire a specialist or a full-service agency?`,
         a: `<p>Early on, a specialist or small full-funnel agency is usually enough. As you scale across paid, SEO, email, and influencer, an integrated agency or a hybrid setup becomes more efficient. Breadth of need decides it, not agency size.</p>` },
       { q: `What's the most important thing to check before hiring?`,
