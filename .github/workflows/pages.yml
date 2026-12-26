@@ -41,6 +41,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # The publish check reads history to confirm that no article that was
+          # ever published has disappeared.
+          fetch-depth: 0
 
       # `git archive HEAD` is the committed tree exactly -- no untracked or
       # ignored files, no .git, and byte-identical to what was reviewed.
