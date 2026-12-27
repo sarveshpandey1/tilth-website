@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2115
+      "wordCount": 2200
     }
   ]
 }
@@ -391,9 +391,13 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>With 20 payers from 400 installs, a 95% confidence interval runs from roughly 3.3% to 7.6%. Break-even sits inside that range, so the data cannot yet tell a losing campaign from a profitable one. The full week's 200 payers from 2,500 installs narrow the range to about 7.0% to 9.1%, clear of break-even.</p>
 
-    <p>Apply the same test to Campaign A. Its 120 payers from 4,000 installs give a range of about 2.5% to 3.6%, which includes its 3.3% break-even. So one week's installs were enough to show that B is above break-even and that its payers cost less than A's. Dividing each CPI by its range puts a payer at about ₹263 to ₹343 in B and ₹420 to ₹596 in A, with no overlap. The same week was not enough to settle whether A loses money, although it probably does.</p>
+    <p>Apply the same test to Campaign A. Its 120 payers from 4,000 installs give a range of about 2.5% to 3.6%, which includes its 3.3% break-even. A is probably losing money, but one week has not settled it.</p>
 
-    <p>These are Wilson score intervals, which most statistics tools will calculate. They cover sampling noise only, not wrong attribution or a cohort that has not finished converting. If you will never have enough volume to separate the options, our guide to <a href="/insights/paid-media-testing-budget/">sizing a testing budget</a> covers what to do instead.</p>
+    <p>The comparison between the two is clearer. Divide each CPI by its range and a payer costs about ₹263 to ₹343 in B and ₹420 to ₹596 in A. The ranges do not overlap, so B's payers are cheaper.</p>
+
+    <p>These are Wilson score intervals, which most statistics tools will calculate. They cover sampling noise only, not wrong attribution or a cohort that has not finished converting. They also treat the ₹450 as exact. If payer value varies widely or rests on a few large customers, repeat the test with a lower figure. Even at the bottom of its range, B covers its media cost as long as each payer contributes about ₹343.</p>
+
+    <p>If you will never have enough volume to separate the options, our guide to <a href="/insights/paid-media-testing-budget/">sizing a testing budget</a> covers what to do instead.</p>
 
     <h2 id="which-in-app-event-should-you-bid-on">Which in-app event should you bid on?</h2>
 
@@ -451,11 +455,11 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p><strong>An install is not always a new user.</strong> Google Analytics records <a href="https://support.google.com/analytics/answer/9234069?hl=en-GB">first_open</a> when someone first launches the app after installing or reinstalling it. It is not a store download count, and a returning customer who reinstalls can look new.</p>
 
-    <p><strong>iPhone campaigns may not give you a 30-day payer count.</strong> Apple's AdAttributionKit reports in <a href="https://developer.apple.com/documentation/adattributionkit/receiving-postbacks-in-multiple-conversion-windows">three windows after first launch</a>: days 0 to 2, 3 to 7 and 8 to 35. Detailed conversion values are available only in the first, and only when the group of similar installs is large enough to protect privacy. The later reports carry a coarse value at most, by default sent one to six days after the window closes, and are not sent at all for the smallest groups. Where that is your only campaign-level source, compare iOS campaigns on an early signal you have validated and check the total against actual iOS payments. Do not put that estimate beside an Android payer count as if they were the same measure.</p>
+    <p><strong>iPhone campaigns may not give you a 30-day payer count.</strong> Apple's AdAttributionKit reports in <a href="https://developer.apple.com/documentation/adattributionkit/receiving-postbacks-in-multiple-conversion-windows">three windows after first launch</a>: days 0 to 2, 3 to 7 and 8 to 35. Detailed conversion values are available only in the first, and only when the group of similar installs is large enough to protect privacy. The later reports carry a coarse value at most. By default they are sent one to six days after the window closes. They need the app to update its conversion value in that window, and are not sent at all for the smallest groups. Where that is your only campaign-level source, compare iOS campaigns on an early signal you have validated and check the total against actual iOS payments. Do not put that estimate beside an Android payer count as if they were the same measure.</p>
 
     <h2 id="what-to-do-in-a-weekly-budget-review">What to do in a weekly budget review</h2>
 
-    <p>Read the table from the top. The first two rows tell you whether the numbers are ready to use. The third catches a loss that the campaign average hides. The fourth settles which campaign gets the next increase, and the rest cover each campaign on its own.</p>
+    <p>Read the table from the top. If two rows fit the same campaign, follow the higher one. The first two rows tell you whether the numbers are ready to use. The third catches a loss that the campaign average hides. The fourth settles which campaign gets the next increase, and the rest cover each campaign on its own.</p>
 
     <div data-tbl=""><table data-stack="" class="price-table">
 <thead>
@@ -475,7 +479,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Cohorts show">The latest increase clearly lost money, even if the average looks fine</td>
-<td data-th="Decision">Return to the previous budget and test new creative or audiences there</td>
+<td data-th="Decision">Return to the previous budget. Do not repeat the increase until new creative or audiences there have lowered the cost per payer</td>
 </tr>
 <tr>
 <td data-th="Cohorts show">One campaign's payers clearly cost less than another's and are worth about the same</td>
@@ -506,7 +510,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </div>
     <p>If the latest increase is too recent or too small to judge, hold the budget there until it has enough payers. If payers in one campaign are worth more than in another, compare contribution after media per rupee spent instead of cost per payer.</p>
 
-    <p>After the first week's cohorts have matured, the table gives B the next increase and A none. A can stay at its test budget until the result is clear or it reaches its loss limit. Moving A's whole ₹60,000 to B at once would be a mistake. On the scaling figures above, B's second ₹60,000 lost ₹12,750, more than the ₹6,000 A lost. Once that loss shows up, the third row sends B back to its earlier budget, however healthy its average looks.</p>
+    <p>After the first week's cohorts have matured, the table gives B the next increase and A none. A can stay at its test budget until the result is clear or it reaches its loss limit. Moving A's whole ₹60,000 to B at once would be a mistake. On the scaling figures above, B's second ₹60,000 lost ₹12,750, more than the ₹6,000 A lost. Once that loss shows up, the third row sends B back to its earlier budget, however healthy its average looks. It stays there until something changes, or until the team tries a much smaller step.</p>
 
     <p>Set the decision date and the maximum acceptable loss before launch, when nobody has a campaign to defend. And remember that attribution assigns credit; it does not prove the ad caused the purchase. When the budget is large enough for that difference to matter, a <a href="/insights/geo-holdout-test-marketing/">geo holdout test</a> is one way to check.</p>
 
