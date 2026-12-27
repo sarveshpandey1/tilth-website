@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2201
+      "wordCount": 2324
     }
   ]
 }
@@ -176,7 +176,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
   <div data-acol>
     <header data-ahead>
       <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Tracking &amp; Attribution</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>Tracking &amp; Attribution</span><span data-dot aria-hidden="true">·</span><span>10 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-28">28 Dec 2026</time></span></div>
+      <div data-postmeta data-meta><span data-pm-sec>Tracking &amp; Attribution</span><span data-dot aria-hidden="true">·</span><span>11 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-28">28 Dec 2026</time></span></div>
       <h1 data-ah1>App user acquisition metrics: when cheap installs cost more</h1>
       <p data-standfirst>A campaign that cuts your cost per install can still make each paying customer more expensive. Here is how to compare app campaigns on what users do after installing, work out the most you can pay, and tell when scaling has stopped paying.</p>
       <div data-byline>
@@ -330,7 +330,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table>
 </div>
-    <p>₹36 is a ceiling for Campaign B, not a bid target. At that price nothing is left for other acquisition costs, overheads or profit. The 30-day window is also a choice. A subscription app with proven renewals can justify a longer one, provided the renewal rate comes from its own cohorts and there is cash to wait. The same logic applied to revenue is covered in our guide to <a href="/insights/break-even-roas/">break-even ROAS</a>.</p>
+    <p>₹36 is a ceiling for Campaign B, not a bid target. At that price nothing is left for other acquisition costs, overheads or profit. The 30-day window is also a choice. Contribution per payer over 30 days is a short-window version of lifetime value (LTV). A subscription app with proven renewals can justify a longer one, provided the renewal rate comes from its own cohorts and there is cash to wait. The same logic applied to revenue is covered in our guide to <a href="/insights/break-even-roas/">break-even ROAS</a>.</p>
 
     <h2 id="what-happens-when-you-scale-the-winner">What happens when you scale the winner?</h2>
 
@@ -395,7 +395,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>The comparison between the two is clearer. Divide each CPI by its range and a payer costs about ₹263 to ₹343 in B and ₹420 to ₹596 in A. The ranges do not overlap, so B's payers are cheaper.</p>
 
-    <p>These are Wilson score intervals, which most statistics tools will calculate. They cover sampling noise only, not wrong attribution or a cohort that has not finished converting. They also treat the ₹450 as exact. If payer value varies widely or rests on a few large customers, repeat the test with a lower figure. Even at the bottom of its range, B covers its media cost as long as each payer contributes about ₹343.</p>
+    <p>These are Wilson score intervals. To get one, enter payers as successes and installs as trials in a confidence interval calculator for proportions, at 95%. They cover sampling noise only, not wrong attribution or a cohort that has not finished converting. They also treat the ₹450 as exact, and assume only payers bring in money. If your app earns from ads too, test average contribution per install against CPI instead. If payer value varies widely or rests on a few large customers, repeat the test with a lower figure. Even at the bottom of its range, B covers its media cost as long as each payer contributes about ₹343.</p>
 
     <p>If you will never have enough volume to separate the options, our guide to <a href="/insights/paid-media-testing-budget/">sizing a testing budget</a> covers what to do instead.</p>
 
@@ -455,7 +455,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p><strong>An install is not always a new user.</strong> Google Analytics records <a href="https://support.google.com/analytics/answer/9234069?hl=en-GB">first_open</a> when someone first launches the app after installing or reinstalling it. It is not a store download count, and a returning customer who reinstalls can look new.</p>
 
-    <p><strong>iPhone campaigns may not give you a 30-day payer count.</strong> Apple's AdAttributionKit reports in <a href="https://developer.apple.com/documentation/adattributionkit/receiving-postbacks-in-multiple-conversion-windows">three windows after first launch</a>: days 0 to 2, 3 to 7 and 8 to 35. Detailed conversion values are available only in the first, and only when the group of similar installs is large enough to protect privacy. The later reports carry a coarse value at most. By default they are sent one to six days after the window closes. They need the app to update its conversion value in that window, and are not sent at all for the smallest groups. Where that is your only campaign-level source, compare iOS campaigns on an early signal you have validated and check the total against actual iOS payments. Do not put that estimate beside an Android payer count as if they were the same measure.</p>
+    <p><strong>iPhone campaigns may not give you a 30-day payer count.</strong> Apple's AdAttributionKit reports in <a href="https://developer.apple.com/documentation/adattributionkit/receiving-postbacks-in-multiple-conversion-windows">three windows after first launch</a>: days 0 to 2, 3 to 7 and 8 to 35. Detailed conversion values are available only in the first, and only when the group of similar installs is large enough to protect privacy. The later reports carry a coarse value at most. By default they are sent one to six days after the window closes. They need the app to update its conversion value in that window, and are not sent at all for the smallest groups. Where that is your only campaign-level source, compare iOS campaigns on an early signal you have validated and check the total against actual iOS payments. In the weekly review, treat the result as a direction, not as proof that a campaign is above break-even. Do not put that estimate beside an Android payer count as if they were the same measure.</p>
 
     <h2 id="what-to-do-in-a-weekly-budget-review">What to do in a weekly budget review</h2>
 
@@ -475,7 +475,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Cohorts show">The users you are judging have not had their full 30 days to pay</td>
-<td data-th="Decision">Wait before judging the payer rate. More spend will not speed this up</td>
+<td data-th="Decision">Hold the budget and judge the latest group that has had 30 days. More spend will not speed this up</td>
 </tr>
 <tr>
 <td data-th="Cohorts show">The campaign's whole range is below break-even</td>
@@ -496,7 +496,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table>
 </div>
-    <p>In the first-week example, B reaches the last row and earns an increase. A stops one row earlier, so its budget holds until the result is clear or it reaches its loss limit. If several campaigns earn an increase and there is not enough money for all of them, start with the lowest cost per payer. Where payers are worth different amounts, compare contribution after media per rupee spent instead.</p>
+    <p>In the first-week example, B reaches the last row and earns an increase. A stops one row earlier, so its budget holds until the result is clear or it reaches its loss limit. If several campaigns earn an increase and there is not enough money for all of them, start with the one whose latest increase brought payers most cheaply, not the one with the best average. For a campaign that has never been increased, use its overall cost and keep the first step small. Where payers are worth different amounts, make the same comparison on contribution after media per rupee spent.</p>
 
     <p>Moving A's whole ₹60,000 to B at once would be a mistake. On the scaling figures above, B's second ₹60,000 lost ₹12,750, more than the ₹6,000 A lost. Its 105 payers from 1,500 installs give a range of about 5.8% to 8.4%, below the 8.9% needed at ₹40 an install. The fourth row would send B back to its earlier budget, however healthy its average looked.</p>
 
@@ -507,7 +507,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <li><strong>Activation is healthy but few users pay.</strong> Check whether the activation event really predicts payment, then look at the paywall, pricing and payment flow.</li>
 </ul>
 
-    <p>Set the decision date and the maximum acceptable loss before launch, when nobody has a campaign to defend. And remember that attribution assigns credit; it does not prove the ad caused the purchase. When the budget is large enough for that difference to matter, a <a href="/insights/geo-holdout-test-marketing/">geo holdout test</a> is one way to check.</p>
+    <p>Set the decision date and the maximum acceptable loss before launch, when nobody has a campaign to defend. Judge on that date, not in the first week the range happens to clear break-even. And remember that attribution assigns credit; it does not prove the ad caused the purchase. When the budget is large enough for that difference to matter, a <a href="/insights/geo-holdout-test-marketing/">geo holdout test</a> is one way to check.</p>
 
     <h2 id="start-with-one-number">Start with one number</h2>
 
