@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2199
+      "wordCount": 2201
     }
   ]
 }
@@ -290,11 +290,11 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </div>
     <p>Campaign A is cheaper per install and still cheaper per activated user. A team that has moved from CPI to cost per activation would put more money into A. It would be buying payers at ₹500 when ₹300 was available.</p>
 
-    <p>So swapping one early metric for another does not solve the problem. An early event earns its place only when you have checked that it predicts the outcome you want. Note too that ₹300 is media cost alone. Full customer acquisition cost (CAC) would add creative, tools, agency fees and salaries.</p>
+    <p>So swapping one early metric for another does not solve the problem. Day-7 retention does point to B here, but an early measure earns its place only when you have checked that it predicts the outcome you want. Note too that ₹300 is media cost alone. Full customer acquisition cost (CAC) would add creative, tools, agency fees and salaries.</p>
 
     <h2 id="how-much-can-you-afford-to-pay-for-an-install">How much can you afford to pay for an install?</h2>
 
-    <p>Work backwards from what a payer is worth in the period you are judging. Assume each first-time payer contributes ₹450 within 30 days, after refunds, store or payment fees and variable servicing costs, but before advertising. Non-payers contribute nothing.</p>
+    <p>Work backwards from what a payer is worth in the period you are judging. Assume each first-time payer contributes ₹450 within 30 days, after refunds, store or payment fees and variable servicing costs, but before advertising. Non-payers contribute nothing. If your app also earns from ads, use the average contribution per install across all users instead. That average is your break-even CPI.</p>
 
     <p><strong>Break-even CPI = install-to-payer rate × contribution per payer.</strong> Turn it around and you get the conversion rate a campaign has to beat at its current price: <strong>break-even payer rate = CPI ÷ contribution per payer.</strong></p>
 
@@ -459,13 +459,13 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <h2 id="what-to-do-in-a-weekly-budget-review">What to do in a weekly budget review</h2>
 
-    <p>Read the table from the top. If two rows fit the same campaign, follow the higher one. The first two rows tell you whether the numbers are ready to use. The third catches a loss that the campaign average hides. The fourth settles which campaign gets the next increase, and the rest cover each campaign on its own.</p>
+    <p>Take one campaign at a time, start at the top and stop at the first row that fits. The range in the table is the 95% range from the sample-size check.</p>
 
     <div data-tbl=""><table data-stack="" class="price-table">
 <thead>
 <tr>
-<th scope="col">What comparable cohorts show</th>
-<th scope="col">Decision</th>
+<th scope="col">What the campaign shows</th>
+<th scope="col">Budget decision</th>
 </tr>
 </thead>
 <tbody>
@@ -474,43 +474,38 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <td data-th="Decision">Freeze major budget changes until you know why</td>
 </tr>
 <tr>
-<td data-th="Cohorts show">Users have not had the full 30 days to pay</td>
+<td data-th="Cohorts show">The users you are judging have not had their full 30 days to pay</td>
 <td data-th="Decision">Wait before judging the payer rate. More spend will not speed this up</td>
 </tr>
 <tr>
-<td data-th="Cohorts show">The latest increase clearly lost money, even if the average looks fine</td>
-<td data-th="Decision">Return to the previous budget. Do not repeat the increase until new creative or audiences there have lowered the cost per payer</td>
+<td data-th="Cohorts show">The campaign's whole range is below break-even</td>
+<td data-th="Decision">Pause it or cut it to a small test. Fix the cause before spending more</td>
 </tr>
 <tr>
-<td data-th="Cohorts show">One campaign's payers clearly cost less than another's and are worth about the same</td>
-<td data-th="Decision">Give it the next increase, if it is above break-even. Raise the other only if there is budget left and it is above break-even too</td>
+<td data-th="Cohorts show">The latest increase's whole range is below break-even, even if the average looks fine</td>
+<td data-th="Decision">Return to the previous budget. Do not repeat the increase until a change has lowered the cost per payer</td>
 </tr>
 <tr>
-<td data-th="Cohorts show">The whole confidence range is above break-even, including for the latest increase</td>
+<td data-th="Cohorts show">Break-even sits inside the range, for the campaign or for its latest increase</td>
+<td data-th="Decision">Hold the budget and collect more installs, up to the loss limit you set</td>
+</tr>
+<tr>
+<td data-th="Cohorts show">The whole range is above break-even, for the campaign and for its latest increase</td>
 <td data-th="Decision">Raise the budget one step, then judge the extra spend on its own</td>
-</tr>
-<tr>
-<td data-th="Cohorts show">Break-even sits inside the confidence range</td>
-<td data-th="Decision">Keep the agreed test budget and collect more installs, up to the loss limit you set</td>
-</tr>
-<tr>
-<td data-th="Cohorts show">The whole confidence range is below break-even</td>
-<td data-th="Decision">Pause the campaign or cut it to a small test. Change the audience, creative or offer before spending more</td>
-</tr>
-<tr>
-<td data-th="Cohorts show">CPI falls and activation falls with it</td>
-<td data-th="Decision">Check audience, placements and what the ad promised before spending more</td>
-</tr>
-<tr>
-<td data-th="Cohorts show">Activation is healthy but few users pay</td>
-<td data-th="Decision">Recheck the activation event, then the paywall, pricing and payment flow</td>
 </tr>
 </tbody>
 </table>
 </div>
-    <p>If the latest increase is too recent or too small to judge, hold the budget there until it has enough payers. If payers in one campaign are worth more than in another, compare contribution after media per rupee spent instead of cost per payer.</p>
+    <p>In the first-week example, B reaches the last row and earns an increase. A stops one row earlier, so its budget holds until the result is clear or it reaches its loss limit. If several campaigns earn an increase and there is not enough money for all of them, start with the lowest cost per payer. Where payers are worth different amounts, compare contribution after media per rupee spent instead.</p>
 
-    <p>After the first week's cohorts have matured, the table gives B the next increase and A none. A can stay at its test budget until the result is clear or it reaches its loss limit. Moving A's whole ₹60,000 to B at once would be a mistake. On the scaling figures above, B's second ₹60,000 lost ₹12,750, more than the ₹6,000 A lost. Once that loss shows up, the third row sends B back to its earlier budget, however healthy its average looks. It stays there until new creative or audiences bring its cost per payer down.</p>
+    <p>Moving A's whole ₹60,000 to B at once would be a mistake. On the scaling figures above, B's second ₹60,000 lost ₹12,750, more than the ₹6,000 A lost. Its 105 payers from 1,500 installs give a range of about 5.8% to 8.4%, below the 8.9% needed at ₹40 an install. The fourth row would send B back to its earlier budget, however healthy its average looked.</p>
+
+    <p>The table sets the budget, not the cause. Two patterns help you find it:</p>
+
+    <ul>
+<li><strong>CPI falls and activation falls with it.</strong> Check the audience, the placements and what the ad promised. This can show up within days, so look for it before the 30 days are over.</li>
+<li><strong>Activation is healthy but few users pay.</strong> Check whether the activation event really predicts payment, then look at the paywall, pricing and payment flow.</li>
+</ul>
 
     <p>Set the decision date and the maximum acceptable loss before launch, when nobody has a campaign to defend. And remember that attribution assigns credit; it does not prove the ad caused the purchase. When the budget is large enough for that difference to matter, a <a href="/insights/geo-holdout-test-marketing/">geo holdout test</a> is one way to check.</p>
 
