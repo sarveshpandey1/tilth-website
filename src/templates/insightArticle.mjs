@@ -43,6 +43,12 @@
 // Nothing else in the graph is touched: BlogPosting, BreadcrumbList and every
 // other field still pass through exactly as published.
 //
+// DATES. The visible dates are read from the BlogPosting node, so the page and
+// its structured data cannot disagree. "Last updated" appears only when
+// dateModified is later than datePublished. Move dateModified (and the sitemap
+// lastmod) for a substantive content change only, never for a cosmetic or
+// technical one. `date` is kept for the hub and must match datePublished.
+//
 // Prototype-only code is not ported: the .dc runtime, reviewArticle, the
 // ART_HTML data block and the review title observer.
 import { insightArticles } from "../insights-content.mjs";
@@ -91,13 +97,38 @@ function faqBlock(a) {
       </section>`;
 }
 
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// "2026-06-23" -> "23 Jun 2026"
+function displayDate(iso, slug) {
+  const time = /^\d{4}-\d{2}-\d{2}$/.test(iso) ? Date.parse(iso) : NaN;
+  if (Number.isNaN(time) || new Date(time).toISOString().slice(0, 10) !== iso) {
+    throw new Error(`${slug}: "${iso}" is not a valid YYYY-MM-DD date`);
+  }
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
+
+function articleDates(a) {
+  const post = a.schema.flatMap(g => g["@graph"] || [g]).find(n => n["@type"] === "BlogPosting");
+  if (!post) throw new Error(`${a.slug}: no BlogPosting node to read dates from`);
+  const { datePublished: published, dateModified: modified } = post;
+  const publishedText = displayDate(published, a.slug);
+  const modifiedText = displayDate(modified, a.slug);
+  if (a.date !== publishedText) throw new Error(`${a.slug}: date "${a.date}" does not match datePublished ${published}`);
+  if (modified < published) throw new Error(`${a.slug}: dateModified ${modified} is before datePublished ${published}`);
+  const dot = `<span data-dot aria-hidden="true">·</span>`;
+  const updated = modified > published ? `${dot}<span>Last updated <time datetime="${modified}">${modifiedText}</time></span>` : "";
+  return `<span>Published <time datetime="${published}">${publishedText}</time></span>${updated}`;
+}
+
 function articleMain(a) {
   return `
 <article data-article id="article" data-depth-label="SHALLOW">
   <div data-acol>
     <header data-ahead>
       <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">${esc(a.section)}</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>${esc(a.section)}</span><span data-dot aria-hidden="true">·</span><span>${esc(a.readTime)}</span><span data-dot aria-hidden="true">·</span><span>${esc(a.date)}</span></div>
+      <div data-postmeta data-meta><span data-pm-sec>${esc(a.section)}</span><span data-dot aria-hidden="true">·</span><span>${esc(a.readTime)}</span><span data-dot aria-hidden="true">·</span>${articleDates(a)}</div>
       <h1 data-ah1>${a.h1}</h1>
       <p data-standfirst>${a.standfirst}</p>
       <div data-byline>${founderPortraitPublic ? `
