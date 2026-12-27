@@ -4306,22 +4306,22 @@ export const insightArticles = [
     faqHeading: `Marketing agency cost in India: FAQs`,
     faq: [
       { q: `How much does a digital marketing agency cost in India per month?`,
-        a: `<p>In the published plans compared here, checked on 27 December 2026, prices start at ₹10,000 a month for local SEO or a small Google Ads account. The highest listed plan is a B2B programme at ₹2,75,000 a month. This is the spread of the plans listed, not a market average, and GST treatment varies.</p>` },
+        a: `<p>In the published plans compared here, checked on 27 December 2026, prices start at ₹10,000 a month for local SEO or a small Google Ads account. The highest listed plan is a B2B programme at ₹2,75,000 a month. This is the spread of the plans compared, not a market average, and GST treatment varies.</p>` },
       { q: `How much does SEO cost in India?`,
-        a: `<p>The three providers compared here publish monthly SEO plans from ₹10,000 to ₹2,45,000. The highest price is for programmatic SEO, which builds large sets of pages; the other plans cost ₹1,00,000 or less. Separately, Nico Digital reports a median of ₹75,000 before GST across 53 SEO and AI search retainers it quoted between March 2025 and November 2026.</p>` },
+        a: `<p>The three providers in our SEO table publish monthly plans from ₹10,000, including GST, to ₹2,45,000 plus GST. The highest price is for programmatic SEO, which builds large sets of pages; the other plans cost ₹1,00,000 or less. Separately, Nico Digital reports a median of ₹75,000 before GST across 53 SEO and AI search retainers it quoted between March 2025 and November 2026.</p>` },
       { q: `How much does digital marketing cost in Bengaluru?`,
-        a: `<p>Two of the providers compared here are based in Bengaluru. SocialOrange lists SEO at ₹45,000 a month and ads management from ₹35,000. Mediaverse Digital lists social media plans from ₹30,000. All three prices are before GST. Two price lists can't show whether Bengaluru costs more than other cities. If you want local help, see how we work as a <a href="/marketing-agency-bengaluru/">marketing agency in Bengaluru</a>.</p>` },
+        a: `<p>Two of the providers compared here are based in Bengaluru. SocialOrange lists SEO from ₹45,000 a month, ads management from ₹35,000 and social media from ₹40,000. Mediaverse Digital <a href="https://www.themediaverse.in/digital-marketing/pricing">lists</a> SEO from ₹40,000, or ₹15,000 for local SEO only, ads management from ₹25,000 and social media from ₹30,000. All of these are before GST. Two price lists can't show whether Bengaluru costs more than other cities. If you want local help, see how we work as a <a href="/marketing-agency-bengaluru/">marketing agency in Bengaluru</a>.</p>` },
       { q: `Is ad spend included in the agency fee?`,
-        a: `<p>Not in any of the four ads management plans compared here. You pay the ad budget separately. Ask about creative, landing pages and tools as well, because those may also be extra.</p>` },
+        a: `<p>No. None of the four ads management providers compared here includes it. You pay the ad budget separately. Ask about creative, landing pages and tools as well, because those may also be extra.</p>` },
       { q: `Do agency prices in India include GST?`,
-        a: `<p>Some do and some don't. Of the seven price lists compared here, two include GST, four add it on top and one doesn't say. Ask before you compare, because 18% on a ₹50,000 fee adds ₹9,000 a month.</p>` },
+        a: `<p>Some do and some don't. Of the seven price lists compared here, two include GST and five add it on top. Ask before you compare, because 18% on a ₹50,000 fee adds ₹9,000 a month.</p>` },
       { q: `How much does Tilth charge?`,
         a: `<p>We don't publish a fixed price, so we aren't in the tables above. The first conversation is free. If the problem needs deeper diagnosis, we'll scope a paid <a href="/contact/">Foundation Audit</a> around it. A typical audit takes 1 to 2 weeks, depending on scope.</p>` },
     ],
     bio: { img: ``, html: `<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.` },
     cta: { heading: `Find out what you actually need to spend`, body: `A Foundation Audit shows you what's working, what's leaking, and what's worth paying to fix first, so you scope an agency around reality, not a guess. No pitch attached.`,
       href: "/contact/", label: `Discuss your growth project` },
-    bodyHtml: `<p>In the published plans compared below, a <strong>digital marketing agency in India</strong> charges from ₹10,000 a month for local SEO or a small Google Ads account. The highest listed plan, a B2B programme covering content, ads and account-based marketing, costs ₹2,75,000 a month. Every ads plan here excludes ad spend, and four of the seven price lists add GST on top.</p>
+    bodyHtml: `<p>In the published plans compared below, a <strong>digital marketing agency in India</strong> charges from ₹10,000 a month for local SEO or a small Google Ads account. The highest listed plan, a B2B programme covering content, ads and account-based marketing, costs ₹2,75,000 a month. Every ads plan here excludes ad spend, and five of the seven price lists add GST on top.</p>
     <div data-tbl><table data-stack class="price-table">
       <thead>
         <tr><th>Service</th><th>Providers compared</th><th>Lowest listed plan</th><th>Highest listed plan</th></tr>
@@ -4332,12 +4332,17 @@ export const insightArticles = [
         <tr><td data-th="Service">Social media</td><td data-th="Providers compared">3</td><td data-th="Lowest listed plan">₹12,999 plus GST</td><td data-th="Highest listed plan">₹1,00,000 plus GST</td></tr>
         <tr><td data-th="Service">Combined packages from SocialOrange</td><td data-th="Providers compared">1</td><td data-th="Lowest listed plan">₹55,000 plus GST</td><td data-th="Highest listed plan">₹2,75,000 plus GST</td></tr>
       </tbody>
-    </table><p class="price-note">Fixed monthly fees from the plans below. Fees set as a percentage of ad spend can go higher.</p></div>
-    <p>That is the spread of the plans listed on this page. It is not a market average, because agencies that publish their prices may not be typical of those that don't.</p>
+    </table><p class="price-note">Published monthly fees from the plans compared below, some of them starting prices. Fees set as a percentage of ad spend can go higher.</p></div>
+    <p>That is the spread of the plans we compared. It is not a market average, because agencies that publish their prices may not be typical of those that don't.</p>
 
     <h2>What Indian agencies publish</h2>
     <p>We checked these pages on 27 December 2026 and included a price only where the provider states it as its own. We left out general "market ranges" with no named source, and providers where we couldn't tell which of several published prices was current.</p>
-    <p>Some of the providers below also show other figures elsewhere on their sites, usually for a particular city or a related service. Treat each price as what the linked page said that day, and get your own in writing. Plans differ in scope too, so read across each row before comparing the last column.</p>
+    <p>To keep the tables short, we took the prices from one service page or price list for each provider and left out optional add-ons. Kohinoorr's GST terms come from its separate pricing guide. The tables therefore don't show everything a provider sells. Other prices on their sites include:</p>
+    <ul>
+      <li><strong>Before GST:</strong> The Digital Smarts lists <a href="https://www.thedigitalsmarts.com/packages-seo.php">SEO from ₹9,999</a> a month, or about ₹11,799 with GST. Mediaverse Digital lists <a href="https://www.themediaverse.in/digital-marketing/pricing">local SEO from ₹15,000, full SEO from ₹40,000 and ads management from ₹25,000</a>. Kohinoorr lists <a href="https://kohinoorr.in/digital-marketing-agency-pricing-india/">SEO and Google Ads management from ₹35,000 each, and social media from ₹30,000</a>. DigiStreet Media lists <a href="https://digistreetmedia.com/seo-company-in-india/">SEO plans from ₹50,000 to ₹2,00,000</a> and three <a href="https://digistreetmedia.com/services/social-media-marketing/">social media plans, starting at ₹1,00,000, ₹1,25,000 and ₹2,00,000</a>. The last two cost more than any social media plan in our table.</li>
+      <li><strong>Including GST:</strong> Gaurav Tiwari lists <a href="https://gauravtiwari.org/services/local-seo-services/">local SEO from ₹18,000</a> a month, and <a href="https://gauravtiwari.org/services/google-ads-services/">Google Ads</a> or <a href="https://gauravtiwari.org/services/facebook-ads-services/">Meta Ads</a> management from ₹20,000 each.</li>
+    </ul>
+    <p>Some providers also show different figures or terms elsewhere on their sites, sometimes for the same service. Treat each price as what the linked page said that day, and get your own in writing. Plans differ in scope too, so read across each row before comparing the last column.</p>
 
     <h3>SEO</h3>
     <div data-tbl><table data-stack class="price-table">
@@ -4347,7 +4352,7 @@ export const insightArticles = [
       <tbody>
         <tr><td data-th="Provider"><span><a href="https://codingclave.com/blog/digital-marketing-cost-india">Codingclave</a>, Lucknow</span></td><td data-th="What the price covers">Three plans, starting with local SEO</td><td data-th="GST">Included</td><td data-th="Published monthly fee">₹10,000 / ₹25,000 / ₹45,000</td></tr>
         <tr><td data-th="Provider"><span><a href="https://gauravtiwari.org/services/freelance-seo-services/">Gaurav Tiwari</a>, freelancer</span></td><td data-th="What the price covers">Three plans; the upper two add content and link building</td><td data-th="GST">Included</td><td data-th="Published monthly fee">₹25,000 / ₹50,000 / ₹1,00,000</td></tr>
-        <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">SocialOrange</a>, Bengaluru</span></td><td data-th="What the price covers">SEO retainer; programmatic SEO</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹45,000 / ₹2,45,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">SocialOrange</a>, Bengaluru</span></td><td data-th="What the price covers">SEO retainer; AI SEO; programmatic SEO</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹45,000 / from ₹50,000 / ₹2,45,000</td></tr>
       </tbody>
     </table><p class="price-note">With 18% GST taken out, Codingclave's plans come to about ₹8,475, ₹21,186 and ₹38,136, and Gaurav Tiwari's to about ₹21,186, ₹42,373 and ₹84,746.</p></div>
 
@@ -4357,13 +4362,14 @@ export const insightArticles = [
         <tr><th>Provider</th><th>What the price covers</th><th>GST</th><th>Published monthly fee</th></tr>
       </thead>
       <tbody>
-        <tr><td data-th="Provider"><span><a href="https://codingclave.com/blog/digital-marketing-cost-india">Codingclave</a>, Lucknow</span></td><td data-th="What the price covers">Google Search ads only, by size of ad spend, up to ₹1,50,000</td><td data-th="GST">Included</td><td data-th="Published monthly fee">₹10,000 / ₹15,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://codingclave.com/blog/digital-marketing-cost-india">Codingclave</a>, Lucknow</span></td><td data-th="What the price covers">Google Search ads only, for ad spend up to ₹50,000; up to ₹1,50,000</td><td data-th="GST">Included</td><td data-th="Published monthly fee">₹10,000 / ₹15,000</td></tr>
         <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">SocialOrange</a>, Bengaluru</span></td><td data-th="What the price covers">Management only; with creative; full funnel</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹35,000 / ₹65,000 / ₹1,50,000</td></tr>
-        <tr><td data-th="Provider"><span><a href="https://kohinoorr.in/performance-marketing-agency/">Kohinoorr</a>, Delhi NCR</span></td><td data-th="What the price covers">Meta alone; Meta and Google together</td><td data-th="GST">Not stated</td><td data-th="Published monthly fee">From ₹35,000 / ₹55,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://kohinoorr.in/performance-marketing-agency/">Kohinoorr</a>, Delhi NCR</span></td><td data-th="What the price covers">Meta alone; Meta and Google together. Its pages differ on what is included (see below)</td><td data-th="GST"><a href="https://kohinoorr.in/digital-marketing-agency-pricing-india/">Extra</a></td><td data-th="Published monthly fee">From ₹35,000 / ₹55,000</td></tr>
         <tr><td data-th="Provider"><span><a href="https://digistreetmedia.com/google-ads-agency-india/">DigiStreet Media</a>, Noida</span></td><td data-th="What the price covers">Google Ads management. Creative and landing pages are quoted separately</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹50,000 or 15% of ad spend, whichever is higher</td></tr>
       </tbody>
     </table><p class="price-note">Management fees only. In all four cases you pay the ad budget separately.</p></div>
-    <p>DigiStreet Media's Google Ads rate falls to 10% of the whole budget at ₹20 lakh a month, 8% at ₹50 lakh and 4% at ₹1 crore. Its <a href="https://digistreetmedia.com/services/social-media-marketing/facebook-marketing/">Facebook</a> and <a href="https://digistreetmedia.com/services/social-media-marketing/instagram-marketing/">Instagram</a> pages list a different fee: ₹75,000 or 10% of ad spend, whichever is higher, plus GST, for budgets up to ₹10 lakh. Ask which one applies if you also need Meta ads.</p>
+    <p>DigiStreet Media's Google Ads rate falls to 10% of the whole budget at ₹20 lakh a month, 8% at ₹50 lakh and 4% at ₹1 crore. Its <a href="https://digistreetmedia.com/meta-ads-agency-india/">Meta ads page</a> uses the same rule, but its <a href="https://digistreetmedia.com/services/social-media-marketing/facebook-marketing/">Facebook</a> and <a href="https://digistreetmedia.com/services/social-media-marketing/instagram-marketing/">Instagram</a> pages list a different fee: ₹75,000 or 10% of ad spend, whichever is higher, plus GST, for budgets up to ₹10 lakh. Ask which rule applies if you also need Meta ads.</p>
+    <p>Kohinoorr's pages differ on scope and on how the fee works. The page in the table lists ad creatives and landing pages as included, and promises a flat monthly fee instead of a percentage of ad spend. Its <a href="https://kohinoorr.in/meta-ads-agency/">Meta ads page</a> says fees start at ₹35,000 a month for a single channel, or ₹50,000 and above with creative production, and that larger budgets move to a percentage fee. Its <a href="https://kohinoorr.in/google-ads-agency/">Google Ads page</a> lists landing pages as included, but its FAQ says they are quoted separately. Get the inclusions and the fee model in writing.</p>
 
     <h3>Social media</h3>
     <div data-tbl><table data-stack class="price-table">
@@ -4378,10 +4384,10 @@ export const insightArticles = [
     </table></div>
 
     <h3>Several services under one fee</h3>
-    <p>SocialOrange also <a href="https://socialorange.in/digital-marketing-pricing-india/">publishes fixed prices for combined work</a>. SEO with Google Ads management costs ₹70,000 a month. For early-stage D2C brands, social content with ads management costs ₹55,000, and a larger content and ads package costs ₹95,000. For B2B companies, its social media retainer costs ₹1,45,000 with paid campaigns added, or ₹2,75,000 for content, ads and account-based marketing together. GST and ad spend are extra on all five.</p>
+    <p>SocialOrange also <a href="https://socialorange.in/digital-marketing-pricing-india/">publishes prices for combined work</a>. SEO with Google Ads management costs ₹70,000 a month. For early-stage D2C brands, social content with ads management costs ₹55,000, and a larger content and ads package costs ₹95,000. For B2B companies, its social media retainer costs ₹1,45,000 with paid campaigns added, or ₹2,75,000 for content, ads and account-based marketing together. GST and ad spend are extra on all five. SocialOrange also describes some of its prices as starting points, on that page and elsewhere, so confirm the figure for your scope.</p>
 
     <h3>What one agency actually quoted</h3>
-    <p>A price list is not a quote. <a href="https://www.nicodigital.com/seo-pricing-india/">Nico Digital</a> has published something rarer: figures from 53 monthly SEO and AI search retainers it quoted between March 2025 and November 2026. The median was ₹75,000 before GST, and the middle half fell between ₹50,000 and ₹1,00,000. The agency says plainly that this is its own pricing, not the market's, and it counts proposals whether or not the client signed.</p>
+    <p>A price list is not a quote. <a href="https://www.nicodigital.com/seo-pricing-india/">Nico Digital</a> has also published figures from 53 monthly SEO and AI search retainers it quoted between March 2025 and November 2026. The median was ₹75,000 before GST, and the middle half fell between ₹50,000 and ₹1,00,000. The agency says plainly that this is its own pricing, not the market's, and it counts proposals whether or not the client signed.</p>
 
     <h2>The same price can mean two different bills</h2>
     <p>Codingclave and SocialOrange both list an SEO plan at ₹45,000 a month. Codingclave's price includes 18% GST. SocialOrange's doesn't, so the invoice comes to ₹53,100. The scopes differ too, but the tax alone puts ₹8,100 a month between two prices that look identical.</p>
@@ -4406,7 +4412,7 @@ export const insightArticles = [
         <tr><td data-th="Monthly cost">Total leaving your account</td><td data-th="Example amount">₹2,00,600</td></tr>
       </tbody>
     </table><p class="price-note">An invented example to show the arithmetic, not a typical budget. It assumes every supplier charges 18% GST.</p></div>
-    <p>The ₹50,000 fee is about a quarter of what leaves the account. Google applies <a href="https://support.google.com/google-ads/answer/2375370?hl=en">18% GST to advertising bought in India</a>, with some exceptions such as Special Economic Zones, so the tax usually falls on the ad budget as well as the fee.</p>
+    <p>The ₹50,000 fee, before GST, is about a quarter of what leaves the account. Google applies <a href="https://support.google.com/google-ads/answer/2375370?hl=en">18% GST to advertising bought in India</a> (choose India in the page's country menu), with some exceptions such as Special Economic Zones, so the tax usually falls on the ad budget as well as the fee.</p>
 
     <h2>The four pricing models</h2>
     <ul>
@@ -4427,11 +4433,11 @@ export const insightArticles = [
         <tr><td data-th="Monthly ad spend">Spend of ₹2,00,000</td><td data-th="15% of spend">₹30,000</td><td data-th="Fee charged">₹50,000</td><td data-th="Fee as a share of spend">25%</td></tr>
         <tr><td data-th="Monthly ad spend">Spend of ₹5,00,000</td><td data-th="15% of spend">₹75,000</td><td data-th="Fee charged">₹75,000</td><td data-th="Fee as a share of spend">15%</td></tr>
       </tbody>
-    </table><p class="price-note">Before GST. The agency publishes the ₹1,00,000 and ₹5,00,000 rows itself; we worked out the ₹2,00,000 row from the same rule.</p></div>
+    </table><p class="price-note">Before GST. DigiStreet Media publishes all three rows in its <a href="https://digistreetmedia.com/blog/performance-marketing-cost-india/">cost guide</a>.</p></div>
     <p>The 15% rate doesn't apply until you spend about ₹3,33,000 a month. Below that, you are paying a flat ₹50,000. That may be fair for the work involved, but compare it with other flat fees, not with other percentages.</p>
 
     <h2>What moves the price</h2>
-    <p>The SEO plans above run from ₹10,000 to ₹2,45,000 a month. These are the parts of the scope to check when two quotes are far apart:</p>
+    <p>The SEO plans in the table above run from ₹10,000 to ₹2,45,000 a month. These are the parts of the scope to check when two quotes are far apart:</p>
     <ul>
       <li><strong>Channels.</strong> One channel needs less work than a programme across search, social and email.</li>
       <li><strong>Creative volume.</strong> A few static posts and a steady run of tested video are different jobs. Mediaverse Digital's plans, for example, step up from 4 reels a month to 12.</li>
@@ -4452,7 +4458,7 @@ export const insightArticles = [
       <li><strong>Who does the work, and for how long?</strong> Ask for names and rough hours.</li>
       <li><strong>What happens in month one?</strong> Look for <a href="/insights/first-90-days-new-ad-account/">measurement checks before any increase in spend</a>.</li>
       <li><strong>How will we see what the platform charged?</strong> Google's <a href="https://support.google.com/adspolicy/answer/6086450?hl=en-GB">third-party policy</a> requires agencies that charge a management fee to tell new customers in writing before the first sale. When they share Google cost data, it must show the exact amount Google charged, without their own fees.</li>
-      <li><strong>What happens if we leave?</strong> Get the notice period in writing, along with who owns the ad accounts, tags and creative files.</li>
+      <li><strong>What is the minimum term, and what happens if we leave?</strong> SocialOrange, for example, asks for six months on most retainers. Get the minimum term and notice period in writing, along with who owns the ad accounts, tags and creative files.</li>
     </ol>
     <p>If you're still choosing a provider, see our <a href="/insights/questions-before-hiring-marketing-agency/">questions to ask before hiring a marketing agency</a>. If you aren't sure an agency is the right answer, compare <a href="/insights/agency-vs-freelancer-vs-inhouse/">an agency, a freelancer and an in-house hire</a> first.</p>
 
@@ -4461,7 +4467,7 @@ export const insightArticles = [
     <p>The trouble starts when the plan leaves out something you depend on. If nobody is responsible for tracking, a saving on the fee can be lost in ad spend you can't evaluate. Before you sign a low-cost ads plan, <a href="/insights/ga4-conversion-tracking/">check that your conversions are recorded correctly</a> or agree who will do it. The same check belongs in any <a href="/services/performance-marketing/">performance marketing</a> scope, whatever it costs.</p>
 
     <h2>Setting your own budget</h2>
-    <p>Start with the total you can sustain for several months, then divide it between the fee, the media and GST. Leaving after two months costs you both fees and may teach you nothing.</p>
+    <p>Start with the total you can sustain for several months, then divide it between the fee, the media and GST. If you leave after two months, you have paid two months of fees and may have learned nothing.</p>
     <p>Next, check that the media share can produce enough results to judge. When evaluating Smart Bidding, Google recommends a period with <a href="https://support.google.com/google-ads/answer/7065882">at least 30 conversions, or 50 for Target ROAS</a>. If you make a few large sales, look at qualified opportunities instead of the raw count.</p>
     <p>If the budget can't cover both a fee and a fair test, reduce the scope before you haggle over the price. A <a href="/insights/marketing-foundation-audit/">foundation audit</a> can help you decide what to fix first.</p>`
   },
