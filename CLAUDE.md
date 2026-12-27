@@ -170,3 +170,34 @@ Arrive for review already balanced, responsive, content-faithful, motion-conside
 2. Services index — approved
 3. One representative service-detail page ← next
 4. Remaining service details → Industries index → industry detail → Work → Approach → Tools hub → tool → Insights hub → article → About → Contact → US regional → global QA
+
+---
+
+## INSIGHTS PUBLISHING (blog work only)
+
+Applies to work on `/insights/`. The design rules above still govern everything else.
+
+**Scope.** An article change touches only: `src/insights-content.mjs`, `src/insights.mjs`, `tools/generate-insight-cards.py` (one registry row), `assets/insight-cards/<slug>.webp`, and the generated article, hub and `sitemap.xml`. No shared CSS, navigation, footer, tracking, consent, URL or architecture changes. If another file seems necessary, get the owner's approval first.
+
+**Release.** Default is REVIEW for unscheduled work; open a draft PR and do not merge without owner authorization. The owner has granted standing authorization for the scheduled Tilth editorial publishing routine only, after the publishing guard is operational on `main` and GitHub enforces the required `Tilth publish validation` check on up-to-date PRs with no bypass. A push to `main` deploys through GitHub Pages, so a merge is a publish. Never push directly to `main`. For the authorized routine, merge only an eligible PR after all editorial, technical and required CI checks pass. At most one planned new article or substantive refresh per day (IST) and at most six per calendar week (Monday to Sunday, IST), targeting five to six; the cap is never a quota and there is no catch-up publishing. Count releases from merged PRs before starting. An urgent factual correction may be released separately without using a slot, limited to the wrong passages and anything that depends on them, and must be recorded. Prioritize existing drafts, retain blocked drafts, and do not create duplicates. The routine may merge only when its own prompt contains the line `Publishing mode: LIVE`, which only the owner sets; without it, prepare drafts and publish nothing. Standing authorization does not cover unrelated website, workflow, permission, credential, billing, or security changes. If the guard or required check is unavailable, hold the PR, continue permitted draft work, and report the specific blocker.
+
+**Topic selection.** Before choosing a topic, check the published articles, open and recent PRs, and the owner's approved topic queue in the private editorial tracker, and compare search intent to prevent duplication and keyword cannibalization. If the tracker is inaccessible, report it and hold any publication whose eligibility cannot be verified. Never create another tracker.
+
+**Sources.** In the same run as the release, open and read every primary source behind a material factual, numerical or pricing claim, including claims carried over from an earlier draft. Read the actual page, in a browser where the page needs one, not a page reader's summary of it, and check the source's other relevant pages for contradictions. Search snippets, cached copies, summaries and AI-generated answers are not evidence. For prices, verify unit, billing period, service scope, currency, tax and date. If a source cannot be opened, remove or qualify the claim; if that does not resolve it, hold publication.
+
+**Editorial.** Byline, bio and schema author: Sarvesh Pandey, Co-Founder | Growth & Strategy. Never state years of experience. British/Indian English, answer early, no filler, no unnecessary em dashes. Never invent statistics, keyword volumes, clients, results or sources. Label hypothetical figures, recompute all arithmetic and link primary sources in the text. Check existing articles for the same intent before writing.
+
+**Quality gate.** Score at least 9.5/10 with no critical failure and no unresolved critical check. Never raise a score to reach the gate; hold the article and state the blocker. Any material factual error or unsupported claim blocks publication, whatever the overall score.
+
+**Independent review.** Before every merge, a separate agent with fresh context must review the built article. The owner requires this agent; do not substitute the writer's own review or a fork of the writer's session. Give it the article, the source links and the review criteria, never the writer's score or reasoning. It opens the sources, recomputes the figures and returns a score, defects, and PASS or HOLD. Its verdict decides; the writer's score is never the final approval. After any substantive correction, repeat the review with a new agent. If a separate review cannot be run, hold publication.
+
+**Build and check.**
+1. Edit the source files, never generated HTML, then run `node build.mjs` twice and confirm identical output.
+2. Confirm no unrelated generated page changed.
+3. Assemble the publish directory as `.github/workflows/pages.yml` does and run `node .github/scripts/assert-publish-dir.mjs <dir>`. It verifies the expected article slugs, page and cover paths, sitemap, hub, metadata, and permitted published files. New articles must update the source, generated pages, cover and sitemap, not edit the guard to pass. Confirm the `Tilth publish validation` check on the latest up-to-date PR has passed; never bypass failed or missing checks.
+4. Render the article and hub at 1440, 768, 390 and 375px in both themes. Check overflow, tables, contrast, focus, fonts and images.
+5. Use the actual publication date in the article, schema, index and sitemap. Set `dateModified` and the sitemap `lastmod` to the release date of the last substantive content change; the page shows it as "Last updated". Never move it for a cosmetic or technical change, including link, layout, image, byline or category edits.
+
+**Done means verified live.** After an authorized merge, check the production article, hub card, sitemap, canonical, schema, byline, date and cover. A merge or successful build is not proof of publication.
+
+**Private records.** This repository is public. Keep registers, QA records, source ledgers, tracker content, analytics and credentials out of it, including commit messages and PR text.
