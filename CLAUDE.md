@@ -196,7 +196,7 @@ Applies to work on `/insights/`. The design rules above still govern everything 
 2. Confirm no unrelated generated page changed.
 3. Assemble the publish directory as `.github/workflows/pages.yml` does and run `node .github/scripts/assert-publish-dir.mjs <dir>`. It verifies the expected article slugs, page and cover paths, sitemap, hub, metadata, and permitted published files. New articles must update the source, generated pages, cover and sitemap, not edit the guard to pass. Confirm the `Tilth publish validation` check on the latest up-to-date PR has passed; never bypass failed or missing checks.
 4. Render the article and hub at 1440, 768, 390 and 375px in both themes. Check overflow, tables, contrast, focus, fonts and images.
-5. Use the actual publication date in the article, schema, index and sitemap.
+5. Use the actual publication date in the article, schema, index and sitemap. Set `dateModified` and the sitemap `lastmod` to the release date of the last substantive content change; the page shows it as "Last updated". Never move it for a cosmetic or technical change, including link, layout, image, byline or category edits.
 
 **Done means verified live.** After an authorized merge, check the production article, hub card, sitemap, canonical, schema, byline, date and cover. A merge or successful build is not proof of publication.
 
