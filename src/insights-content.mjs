@@ -4196,7 +4196,7 @@ export const insightArticles = [
     faqHeading: `Marketing agency cost in India: FAQs`,
     faq: [
       { q: `How much does a digital marketing agency cost in India per month?`,
-        a: `<p>In the published plans compared here, checked on 26 December 2026, prices start at ₹10,000 a month for local SEO or a small Google Ads account. The highest listed plan is a B2B programme at ₹2,75,000 a month. This is the spread of the plans listed, not a market average, and GST treatment varies.</p>` },
+        a: `<p>In the published plans compared here, checked on 27 December 2026, prices start at ₹10,000 a month for local SEO or a small Google Ads account. The highest listed plan is a B2B programme at ₹2,75,000 a month. This is the spread of the plans listed, not a market average, and GST treatment varies.</p>` },
       { q: `How much does SEO cost in India?`,
         a: `<p>The three providers compared here publish monthly SEO plans from ₹10,000 to ₹2,45,000. The highest price is for programmatic SEO, which builds large sets of pages; the other plans cost ₹1,00,000 or less. Separately, Nico Digital reports a median of ₹75,000 before GST across 53 SEO and AI search retainers it quoted between March 2025 and November 2026.</p>` },
       { q: `How much does digital marketing cost in Bengaluru?`,
@@ -4226,7 +4226,7 @@ export const insightArticles = [
     <p>That is the spread of the plans listed on this page. It is not a market average, because agencies that publish their prices may not be typical of those that don't.</p>
 
     <h2>What Indian agencies publish</h2>
-    <p>We checked these pages on 26 December 2026 and included a price only where the provider states it as its own. We left out general "market ranges" with no named source, and providers where we couldn't tell which of several published prices was current.</p>
+    <p>We checked these pages on 27 December 2026 and included a price only where the provider states it as its own. We left out general "market ranges" with no named source, and providers where we couldn't tell which of several published prices was current.</p>
     <p>Some of the providers below also show other figures elsewhere on their sites, usually for a particular city or a related service. Treat each price as what the linked page said that day, and get your own in writing. Plans differ in scope too, so read across each row before comparing the last column.</p>
 
     <h3>SEO</h3>
@@ -4252,7 +4252,8 @@ export const insightArticles = [
         <tr><td data-th="Provider"><span><a href="https://kohinoorr.in/performance-marketing-agency/">Kohinoorr</a>, Delhi NCR</span></td><td data-th="What the price covers">Meta alone; Meta and Google together</td><td data-th="GST">Not stated</td><td data-th="Published monthly fee">From ₹35,000 / ₹55,000</td></tr>
         <tr><td data-th="Provider"><span><a href="https://digistreetmedia.com/google-ads-agency-india/">DigiStreet Media</a>, Noida</span></td><td data-th="What the price covers">Google Ads management. Creative and landing pages are quoted separately</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹50,000 or 15% of ad spend, whichever is higher</td></tr>
       </tbody>
-    </table><p class="price-note">Management fees only. In all four cases you pay the ad budget separately. DigiStreet Media's Google Ads rate falls to 10% of the whole budget at ₹20 lakh a month, 8% at ₹50 lakh and 4% at ₹1 crore. Its Facebook and Instagram marketing pages list a different fee, ₹75,000 or 10% of ad spend, whichever is higher, for budgets up to ₹10 lakh. Ask which one applies if you also need Meta ads.</p></div>
+    </table><p class="price-note">Management fees only. In all four cases you pay the ad budget separately.</p></div>
+    <p>DigiStreet Media's Google Ads rate falls to 10% of the whole budget at ₹20 lakh a month, 8% at ₹50 lakh and 4% at ₹1 crore. Its <a href="https://digistreetmedia.com/services/social-media-marketing/facebook-marketing/">Facebook</a> and <a href="https://digistreetmedia.com/services/social-media-marketing/instagram-marketing/">Instagram</a> pages list a different fee: ₹75,000 or 10% of ad spend, whichever is higher, plus GST, for budgets up to ₹10 lakh. Ask which one applies if you also need Meta ads.</p>
 
     <h3>Social media</h3>
     <div data-tbl><table data-stack class="price-table">
@@ -4260,9 +4261,9 @@ export const insightArticles = [
         <tr><th>Provider</th><th>What the price covers</th><th>GST</th><th>Published monthly fee</th></tr>
       </thead>
       <tbody>
-        <tr><td data-th="Provider"><span><a href="https://www.thedigitalsmarts.com/packages-social.php">The Digital Smarts</a>, Siliguri</span></td><td data-th="What the price covers">From one platform and 12 posts to five platforms and 30 posts; the upper two plans include ads management</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹12,999 / ₹24,999 / ₹49,999</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://www.thedigitalsmarts.com/packages-social.php">The Digital Smarts</a>, Siliguri</span></td><td data-th="What the price covers">From one platform and 12 posts to five platforms and 30 posts; the upper two plans include ads management, for ad spend up to ₹30,000 and ₹1,00,000</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹12,999 / ₹24,999 / ₹49,999</td></tr>
         <tr><td data-th="Provider"><span><a href="https://www.themediaverse.in/digital-marketing/social-media-marketing">Mediaverse Digital</a>, Bengaluru</span></td><td data-th="What the price covers">From 12 posts and 4 reels to 20 posts and 12 reels; the top plan includes paid social management</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹30,000 / ₹55,000 / ₹1,00,000</td></tr>
-        <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">SocialOrange</a>, Bengaluru</span></td><td data-th="What the price covers">B2B social media retainer</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹85,000</td></tr>
+        <tr><td data-th="Provider"><span><a href="https://socialorange.in/digital-marketing-pricing-india/">SocialOrange</a>, Bengaluru</span></td><td data-th="What the price covers">Content for early-stage D2C brands; B2B retainer</td><td data-th="GST">Extra</td><td data-th="Published monthly fee">₹40,000 / ₹85,000</td></tr>
       </tbody>
     </table></div>
 
