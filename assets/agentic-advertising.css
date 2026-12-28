@@ -201,13 +201,16 @@ html[data-theme="light"] .v3-aa { --prose: #2C312A; }
 
 /* Required disclaimers. Small, mono, muted — present and legible, never
    styled to disappear. */
+/* These carry the brief's required caveats, so they are prose a reader has to
+   be able to read, not a label. Set at 13px with the tracking relaxed: still
+   mono, so the visual language is unchanged, but comfortably legible. */
 .v3-aa [data-aa-cap] {
   margin: 14px 0 0;
   font-family: "IBM Plex Mono", ui-monospace, monospace;
-  font-size: 10.5px;
-  letter-spacing: .06em;
-  line-height: 1.65;
-  max-width: 44ch;
+  font-size: 13px;
+  letter-spacing: .01em;
+  line-height: 1.7;
+  max-width: 42ch;
   color: var(--stone);
 }
 
@@ -358,11 +361,11 @@ html[data-theme="light"] .v3-aa { --prose: #2C312A; }
 }
 
 .v3-aa [data-aa-caption] {
-  margin: 12px 0 0;
+  margin: 14px 0 0;
   font-family: "IBM Plex Mono", ui-monospace, monospace;
-  font-size: 10.5px;
-  letter-spacing: .06em;
-  line-height: 1.65;
+  font-size: 13px;
+  letter-spacing: .01em;
+  line-height: 1.7;
   color: var(--stone);
 }
 
@@ -387,6 +390,37 @@ html[data-theme="light"] .v3-aa { --prose: #2C312A; }
   line-height: 1.6;
   max-width: 54ch;
   color: var(--prose);
+}
+
+/* THE SHARED TEXT LINK, INSIDE AN INVERTED BAND.
+   core-company.css colours [data-textlink] with --stone and underlines it with
+   --line2. Both are NON-inverted tokens, and it carries a [data-moss] variant
+   but no [data-inv] one. This page is the only route in the repository that
+   places the component inside an inverted band, so it inherited the wrong
+   tokens and measured 2.11:1 (dark) and 3.11:1 (light) with an underline that
+   was invisible against the band. regional.css:243 fixes the same trap for
+   .v3-rg; this is the equivalent, using --ifg rather than --imut so the link
+   is at least as legible as the prose beside it. */
+.v3-aa [data-inv] [data-textlink] {
+  color: var(--ifg);
+}
+
+.v3-aa [data-inv] [data-textlink] > span {
+  border-bottom-color: var(--imut);
+}
+
+/* The component ships no hover state at all, so one is defined here rather
+   than left to chance: the underline takes the text colour, which is a change
+   in weight as well as in tone and so does not rely on colour alone. */
+.v3-aa [data-inv] [data-textlink]:hover > span {
+  border-bottom-color: var(--ifg);
+}
+
+/* brand-v3.css switches the focus ring to --imoss via .v3-sec--inv, a class
+   these sections do not use; without this the ring would be drawn in the
+   non-inverted moss on an inverted ground. */
+.v3-aa [data-inv] :focus-visible {
+  outline-color: var(--imoss);
 }
 
 /* ------------------------------------------------------------------ FAQ --- */
