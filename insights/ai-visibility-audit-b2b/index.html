@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2588
+      "wordCount": 2686
     },
     {
       "@type": "FAQPage",
@@ -267,7 +267,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table></div>
 
-    <p>Keep the fourth group separate in every total. Those questions contain your name, so the answers will too, and mixing them in makes you look more visible than you are.</p>
+    <p>Keep the fourth group separate in every total. Those questions contain your name, so the answers nearly always will too, and mixing them in makes you look more visible than you are.</p>
 
     <p>Leave out broad definitions such as "what is payroll software" unless they bring you customers. Being cited there is pleasant, but it says little about whether you reach a shortlist. And keep customer names and deal details out of anything you type into an assistant.</p>
 
@@ -283,7 +283,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tr>
 <td data-th="Control">OAI-SearchBot</td>
 <td data-th="What it affects">ChatGPT search. OpenAI says sites that opt out will not be shown in its search answers, though they can still appear as navigational links.</td>
-<td data-th="What to check">Allowed in robots.txt, and not stopped by your firewall. ChatGPT-User is separate: it fetches pages when a user asks, and does not decide whether you appear in search</td>
+<td data-th="What to check">Allowed in robots.txt, and not stopped by your firewall. ChatGPT-User is separate: it fetches pages when a user asks, may not follow robots.txt, and does not decide whether you appear in search</td>
 </tr>
 <tr>
 <td data-th="Control">GPTBot</td>
@@ -308,19 +308,21 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tr>
 <td data-th="Control">Bingbot</td>
 <td data-th="What it affects">Bing Search, and the web content behind Copilot answers.</td>
-<td data-th="What to check"><span>Allowed in robots.txt. Look for old <code>noarchive</code> or <code>nocache</code> tags too, which limit how Microsoft's AI uses a page. They will no longer count for this purpose after 1 March 2027. From 1 February 2027, also look for <code>ai-grounding:disallow</code>, which keeps a page out of AI answers, and the milder <code>disallowextended</code></span></td>
+<td data-th="What to check"><span>Allowed in robots.txt, with no old <code>noarchive</code> or <code>nocache</code> tags left on commercial pages by accident</span></td>
 </tr>
 <tr>
 <td data-th="Control">Google-Extended</td>
 <td data-th="What it affects">Training, and grounding in other Google AI products such as the Gemini app. It does not affect inclusion in Search.</td>
-<td data-th="What to check">Not the same as GPTBot. Blocking it also limits grounding in the Gemini app, so think twice if your buyers use Gemini</td>
+<td data-th="What to check">Unlike GPTBot, it covers grounding as well as training. Think twice about blocking it if your buyers use the Gemini app</td>
 </tr>
 </tbody>
 </table></div>
 
     <p class="price-note">Sources, read on 29 December 2026: <a href="https://developers.openai.com/api/docs/bots">OpenAI's crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Anthropic's crawler page</a>, and Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">guide to generative AI features</a>, <a href="https://support.google.com/webmasters/answer/16908024">Search generative AI control</a> and <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">overview of AI controls</a>, and Microsoft's <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">training and grounding settings</a>. Other assistants have their own rules.</p>
 
-    <p>An open robots.txt does not prove that a crawler gets through. Ask whoever runs your hosting or firewall to search the logs for these names and look for blocked requests. OpenAI and Anthropic both publish the IP addresses their crawlers use, so you can tell the real ones from imitators.</p>
+    <p>Microsoft's page tags are changing. <code>noarchive</code> and <code>nocache</code> limit how its AI uses a page today, but will stop counting for that after 1 March 2027. The replacement is an <code>ai-grounding</code> tag, which Microsoft starts to honour from 1 February 2027. Set to <code>disallow</code>, it keeps a page out of Microsoft's AI answers. Set to <code>disallowextended</code>, it limits use to Microsoft's own products. If your site used the old tags, also check whether someone has recorded a temporary grounding preference in Bing Webmaster Tools.</p>
+
+    <p>An open robots.txt does not prove that a crawler gets through. Ask whoever runs your hosting or firewall to search the logs for these names and look for blocked requests. Google-Extended will not appear there, because it is <a href="https://developers.google.com/crawling/docs/google-extended">a robots.txt setting, not a separate crawler</a>. OpenAI and Anthropic both publish the IP addresses their crawlers use, so you can tell the real ones from imitators.</p>
 
     <p>Then look at what a crawler would find. B2B sites often keep the useful detail, such as integrations, security, pricing terms and minimum contract size, in a gated PDF or a sales deck. Google says its AI models use publicly accessible, crawlable content. If a fact would help a buyer shortlist you and you are happy for it to be public, put it on an ordinary page.</p>
 
@@ -330,7 +332,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Start a new chat every time, with memory and custom instructions off where the product allows it. Write the buyer's country into the question if it matters. For each answer, record the date, the assistant, whether it searched the web, whether you were named, whether your site was linked as a source, which other sources were linked, and anything it got wrong about you.</p>
 
-    <p>Five runs will still miss things. Suppose an assistant names you in a quarter of its answers to a question. If each run is independent, the chance of five blanks in a row is 0.75<sup>5</sup>, or about 24%. After ten runs it falls to about 6%. So if a question matters enough to spend money on and you drew five blanks, run it five more times. Ten blanks still do not prove you are never named: at a true rate of one in ten, that would happen about 35% of the time. They do suggest that you are not a regular choice.</p>
+    <p>Five runs will still miss things. Suppose an assistant names you in a quarter of its answers to a question. If each run is independent, the chance of five blanks in a row is 0.75<sup>5</sup>, or about 24%. After ten runs it falls to about 6%. So if a question matters enough to spend money on and you drew five blanks, run it five more times, and keep those extra runs out of your group totals. Ten blanks still do not prove you are never named: at a true rate of one in ten, that would happen about 35% of the time. They do suggest that you are not a regular choice.</p>
 
     <h3 id="a-worked-example">A worked example</h3>
 
@@ -419,7 +421,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Read them against your own results. If Search Console shows AI impressions landing on blog posts while your product pages have almost none, Google is linking to you for learning more than for buying. That is a clue, not proof: these reports count links, citations and visits, so an answer that names you without linking to you will not show up in them. Your spreadsheet can show it. If the generative AI performance report is missing, Google says the usual reason is too few impressions, though an excluded property has the same effect. Check the setting from step 2 before you read anything into it.</p>
 
-    <p>GA4 sorts these visits by the site that referred them, so a visit that arrives with no referrer can be missed. Add an open "How did you first hear about us?" field to your enquiry form, and have sales ask the same thing on the first call. Then report qualified enquiries that mention an assistant, next to the visits. For most B2B companies that number will be small, so read the enquiries one by one instead of working out a conversion rate. If enquiries are not tracked reliably yet, start with the <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking checklist</a>.</p>
+    <p>GA4 sorts these visits by the site that referred them, so a visit that arrives with no referrer can be missed. Add an open "How did you first hear about us?" field to your enquiry form, and have sales ask the same thing on the first call. Then report qualified enquiries that mention an assistant, next to the visits. That number may well be small at first, so read the enquiries one by one instead of working out a conversion rate. If enquiries are not tracked reliably yet, start with the <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking checklist</a>.</p>
 
     <h2 id="decide-what-to-fix">5. Decide what to fix first</h2>
 
@@ -467,7 +469,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Some work can wait. For its own Search features, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says</a> you do not need an llms.txt file, special schema markup or content cut into small chunks, and that chasing inauthentic mentions is not as helpful as it might seem. It also warns that making a separate page for every variation of a question, mainly to influence rankings or AI answers, breaks its spam policy. <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/">Microsoft's advice</a> puts more weight on format: it says clear headings, tables and FAQ sections make content easier for AI systems to reference. Both are reasons to write a clear page for a buyer, and neither promises a citation.</p>
 
-    <p>Make the fixes, give them a few weeks, then recheck the questions they were meant to improve, the same number of times. Include two or three questions you did not work on. If those move by as much, the assistant itself may have changed. A question that moves from one answer in five to two has not clearly improved. Look for a change that holds across several questions, and check it against the platform reports.</p>
+    <p>Make the fixes, give them a few weeks, then recheck the questions they were meant to improve, the same number of times. Include two or three questions that started just as badly and that you did not work on. Low scores tend to rise a little on a second try anyway, and assistants change, so what counts is how much more your fixed questions improved. A question that moves from one answer in five to two has not clearly improved. Look for a change that holds across several questions, and check it against the platform reports.</p>
 
     <h2 id="when-to-skip-it">When to leave this for later</h2>
 
