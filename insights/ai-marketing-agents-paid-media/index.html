@@ -103,7 +103,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2228
+      "wordCount": 2352
     }
   ]
 }
@@ -174,7 +174,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
   <div data-acol>
     <header data-ahead>
       <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Paid Ads</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>Paid Ads</span><span data-dot aria-hidden="true">·</span><span>10 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-31">31 Dec 2026</time></span></div>
+      <div data-postmeta data-meta><span data-pm-sec>Paid Ads</span><span data-dot aria-hidden="true">·</span><span>11 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-31">31 Dec 2026</time></span></div>
       <h1 data-ah1>AI marketing agents: what they can and cannot do in paid media</h1>
       <p data-standfirst>An agent can read your ad account, work out what to look at next and, with permission, make changes. It cannot tell you whether the number it is chasing is the right one. Here is how to decide what to hand over and what to keep.</p>
       <div data-byline>
@@ -261,8 +261,8 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Capability">Documented controls</td>
-<td data-th="Google Ads">Proposes each change for confirmation. Can be configured as read-only</td>
-<td data-th="Meta ads"><span><a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-rules-best-practices">Rules</a> can block actions or cap budget increases, in limited availability</span></td>
+<td data-th="Google Ads">Proposes each change for confirmation. Can be configured as read-only, which is the firmer control</td>
+<td data-th="Meta ads"><span><a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-rules-best-practices">Rules</a> can block actions or cap budget increases, in limited availability. The agent's app also asks before anything is activated</span></td>
 </tr>
 </tbody>
 </table>
@@ -283,7 +283,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <h2 id="where-do-ai-agents-fail">Where do AI agents fail?</h2>
 
-    <p><strong>They pursue the wrong goal well.</strong> An agent told to lower cost per lead has no reason to question whether those leads are any good. The worked example below shows how that looks in a report.</p>
+    <p><strong>They pursue the wrong goal well.</strong> An agent told to lower cost per lead may never question whether those leads are any good. The worked example below shows how that looks in a report.</p>
 
     <p><strong>They read data before it is ready.</strong> Google warns that <a href="https://support.google.com/google-ads/answer/6239119?hl=en">recent performance might not look as strong</a>, because spend is fully reported while later conversions are still missing. Conversions can be reported up to 90 days after the click, depending on the conversion window you have chosen. An agent that judges last week every Monday could keep cutting campaigns that only needed more time.</p>
 
@@ -348,7 +348,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Nor is a qualified lead the same as revenue or profit. Ten qualified leads that buy larger contracts could be worth more than 20 that do not. Keep following both groups through to sales, and use contribution margin to judge the return, as in our guide to <a href="/insights/break-even-roas/">break-even ROAS</a>.</p>
 
-    <p><strong>What to do next.</strong> Hold the budget steady, read the reasons sales gave for rejecting leads in both periods, and check what changed between them. Then look at the signal. In Google Ads, automated bidding for conversions uses the <a href="https://support.google.com/google-ads/answer/6270625?hl=en">"Conversions" column</a>, which counts your primary conversion actions. If the only action used for bidding is a form fill, bidding works towards form fills. Google's <a href="https://support.google.com/google-ads/answer/15713840?hl=en">enhanced conversions for leads</a> lets you import later outcomes from your CRM. If qualified leads are too rare to bid on, keep the earlier event for bidding and judge the campaign on the qualified ones.</p>
+    <p><strong>What to do next.</strong> Hold the budget steady, read the reasons sales gave for rejecting leads in both periods, and check what changed between them. Then look at the signal. In Google Ads, automated bidding for conversions uses the <a href="https://support.google.com/google-ads/answer/6270625?hl=en">"Conversions" column</a>, which normally counts your primary conversion actions. If the only action used for bidding is a form fill, bidding works towards form fills. Google's <a href="https://support.google.com/google-ads/answer/15713840?hl=en">enhanced conversions for leads</a> lets you import later outcomes from your CRM. If qualified leads are too rare to bid on, keep the earlier event for bidding and judge the campaign on the qualified ones.</p>
 
     <h2 id="is-your-team-ready-for-an-ad-agent">Is your team ready? A checklist</h2>
 
@@ -370,13 +370,13 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Check">The right conversion is counted</td>
-<td data-th="How to test it"><span>In Google Ads, open Goals, then Conversions, then Summary, and list the <a href="https://support.google.com/google-ads/answer/11461796?hl=en">primary actions</a></span></td>
-<td data-th="If it fails">Fix the actions before any automation relies on them</td>
+<td data-th="How to test it"><span>In Google Ads, open Goals, then Conversions, then Summary, and list the <a href="https://support.google.com/google-ads/answer/11461796?hl=en">primary actions</a>. Then check which goals each campaign bids on, because a custom goal can also use secondary actions</span></td>
+<td data-th="If it fails">Correct the actions or the campaign goal before giving any tool edit access</td>
 </tr>
 <tr>
 <td data-th="Check">Records agree</td>
 <td data-th="How to test it">For one closed month, compare platform leads with CRM leads by campaign</td>
-<td data-th="If it fails">Expect some gap from attribution and timing. Trace duplicates and missing sources first</td>
+<td data-th="If it fails">Expect some gap from attribution and timing. Trace duplicates and missing sources first, and let the CRM decide what counts until you can explain the rest</td>
 </tr>
 <tr>
 <td data-th="Check">Delay is known</td>
@@ -390,8 +390,8 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Check">Changes can be traced</td>
-<td data-th="How to test it"><span>Make one harmless edit through the tool, then find it in the platform's log, such as <a href="https://support.google.com/google-ads/answer/19888?hl=en">change history</a> in Google Ads, and reverse it</span></td>
-<td data-th="If it fails">Do not allow edits</td>
+<td data-th="How to test it"><span>Use the tool to add a negative keyword to a paused campaign, then find it in the platform's log, such as <a href="https://support.google.com/google-ads/answer/19888?hl=en">change history</a> in Google Ads, and reverse it</span></td>
+<td data-th="If it fails">Look in the tool's own log. If the change is in neither, do not allow edits</td>
 </tr>
 <tr>
 <td data-th="Check">Someone is responsible</td>
@@ -401,7 +401,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table>
 </div>
-    <p>If either of the first two checks fails, stop there. A faster decision on a bad signal is still a bad decision. Our <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking checklist</a> covers the setup, and a new account needs <a href="/insights/first-90-days-new-ad-account/">its first 90 days of evidence</a> before an agent has much to reason from.</p>
+    <p>If either of the first two checks fails, do not give the agent edit access. Read-only work can carry on while you fix the problem, but do not act on its cost-per-lead conclusions until you have. Our <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking checklist</a> covers the setup, and a new account needs <a href="/insights/first-90-days-new-ad-account/">its first 90 days of evidence</a> before an agent has much to reason from.</p>
 
     <h2 id="what-should-a-person-approve">What should a person approve?</h2>
 
@@ -445,8 +445,8 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <ol>
 <li><strong>Read-only.</strong> Run the agent beside your normal process for at least as long as your slowest leads usually take to qualify. For each recommendation, record its evidence, what you decided and why.</li>
-<li><strong>Approval on every change.</strong> Move here only if its figures match the platform and its reasoning holds up once results have matured. If the record is mixed, stay read-only.</li>
-<li><strong>Limited changes.</strong> Allow the second level in the table. Go back a stage if the agent exceeds a limit or makes a change nobody can explain.</li>
+<li><strong>Approval on every change.</strong> Move here only if its figures match the platform and its reasoning holds up once results have matured. If the record is mixed, run one more cycle. If it is still mixed, keep the agent for reports or drop it.</li>
+<li><strong>Limited changes.</strong> Set a review date before you begin approving changes. Allow the second level in the table only if, by then, every change was logged, stayed within its limits and could be explained. Otherwise, keep approving each one. Go back a stage if the agent exceeds a limit or makes a change nobody can explain.</li>
 </ol>
 
     <p>This trial tells you whether the agent is dependable. It does not tell you whether it improves results. That takes a controlled comparison, and many accounts have too few qualified leads for one to give a clear answer. If yours does, treat the agent as a way to save time and make no performance claim for it.</p>
@@ -457,7 +457,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Start with one read-only job that takes your team time every week, such as search term review or a weekly variance report. Fix the conversion signal while it runs. Both are worth having even if you never give an agent permission to edit.</p>
 
-    <p>For the wider idea behind this shift, see our page on <a href="/agentic-advertising/">agentic advertising</a>. It explains the concept and the principles we apply to it: business outcomes first, reliable measurement, and people accountable for the decisions.</p>
+    <p>For the wider idea behind this shift, see our page on <a href="/agentic-advertising/">agentic advertising</a>. It explains the concept and the principles we think should govern it: business outcomes first, reliable measurement, and people accountable for the decisions.</p>
     </div>
     <div data-bio data-noportrait>
       <p><strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href="/">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement.</p>
