@@ -126,6 +126,18 @@ const V3_NAV = [
   { label: "About", href: "/about/" }
 ];
 
+// Agentic Advertising — the one route that appears in the shared shell without
+// being a service, an industry or a primary section. Declared once so the menu
+// entry and the footer link can never drift apart.
+//
+// It is an initiative in development, not a ninth service, so in the expanded
+// menu it sits below a rule under its own status label rather than inside the
+// SERVICES list, and it is deliberately NOT added to V3_NAV: the primary
+// desktop bar stays at six links. The status is a real text node associated
+// with the link through aria-describedby, so it is announced and not only
+// seen. In the footer it joins the existing EXPLORE group; no new column.
+const AA_PATH = "/agentic-advertising/";
+
 const V3_CLOCKS = [
   { tz: "Asia/Kolkata", city: "BENGALURU" },
   { tz: "Asia/Dubai", city: "DUBAI" },
@@ -166,6 +178,10 @@ export function v3Header(currentPath = "", ctaLabel = "Discuss your growth") {
     <div class="v3-menu__col">
       <h2>SERVICES</h2>
       ${services.map(s => `<a href="/services/${s.slug}/"${navCurrent(`/services/${s.slug}/`, currentPath)}>${esc(s.name)}</a>`).join("\n      ")}
+      <div class="v3-menu__dev">
+        <h2 class="v3-menu__devk" id="v3-menu-devk"><span class="v3-menu__devdot" aria-hidden="true"></span>In development</h2>
+        <a class="v3-menu__devlink" href="${AA_PATH}" aria-describedby="v3-menu-devk"${navCurrent(AA_PATH, currentPath)}>Agentic Advertising</a>
+      </div>
     </div>
     <div class="v3-menu__col">
       <h2>CONTACT</h2>
@@ -192,7 +208,7 @@ export function v3Footer({ rule = false } = {}) {
        already linked all three, so without this the two non-privacy documents
        lost an inbound link on every page that migrated to v3. -->
   <div class="v3-footgrid">
-    <div class="v3-footcol"><h2>EXPLORE</h2><a href="/services/">Services</a><a href="/approach/">Approach</a><a href="/insights/">Insights</a><a href="/tools/">Tools</a></div>
+    <div class="v3-footcol"><h2>EXPLORE</h2><a href="/services/">Services</a><a href="/approach/">Approach</a><a href="/insights/">Insights</a><a href="/tools/">Tools</a><a href="${AA_PATH}">Agentic Advertising</a></div>
     <div class="v3-footcol"><h2>COMPANY</h2><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/work/">Work</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a><a href="/cookie-policy/" data-tilth-consent-open>Cookie settings</a></div>
     <div class="v3-footcol"><h2>ELSEWHERE</h2><a href="${s.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a href="${s.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${s.facebook}" target="_blank" rel="noopener">Facebook</a><a href="${s.x}" target="_blank" rel="noopener">X / Twitter</a></div>
     <div class="v3-footcol"><h2>WHERE</h2><span>Bengaluru, India</span><span>Working across India and the US</span></div>
