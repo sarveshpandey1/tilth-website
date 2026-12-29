@@ -64,6 +64,7 @@
     if (path === "/work/") return "work";
     if (path === "/approach/") return "approach";
     if (path === "/about/") return "about";
+    if (path === "/agentic-advertising/") return "agentic_advertising";
     return "other";
   }
 

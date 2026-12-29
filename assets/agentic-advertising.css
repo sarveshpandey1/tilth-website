@@ -1,0 +1,614 @@
+/* /agentic-advertising/ — page-scoped styles.
+ *
+ * Every rule is scoped under .v3-aa so nothing here can reach another route.
+ * Layout is CSS-first and mobile-first (CLAUDE.md §6b): the grid, the type
+ * ramp and the FAQ all resolve before any JavaScript runs, and nothing on this
+ * page depends on JS for structure. The only JS the page uses is the shared
+ * v3-reveal, which animates from a visible resting state.
+ *
+ * Colours come only from existing Brand v3 tokens. Inverted bands ([data-inv])
+ * use --ifg/--ibody/--imut/--iline/--ichip; normal bands use --fg, the
+ * page-scoped --prose below, --stone, --line and --line2. (--body and --card
+ * in brand-v3.css are SIZE tokens, never colours.) Moss is the single accent
+ * and is used sparingly
+ * (CLAUDE.md §3).
+ */
+
+/* PROSE COLOUR IS A PAGE-SCOPED TOKEN.
+   --body and --card are SIZE tokens in brand-v3.css (16-17px and 15px), not
+   colours, so `color: var(--body)` is invalid, is dropped, and the prose
+   silently inherits the full --fg. assets/insights.css:44 documents the same
+   trap and solves it with a family-scoped --prose token; this is that fix,
+   with the same values, so reading tone matches the rest of the site.
+   Inverted bands keep --ibody, which is a real colour and already correct. */
+.v3-aa { --prose: #D6DBD2; --plate: var(--raise); }
+html[data-theme="light"] .v3-aa { --prose: #2C312A; }
+
+/* ---------------------------------------------------------------- HERO ---- */
+
+.v3-aa [data-aa-hero] {
+  padding-bottom: 0;
+}
+
+.v3-aa [data-aa-herogrid] {
+  display: grid;
+  gap: 32px;
+  align-items: center;
+  margin-top: 26px;
+}
+
+.v3-aa [data-aa-herotext] {
+  min-width: 0;
+}
+
+/* H1 SIZE IS DERIVED, NOT INHERITED (CLAUDE.md §6b).
+ *
+ * The shared --h1 token is authored for a full-width hero whose longest word
+ * is PERFORMANCE. Measured in the real Syne 800 face at this page's letter
+ * spacing, that word is 11.07em; this H1's longest token is "INTELLIGENCE,"
+ * at 12.22em — 10% wider — and on desktop it sits in a half-width column.
+ * Inheriting the token overran the column by 590px at 1440 and 64px at 390,
+ * painting the headline across the hero artwork.
+ *
+ * So the size is authored against the column, per breakpoint:
+ *     font-size <= columnWidth / 12.22, with ~8% headroom (divisor 13.3)
+ * Single column below 1024; (50vw - 72px) per column above it. The px caps
+ * stop very wide screens from scaling the headline past the composition.
+ * Measured at 320/375/390/768/1024/1280/1440 — see the QA evidence.
+ */
+.v3-aa [data-aa-hero] [data-h1] {
+  font-size: min(6.4vw, 46px);
+  max-width: 15ch;
+}
+
+.v3-aa [data-aa-hero] [data-acc] {
+  color: var(--mosstext);
+}
+
+.v3-aa [data-aa-hero] [data-lede] {
+  max-width: 52ch;
+  margin-top: 18px;
+}
+
+.v3-aa [data-aa-herocta] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 22px;
+  margin-top: 30px;
+}
+
+/* "In development" — a status readout, not a button. Mono, quiet, with a moss
+   dot so it reads as a state rather than a second call to action. */
+.v3-aa [data-aa-status] {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: var(--stone);
+}
+
+.v3-aa [data-aa-dot] {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mosstext);
+  flex: none;
+}
+
+.v3-aa [data-aa-heroart] {
+  min-width: 0;
+}
+
+/* contain, never cover: the manifest warns that cropping would break the
+   relationships drawn inside each illustration. */
+.v3-aa [data-aa-heroart] img,
+.v3-aa [data-aa-art] img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* --------------------------------------------------------- SHARED PROSE --- */
+
+.v3-aa [data-aa-p] {
+  font-size: 17px;
+  line-height: 1.62;
+  max-width: 62ch;
+  margin: 0 0 16px;
+  color: var(--prose);
+}
+
+.v3-aa [data-inv] [data-aa-p] {
+  color: var(--ibody);
+}
+
+.v3-aa [data-aa-p]:last-child {
+  margin-bottom: 0;
+}
+
+/* ------------------------------------------------- WHAT IS / COMPARISON --- */
+
+/* Two cards, each an illustration above its heading. One column on mobile;
+   two from 640px, where each illustration still has room to read. */
+.v3-aa [data-aa-cmp] {
+  display: grid;
+  gap: 26px;
+  margin-top: 40px;
+}
+
+.v3-aa [data-aa-prins] {
+  display: grid;
+  gap: 26px;
+  margin-top: 40px;
+}
+
+.v3-aa [data-aa-card],
+.v3-aa [data-aa-prin] {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The artwork sits on its own quiet plate so the dark illustrations do not
+   float directly on the band. Radius and border follow the tile system
+   (CLAUDE.md §7): ~8px, a single restrained border, no shadow or gloss. */
+.v3-aa [data-aa-art] {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--plate);
+  margin-bottom: 18px;
+}
+
+.v3-aa [data-inv] [data-aa-art] {
+  border-color: var(--iline);
+  background: rgba(var(--tilth-carbon-rgb), .035);
+}
+
+.v3-aa [data-aa-ch] {
+  margin: 0;
+  font-family: Syne, sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+  color: var(--fg);
+}
+
+.v3-aa [data-inv] [data-aa-ch] {
+  color: var(--ifg);
+}
+
+.v3-aa [data-aa-cp] {
+  margin: 9px 0 0;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 46ch;
+  color: var(--prose);
+}
+
+.v3-aa [data-inv] [data-aa-cp] {
+  color: var(--ibody);
+}
+
+/* Required disclaimers. Small, mono, muted — present and legible, never
+   styled to disappear. */
+/* These carry the brief's required caveats, so they are prose a reader has to
+   be able to read, not a label. Set at 13px with the tracking relaxed: still
+   mono, so the visual language is unchanged, but comfortably legible. */
+.v3-aa [data-aa-cap] {
+  margin: 14px 0 0;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .01em;
+  line-height: 1.7;
+  max-width: 42ch;
+  color: var(--stone);
+}
+
+.v3-aa [data-inv] [data-aa-cap] {
+  color: var(--imut);
+}
+
+/* ------------------------------------- CONNECTED INTELLIGENCE (LIVE HTML)-- */
+
+.v3-aa [data-aa-flowwrap] {
+  margin-top: 44px;
+}
+
+/* An ordered list, so the sequence is the document structure rather than a
+   picture of one. Mobile: a single column with a connecting rail down the
+   left. Desktop: the same list laid out horizontally. */
+.v3-aa [data-aa-flow] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0;
+  position: relative;
+}
+
+.v3-aa [data-aa-step] {
+  position: relative;
+  padding: 0 0 26px 26px;
+  min-width: 0;
+}
+
+.v3-aa [data-aa-step]:last-child {
+  padding-bottom: 0;
+}
+
+/* The rail: a continuous line through the sequence. The segment arriving at
+   the approval gate is moss, so the gate reads as the moment the sequence
+   passes through a person. Brief §3 asks for structural framing; this is it. */
+.v3-aa [data-aa-step]::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 7px;
+  bottom: -7px;
+  width: 1px;
+  background: var(--line2);
+}
+
+.v3-aa [data-aa-step]:last-child::before {
+  display: none;
+}
+
+.v3-aa [data-aa-step]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line2);
+}
+
+/* The segment arriving at the gate, and the gate marker itself. */
+.v3-aa [data-aa-step]:has(+ [data-aa-gate])::before,
+.v3-aa [data-aa-gate]::before {
+  background: var(--mosstext);
+  opacity: .55;
+}
+
+.v3-aa [data-aa-gate]::after {
+  background: var(--mosstext);
+  box-shadow: 0 0 0 3px rgba(var(--tilth-moss-rgb), .18);
+}
+
+.v3-aa [data-aa-n] {
+  display: block;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .14em;
+  line-height: 1;
+  color: var(--stone);
+  margin-bottom: 8px;
+}
+
+.v3-aa [data-aa-sh] {
+  margin: 0;
+  font-family: Syne, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  color: var(--fg);
+  text-wrap: balance;
+}
+
+.v3-aa [data-aa-sd] {
+  margin: 7px 0 0;
+  font-size: 15px;
+  line-height: 1.58;
+  max-width: 38ch;
+  color: var(--prose);
+}
+
+/* The approval gate's own note. Moss-marked, so "approval precedes action"
+   is stated in text and not only implied by position. */
+.v3-aa [data-aa-gatenote] {
+  margin: 10px 0 0;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 10.5px;
+  letter-spacing: .05em;
+  line-height: 1.6;
+  max-width: 34ch;
+  color: var(--mosstext);
+}
+
+.v3-aa [data-aa-gatemark] {
+  font-size: 8px;
+  line-height: 1.9;
+  flex: none;
+}
+
+/* The feedback step returns to analysis. Its marker is hollow rather than
+   filled, so the sequence visibly ends on a return instead of a full stop,
+   with no animation and no arrow glyph for a screen reader to announce. */
+.v3-aa [data-aa-loop] [data-aa-sh] {
+  color: var(--mosstext);
+}
+
+.v3-aa [data-aa-loop]::after {
+  background: transparent;
+  border: 1.5px solid var(--mosstext);
+}
+
+/* Textual equivalent of the sequence — required by the brief. Visible, not
+   hidden: it is useful to every reader, not only assistive technology. */
+.v3-aa [data-aa-seq] {
+  margin: 26px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+  line-height: 1.62;
+  max-width: 68ch;
+  color: var(--prose);
+}
+
+.v3-aa [data-aa-caption] {
+  margin: 14px 0 0;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .01em;
+  line-height: 1.7;
+  color: var(--stone);
+}
+
+/* ------------------------------------------------------ BEYOND AUTOMATION - */
+
+/* Deliberately spare. Architectural framing is a single rule and generous
+   space, not an illustration — the brief calls for restrained framing from
+   existing treatments and no simulated product UI. */
+.v3-aa [data-aa-beyond] {
+  text-align: left;
+}
+
+.v3-aa [data-aa-beyondinner] {
+  max-width: 760px;
+  padding-left: 22px;
+  border-left: 2px solid var(--mosstext);
+}
+
+.v3-aa [data-aa-beyondp] {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 54ch;
+  color: var(--prose);
+}
+
+/* THE SHARED TEXT LINK, INSIDE AN INVERTED BAND.
+   core-company.css colours [data-textlink] with --stone and underlines it with
+   --line2. Both are NON-inverted tokens, and it carries a [data-moss] variant
+   but no [data-inv] one. This page is the only route in the repository that
+   places the component inside an inverted band, so it inherited the wrong
+   tokens and measured 2.11:1 (dark) and 3.11:1 (light) with an underline that
+   was invisible against the band. regional.css:243 fixes the same trap for
+   .v3-rg; this is the equivalent, using --ifg rather than --imut so the link
+   is at least as legible as the prose beside it. */
+.v3-aa [data-inv] [data-textlink] {
+  color: var(--ifg);
+}
+
+.v3-aa [data-inv] [data-textlink] > span {
+  border-bottom-color: var(--imut);
+}
+
+/* The component ships no hover state at all, so one is defined here rather
+   than left to chance: the underline takes the text colour, which is a change
+   in weight as well as in tone and so does not rely on colour alone. */
+.v3-aa [data-inv] [data-textlink]:hover > span {
+  border-bottom-color: var(--ifg);
+}
+
+/* brand-v3.css switches the focus ring to --imoss via .v3-sec--inv, a class
+   these sections do not use; without this the ring would be drawn in the
+   non-inverted moss on an inverted ground. */
+.v3-aa [data-inv] :focus-visible {
+  outline-color: var(--imoss);
+}
+
+/* ------------------------------------------------------------------ FAQ --- */
+
+/* Native <details>/<summary>: keyboard-operable and fully functional with no
+   JavaScript, as the brief requires. No hover-only controls. */
+.v3-aa [data-aa-faqs] {
+  border-top: 1px solid var(--line);
+}
+
+.v3-aa [data-aa-faq] {
+  border-bottom: 1px solid var(--line);
+}
+
+.v3-aa [data-aa-faq] summary {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 18px 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.v3-aa [data-aa-faq] summary::-webkit-details-marker {
+  display: none;
+}
+
+.v3-aa [data-aa-faq] summary:focus-visible {
+  outline: 2px solid var(--mosstext);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.v3-aa [data-aa-q] {
+  font-family: Syne, sans-serif;
+  font-weight: 700;
+  font-size: 16.5px;
+  line-height: 1.3;
+  letter-spacing: -.02em;
+  color: var(--fg);
+  text-wrap: balance;
+}
+
+/* A plus that becomes a minus. Drawn from two spans' borders so there is no
+   icon font and nothing for a screen reader to announce. */
+.v3-aa [data-aa-ic] {
+  position: relative;
+  flex: none;
+  width: 13px;
+  height: 13px;
+  margin-top: 4px;
+}
+
+.v3-aa [data-aa-ic]::before,
+.v3-aa [data-aa-ic]::after {
+  content: "";
+  position: absolute;
+  background: var(--stone);
+  transition: transform .25s ease, background-color .25s ease;
+}
+
+.v3-aa [data-aa-ic]::before {
+  left: 0;
+  right: 0;
+  top: 6px;
+  height: 1px;
+}
+
+.v3-aa [data-aa-ic]::after {
+  top: 0;
+  bottom: 0;
+  left: 6px;
+  width: 1px;
+}
+
+.v3-aa [data-aa-faq][open] [data-aa-ic]::after {
+  transform: scaleY(0);
+}
+
+.v3-aa [data-aa-faq][open] [data-aa-ic]::before {
+  background: var(--mosstext);
+}
+
+.v3-aa [data-aa-a] {
+  padding: 0 0 20px;
+}
+
+.v3-aa [data-aa-a] p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 64ch;
+  color: var(--prose);
+}
+
+/* ------------------------------------------------------------ RESPONSIVE -- */
+
+/* The closing CTA heading is a shared component, but "SOMETHING" is 10.44em in
+   this face and overran a 284px column by 1px at 320. Capped here only, and
+   only below 400px, so no other page and no wider breakpoint is affected. */
+@media (max-width: 400px) {
+  .v3-aa [data-aa-cta] [data-cta-h] {
+    font-size: min(8vw, 27px);
+  }
+}
+
+@media (min-width: 640px) {
+  /* The comparison is two items, so a 2-up is exact. The three principles are
+     deliberately NOT 2-up here: that renders 2 + 1 and leaves an orphan on the
+     second row (CLAUDE.md §2B). They stay stacked until there is room for a
+     true 3-up at 1024, which also keeps each illustration large enough to read. */
+  .v3-aa [data-aa-cmp] {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  .v3-aa [data-aa-prins] {
+    gap: 34px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .v3-aa [data-aa-herogrid] {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    margin-top: 34px;
+  }
+  /* Two columns from here, so the budget halves: (50vw - 72px) / 13.3. */
+  .v3-aa [data-aa-hero] [data-h1] {
+    font-size: min(calc(3.76vw - 5.4px), 56px);
+    max-width: 13ch;
+  }
+  /* Three principles side by side — a deliberate 3-up, never a 2+1 orphan
+     (CLAUDE.md §2B). */
+  .v3-aa [data-aa-prins] {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px 26px;
+  }
+  .v3-aa [data-aa-cmp] {
+    gap: 42px;
+  }
+
+  /* The sequence turns horizontal: six steps across, rail running left to
+     right, the approval gate still sitting before the permitted action. */
+  .v3-aa [data-aa-flow] {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 22px;
+  }
+  .v3-aa [data-aa-step] {
+    padding: 26px 0 0 0;
+  }
+  .v3-aa [data-aa-step]::before {
+    left: 7px;
+    right: -22px;
+    top: 3px;
+    bottom: auto;
+    width: auto;
+    height: 1px;
+  }
+  .v3-aa [data-aa-step]::after {
+    top: 0;
+    left: 0;
+  }
+  /* "Human judgement / approval when required" wraps to four lines where its
+     neighbours take one, which pushed its description 58px below the rest.
+     Reserving the tallest heading puts every description on one baseline
+     (CLAUDE.md §2D). */
+  .v3-aa [data-aa-sh] {
+    min-height: calc(4 * 1.2em);
+  }
+  .v3-aa [data-aa-sd] {
+    max-width: none;
+  }
+  .v3-aa [data-aa-gatenote] {
+    max-width: none;
+  }
+  .v3-aa [data-aa-beyondinner] {
+    padding-left: 30px;
+  }
+  .v3-aa [data-aa-beyondp] {
+    font-size: 19px;
+  }
+}
+
+/* The reveal must never leave content invisible at rest (CLAUDE.md §9). */
+@media (prefers-reduced-motion: reduce) {
+  .v3-aa [data-aa-ic]::before,
+  .v3-aa [data-aa-ic]::after {
+    transition: none;
+  }
+}
