@@ -60,6 +60,28 @@ const evCard = c => `<article class="v3-ev" data-v3-case="${c.cat}">
       <p>${esc(c.body)}</p>
     </article>`;
 
+// AGENTIC ADVERTISING DISCOVERY BAND.
+//
+// A compact, subordinate discovery path to /agentic-advertising/. It is not a
+// second hero and not a service: the initiative is in development, so the band
+// carries the approved public wording only and asserts no capability, metric,
+// client, price or date.
+//
+// PLACEMENT. Immediately after the commercial services overview and the
+// industries rail that belongs with it, and before 04 - EVIDENCE. It is
+// deliberately NOT placed between #services and .v3-indrail: those two are one
+// commercial unit ("what we do" / "who for") and splitting them would break a
+// deliberate pairing. Sitting between the rail and Evidence also keeps it well
+// clear of the hero and of the closing conversion area, so the main commercial
+// proposition still owns the top and the bottom of the page.
+//
+// REGISTER. The band is inverted, like 02 - THE 30-SECOND DIAGNOSTIC, which is
+// the homepage's existing way of marking a change of register. Its type ramp
+// sits a step below .v3-h2's section scale and its vertical rhythm is about
+// 0.7 of a full .v3-sec, so it reads as an aside rather than a peer section.
+//
+// ARTWORK. The existing approved hero derivatives, reused unchanged with the
+// manifest's alt text. Lazy here: the band is well below the fold.
 const cases = homeV3.cases.filter(c => c.publishApproved);
 const first = homeV3.symptoms[0];
 
@@ -183,6 +205,24 @@ const main = `
     ${homeV3.industries.map(indCell).join("\n    ")}
   </ul>
 </div>
+
+<section class="v3-sec v3-sec--inv v3-aaband" id="agentic-advertising" data-depth-label="IN DEVELOPMENT">
+  <div class="v3-aaband__grid">
+    <div class="v3-aaband__text v3-reveal">
+      <p class="v3-mono v3-aaband__k" id="aaband-status"><span class="v3-aaband__dot" aria-hidden="true"></span>In development</p>
+      <h2 class="v3-h2">Beyond automation.</h2>
+      <p class="v3-aaband__p">A new direction for advertising intelligence, grounded in reliable measurement and human judgement.</p>
+      <a class="v3-aaband__cta" href="/agentic-advertising/" aria-describedby="aaband-status">Explore Agentic Advertising <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="v3-aaband__art v3-reveal">
+      <img src="/assets/agentic-advertising/hero.webp"
+           srcset="/assets/agentic-advertising/hero-768.webp 768w, /assets/agentic-advertising/hero.webp 1536w"
+           sizes="(min-width: 1024px) 37vw, (min-width: 768px) 440px, 92vw"
+           alt="Charcoal architectural structure linking abstract digital ad formats around a green core."
+           width="1536" height="1024" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
 
 <section class="v3-sec v3-sec--raise" id="evidence" data-depth-label="EVIDENCE">
   <div class="v3-headrow">

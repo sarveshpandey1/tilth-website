@@ -362,6 +362,26 @@ html[data-theme="light"] .v3-theme-dot { transform: rotate(180deg); }
 }
 .v3-menu__cta:hover { color: var(--tilth-carbon); }
 
+/* "In development" entry in the expanded menu (see AA_PATH in src/render.mjs).
+   A rule separates it from the active services list above so it can never be
+   read as a ninth service. The link is --fg rather than the list's --stone, so
+   the two groups are distinguishable without colour alone carrying the
+   meaning: the rule, the gap and the status label all say it too.
+   `.v3-menu__col a` is (0,2,0), so the link rules are written compound to win
+   on specificity rather than on source order. */
+.v3-menu__dev {
+  display: flex; flex-direction: column; gap: 8px;
+  margin-top: 6px; padding-top: 18px; border-top: 1px solid var(--line);
+}
+.v3-menu__devk {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px;
+  letter-spacing: .16em; line-height: 1; text-transform: uppercase; color: var(--stone);
+}
+.v3-menu__devdot { width: 6px; height: 6px; border-radius: 50%; background: var(--mosstext); flex: none; }
+.v3-menu__col a.v3-menu__devlink { color: var(--fg); font-size: 15.5px; line-height: 1.4; }
+.v3-menu__col a.v3-menu__devlink[aria-current] { color: var(--mosstext); }
+
 /* --- shared section furniture --------------------------------------------- */
 .v3-sec { padding: var(--sy) var(--pad); }
 .v3-sec--grid { background-image: linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: calc(100% / 6) 100%; }
@@ -595,6 +615,62 @@ html[data-theme="light"] .v3-theme-dot { transform: rotate(180deg); }
 .v3-ind:last-child { border-right: 0; }
 .v3-ind a { display: block; width: 100%; text-align: center; color: inherit; }
 .v3-ind:hover { color: var(--mosstext); background: rgba(var(--tilth-moss-rgb), .06); }
+
+/* agentic advertising discovery band ----------------------------------------
+   A compact, subordinate discovery path to /agentic-advertising/, between the
+   industries rail and 04 - EVIDENCE. Not a second hero: the heading sits a
+   step below the --h2 section scale and the band's vertical rhythm is about
+   0.7 of a full .v3-sec.
+
+   COLOUR. The band is a .v3-sec--inv, so every colour here comes from the
+   INVERTED token set (--ifg / --ibody / --imut / --imoss). The page-theme
+   tokens are the wrong ground inside an inverted band -- --stone on --ibg
+   measures about 2.1:1 -- which is why the shared .v3-textlink and .v3-lede,
+   both of which carry page-theme colours, are deliberately not reused here.
+   Focus rings are already handled by `.v3 .v3-sec--inv :focus-visible` above.
+   (--body is a SIZE token, 16-17px, and is used as one.) */
+.v3-aaband { padding: 48px var(--pad); }
+@media (min-width: 768px)  { .v3-aaband { padding: 64px var(--pad); } }
+@media (min-width: 1024px) { .v3-aaband { padding: 78px var(--pad); } }
+@media (min-width: 1440px) { .v3-aaband { padding: 92px var(--pad); } }
+
+.v3-aaband__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; align-items: center; }
+@media (min-width: 1024px) { .v3-aaband__grid { grid-template-columns: minmax(0, 1fr) minmax(0, .7fr); gap: 56px; } }
+@media (min-width: 1440px) { .v3-aaband__grid { gap: 72px; } }
+
+.v3-aaband__text { min-width: 0; }
+.v3-aaband__k {
+  display: inline-flex; align-items: center; gap: 9px; margin: 0 0 16px;
+  line-height: 1; text-transform: uppercase; color: var(--imut);
+}
+.v3-aaband__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--imoss); flex: none; }
+
+/* Authored per breakpoint rather than inherited from --h2 (30/38/46/56px):
+   the band must stay subordinate to the real section headings, and the
+   longest token, AUTOMATION., has to clear the column at 320px. */
+.v3-aaband .v3-h2 { font-size: 26px; }
+@media (min-width: 768px)  { .v3-aaband .v3-h2 { font-size: 32px; } }
+@media (min-width: 1024px) { .v3-aaband .v3-h2 { font-size: 36px; } }
+@media (min-width: 1440px) { .v3-aaband .v3-h2 { font-size: 40px; } }
+
+.v3-aaband__p { margin: 18px 0 0; font-size: var(--body); line-height: 1.62; color: var(--ibody); max-width: 46ch; }
+
+.v3 .v3-aaband__cta {
+  display: inline-block; margin-top: 24px; padding: 5px 0;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11.5px;
+  letter-spacing: .14em; line-height: 1.3; text-transform: uppercase;
+  color: var(--ifg); border-bottom: 1px solid var(--imut); transition: border-color .3s;
+}
+.v3 .v3-aaband__cta:hover { color: var(--ifg); border-bottom-color: var(--ifg); }
+
+/* The art item must STRETCH to its track. `justify-self` other than stretch
+   makes a grid item content-sized, and the image inside is `width: 100%` of
+   that item -- a circular size that resolves to zero while the lazy image is
+   still unloaded, collapsing the column. Alignment is therefore left to the
+   track, and the artwork is capped by track width, not by the item. */
+.v3-aaband__art { min-width: 0; max-width: 440px; }
+@media (min-width: 1024px) { .v3-aaband__art { max-width: 100%; } }
+.v3-aaband__art img { display: block; width: 100%; height: auto; object-fit: contain; }
 
 /* evidence */
 .v3-filters { display: flex; flex-wrap: wrap; gap: 6px; }
