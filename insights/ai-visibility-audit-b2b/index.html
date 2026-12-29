@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2157
+      "wordCount": 2336
     },
     {
       "@type": "FAQPage",
@@ -131,7 +131,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "name": "How often should we repeat the audit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Once a quarter is a sensible starting point, plus a repeat after a major change such as a new product, a rebrand or a site migration. Keep the questions, assistants and number of runs the same, or you cannot compare the results."
+            "text": "Recheck individual fixes after a few weeks. For the full set of questions, once a quarter is a sensible starting point, plus a repeat after a major change such as a new product, a rebrand or a site migration. Keep the questions, assistants and number of runs the same, or you cannot compare the results."
           }
         },
         {
@@ -213,7 +213,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
   <div data-acol>
     <header data-ahead>
       <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">SEO &amp; Growth</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>SEO &amp; Growth</span><span data-dot aria-hidden="true">·</span><span>10 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-29">29 Dec 2026</time></span></div>
+      <div data-postmeta data-meta><span data-pm-sec>SEO &amp; Growth</span><span data-dot aria-hidden="true">·</span><span>11 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-29">29 Dec 2026</time></span></div>
       <h1 data-ah1>AI visibility audit for B2B websites: a five-step check</h1>
       <p data-standfirst>Buyers can now ask an assistant for a shortlist before they visit a single website. Here is how to check whether yours is on it, whether the answer is right, and which problem to fix first.</p>
       <div data-byline>
@@ -283,12 +283,12 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tr>
 <td data-th="Control">OAI-SearchBot</td>
 <td data-th="What it affects">ChatGPT search. OpenAI says sites that opt out will not be shown in its search answers, though they can still appear as navigational links.</td>
-<td data-th="What to check">Allowed in robots.txt, and not stopped by your firewall</td>
+<td data-th="What to check">Allowed in robots.txt, and not stopped by your firewall. ChatGPT-User is separate: it fetches pages when a user asks, and does not decide whether you appear in search</td>
 </tr>
 <tr>
 <td data-th="Control">GPTBot</td>
 <td data-th="What it affects">Training of OpenAI's models. It is set independently of search.</td>
-<td data-th="What to check">A business decision, not a visibility fix</td>
+<td data-th="What to check">A business decision. It does not control ChatGPT search</td>
 </tr>
 <tr>
 <td data-th="Control">Claude-SearchBot and Claude-User</td>
@@ -302,8 +302,13 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Control">Search generative AI control</td>
-<td data-th="What it affects">Whether your site can appear in Google's AI features at all. It is set in Search Console, and the default is to include you.</td>
-<td data-th="What to check">Settings &gt; Search generative AI has not been switched to exclude</td>
+<td data-th="What it affects">Whether your site can appear in the AI features of Google Search and Discover. It is set in Search Console, and sites are included by default.</td>
+<td data-th="What to check">Settings &gt; Search generative AI is not set to exclude, on this property or on a parent it inherits from</td>
+</tr>
+<tr>
+<td data-th="Control">Bingbot</td>
+<td data-th="What it affects">Bing Search, and the web content behind Copilot answers.</td>
+<td data-th="What to check"><span>Allowed in robots.txt. Look for old <code>noarchive</code> or <code>nocache</code> tags too: Microsoft is replacing them with new AI settings and will stop reading them for this purpose after 1 March 2027</span></td>
 </tr>
 <tr>
 <td data-th="Control">Google-Extended</td>
@@ -313,15 +318,15 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table></div>
 
-    <p class="price-note">Sources, read on 29 December 2026: <a href="https://developers.openai.com/api/docs/bots">OpenAI's crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Anthropic's crawler page</a>, and Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">guide to generative AI features</a>, <a href="https://support.google.com/webmasters/answer/16908024">Search generative AI control</a> and <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">overview of AI controls</a>. Other assistants have their own rules.</p>
+    <p class="price-note">Sources, read on 29 December 2026: <a href="https://developers.openai.com/api/docs/bots">OpenAI's crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Anthropic's crawler page</a>, and Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">guide to generative AI features</a>, <a href="https://support.google.com/webmasters/answer/16908024">Search generative AI control</a> and <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">overview of AI controls</a>, and Microsoft's <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">training and grounding settings</a>. Other assistants have their own rules.</p>
 
     <p>Then look at what a crawler would find. B2B sites often keep the useful detail, such as integrations, security, pricing terms and minimum contract size, in a gated PDF or a sales deck. Google says its AI models use publicly accessible, crawlable content. If a fact would help a buyer shortlist you and you are happy for it to be public, put it on an ordinary page.</p>
 
     <h2 id="repeat-the-answers">3. Ask each question more than once</h2>
 
-    <p>One screenshot is not a finding. Microsoft describes AI-generated answers as <a href="https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare">"dynamic, contextual"</a>, and the same question can bring back a different set of companies the next time you ask. Pick the three assistants your buyers use, and ask new customers if you do not know which those are. Then ask every question five times in each. Twelve questions, three assistants and five runs give you 180 answers.</p>
+    <p>One screenshot is not a finding. Microsoft describes AI-generated answers as <a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/">"dynamic, contextual"</a>, and the same question can bring back a different set of companies the next time you ask. Pick the three assistants your buyers use, and ask new customers if you do not know which those are. Then ask every question five times in each. Twelve questions, three assistants and five runs give you 180 answers.</p>
 
-    <p>Start a new chat every time, with memory and custom instructions off where the product allows it. Write the buyer's country into the question if it matters. For each answer, record the date, the assistant, whether you were named, whether your site was linked as a source, which other sources were linked, and anything it got wrong about you.</p>
+    <p>Start a new chat every time, with memory and custom instructions off where the product allows it. Write the buyer's country into the question if it matters. For each answer, record the date, the assistant, whether it searched the web, whether you were named, whether your site was linked as a source, which other sources were linked, and anything it got wrong about you.</p>
 
     <p>Five runs will still miss things. Suppose an assistant names you in a quarter of its answers to a question. If each run is independent, the chance of five blanks in a row is 0.75<sup>5</sup>, or about 24%. After ten runs it falls to about 6%. So if a question matters enough to spend money on and you drew five blanks, run it five more times before you call yourself absent.</p>
 
@@ -374,7 +379,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Add the last row to the total and "named" rises from 28% to 40%, or 72 of 180, without a single extra buyer finding you. That is why the groups stay apart.</p>
 
-    <p>Three things stand out. Twelve of the 30 answers about the company are wrong, which is the first job. It is well known as an alternative to a rival, yet rarely suggested to someone starting from scratch. And 10% against 20% for shortlist and fit is not a ranking: with three or four questions in a group, one question can move the whole figure. Look at the individual questions before deciding anything.</p>
+    <p>Three things stand out. Twelve of the 30 answers about the company are wrong, which is the first job. It is well known as an alternative to a rival, yet rarely suggested to someone starting from scratch. And 10% against 20% for shortlist and fit is not a ranking: with three or four questions in a group, one question can move the whole figure. Averages hide the assistants as well. Six of 60 could be six of 20 in one assistant and none in the other two, which is a different problem. So look at each question in each assistant before you decide anything.</p>
 
     <h2 id="compare-with-reports">4. Compare your answers with the official reports</h2>
 
@@ -396,9 +401,9 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <td data-th="What it leaves out">Impression share is given in bands of 20 points, and only for groups with at least 100 impressions</td>
 </tr>
 <tr>
-<td data-th="Report"><span><a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview">Bing Webmaster Tools: AI Performance</a></span></td>
-<td data-th="What it shows"><span>Citations in Copilot, Bing's AI summaries and some partner products, the pages cited, and a sample of the phrases used to find them. <a href="https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare">Citation share</a> is in preview</span></td>
-<td data-th="What it leaves out">Where you appeared in the answer. Microsoft also says citation share is not traffic share</td>
+<td data-th="Report"><span><a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/">Bing Webmaster Tools: AI Performance</a></span></td>
+<td data-th="What it shows"><span>Citations in Copilot, Bing's AI summaries and some partner products, the pages cited, and a sample of the phrases used to find them. <a href="https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/">Citation share</a> is in preview. So is <a href="https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/">Topics Portfolio</a>, a beta that lists queries where other sites appear and yours does not</span></td>
+<td data-th="What it leaves out">Where you appeared in the answer. Microsoft says citation share is not traffic share, and that smaller sites may not see Topics Portfolio</td>
 </tr>
 <tr>
 <td data-th="Report"><span><a href="https://support.google.com/analytics/answer/9756891">GA4: AI Assistant channel</a></span></td>
@@ -408,7 +413,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table></div>
 
-    <p>Read them against your own results. If Search Console shows AI impressions landing on blog posts while your product pages have almost none, Google is linking to you for learning more than for buying. That is a clue, not proof: these reports count links, citations and visits, so an answer that names you without linking to you will not show up in them. Your spreadsheet is the only place you will see it. If the Search Console report is missing, Google says the usual reason is too few impressions, though an excluded property has the same effect. Check the setting from step 2 before you read anything into it.</p>
+    <p>Read them against your own results. If Search Console shows AI impressions landing on blog posts while your product pages have almost none, Google is linking to you for learning more than for buying. That is a clue, not proof: these reports count links, citations and visits, so an answer that names you without linking to you will not show up in them. Your spreadsheet can show it. If the Search Console report is missing, Google says the usual reason is too few impressions, though an excluded property has the same effect. Check the setting from step 2 before you read anything into it.</p>
 
     <p>GA4 sorts these visits by the site that referred them, so a visit that arrives with no referrer can be missed. Add an open "How did you first hear about us?" field to your enquiry form, and have sales ask the same thing on the first call. Then report qualified enquiries that mention an assistant, next to the visits. For most B2B companies that number will be small, so read the enquiries one by one instead of working out a conversion rate. If enquiries are not tracked reliably yet, start with the <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking checklist</a>.</p>
 
@@ -423,8 +428,8 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tbody>
 <tr>
 <td data-th="What you found">It gets your facts wrong</td>
-<td data-th="Where to look">The sources linked in the wrong answers, then your own site</td>
-<td data-th="What to do">Correct your own page first. Then ask the directory, partner or publisher to update theirs</td>
+<td data-th="Where to look">Any sources linked in the wrong answers, then your own site</td>
+<td data-th="What to do">Correct your own page first. Then ask the directory, partner or publisher to update theirs. If the assistant did not search the web, you have no source to correct, so make the fact plain on your site and check again later</td>
 </tr>
 <tr>
 <td data-th="What you found">A page is blocked or not indexed</td>
@@ -454,9 +459,9 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table></div>
 
-    <p>Some work can wait. For its own Search features, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says</a> you do not need an llms.txt file, special schema markup or content cut into small chunks, and that chasing inauthentic mentions is not as helpful as it might seem. It also warns that making a separate page for every variation of a question, mainly to influence rankings or AI answers, breaks its spam policy. <a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview">Microsoft's advice</a> puts more weight on format: it says clear headings, tables and FAQ sections make content easier for AI systems to reference. Both are reasons to write a clear page for a buyer, and neither promises a citation.</p>
+    <p>Some work can wait. For its own Search features, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says</a> you do not need an llms.txt file, special schema markup or content cut into small chunks, and that chasing inauthentic mentions is not as helpful as it might seem. It also warns that making a separate page for every variation of a question, mainly to influence rankings or AI answers, breaks its spam policy. <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/">Microsoft's advice</a> puts more weight on format: it says clear headings, tables and FAQ sections make content easier for AI systems to reference. Both are reasons to write a clear page for a buyer, and neither promises a citation.</p>
 
-    <p>Make the fixes, give them a few weeks, then ask the same questions the same number of times. A question that moves from one answer in five to two has not clearly improved. Look for a change that holds across several questions, and check it against the platform reports.</p>
+    <p>Make the fixes, give them a few weeks, then recheck the questions they were meant to improve, the same number of times. A question that moves from one answer in five to two has not clearly improved. Look for a change that holds across several questions, and check it against the platform reports.</p>
 
     <h2 id="when-to-skip-it">When to leave this for later</h2>
 
@@ -477,7 +482,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
         </div>
         <div data-faq-item>
           <h3><button type="button" data-faq-btn id="faq-b2" aria-controls="faq-p2" aria-expanded="false"><span>How often should we repeat the audit?</span><span data-faq-ic aria-hidden="true">+</span></button></h3>
-          <div data-faq-ans id="faq-p2" role="region" aria-labelledby="faq-b2"><div><p>Once a quarter is a sensible starting point, plus a repeat after a major change such as a new product, a rebrand or a site migration. Keep the questions, assistants and number of runs the same, or you cannot compare the results.</p></div></div>
+          <div data-faq-ans id="faq-p2" role="region" aria-labelledby="faq-b2"><div><p>Recheck individual fixes after a few weeks. For the full set of questions, once a quarter is a sensible starting point, plus a repeat after a major change such as a new product, a rebrand or a site migration. Keep the questions, assistants and number of runs the same, or you cannot compare the results.</p></div></div>
         </div>
         <div data-faq-item>
           <h3><button type="button" data-faq-btn id="faq-b3" aria-controls="faq-p3" aria-expanded="false"><span>Can anyone guarantee that ChatGPT or Google will cite us?</span><span data-faq-ic aria-hidden="true">+</span></button></h3>
