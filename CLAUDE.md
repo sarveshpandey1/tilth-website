@@ -187,6 +187,31 @@ Applies to work on `/insights/`. The design rules above still govern everything 
 
 **Editorial.** Byline, bio and schema author: Sarvesh Pandey, Co-Founder | Growth & Strategy. Never state years of experience. British/Indian English, answer early, no filler, no unnecessary em dashes. Never invent statistics, keyword volumes, clients, results or sources. Label hypothetical figures, recompute all arithmetic and link primary sources in the text. Check existing articles for the same intent before writing.
 
+**Before review.** The aim is a draft that deserves to pass its first review. The writer completes these steps in order, in the same run. They are not a score or an approval, and they replace none of the gates below.
+1. *Brief.* State the reader's problem, the one search intent and what the reader will be able to do afterwards. Cut any section that does not serve it.
+2. *Evidence before prose.* Open the source, note its exact words, scope, limits and date, then write the claim. Never draft a claim from memory to check later.
+3. *Method test.* Carry out each recommended step as the reader would, on the real platform's documented behaviour. Check that it can be done, that it can give the answer promised at a small reader's volume, and that it does not conflict with the platform's own guidance.
+4. *Numbers.* Recompute every figure by code from its stated inputs. Then change the inputs: smaller volume, a result either side of the threshold, a zero, a counterexample.
+5. *Validation pass.* Read the built article from start to finish once, as a reviewer looking for reasons to reject it. Tie every claim, instruction, figure and conclusion to its support, apply every lesson below, and fix everything in one batch. Start the first independent review only when nothing is open.
+6. *After a HOLD.* Find the cause of each defect and look for the same cause elsewhere in the article. New or changed text is a new draft: repeat steps 2 to 5 on it and on everything that depends on it. Prefer removing or simplifying to adding another condition. If the core method fails, rebuild it or take it out.
+
+**Lessons from earlier reviews.** Apply each one in step 5.
+- *Superlatives and absences.* "Lowest", "highest", "all", "only", "none" and "not stated" need a check of the whole source, including collapsed sections and its other pages on the subject.
+- *Prices.* Say what each plan includes, including bundled services, its minimum fee or spend limits, and whether tax is added. If a provider's own pages disagree, say so or leave the price out.
+- *Similar names, different controls.* For each crawler, setting, tag or report, state which product it affects, what it controls, its default, and any rollout, beta or start date. Never carry one vendor's rule over to another's.
+- *Findable instructions.* Confirm that what the reader is told to look for exists in the place named, and say what it means if it is missing.
+- *Complete coverage.* Every platform or case the introduction promises has a step in the method. Every problem raised ends in an action, including the platform's own correction route.
+- *Differences.* A gap between two measured totals carries the uncertainty of both. Never treat it as if it had been counted directly.
+- *Power.* State how likely a recommended test is to give a clear answer, set its decision date in advance, and say what to do if the answer stays unclear.
+- *Retests.* Items chosen for poor results tend to improve on a second try. Compare them with untouched items that started equally badly.
+- *Pooling.* Do not combine platforms, segments or successive steps where the total can hide one that is failing. Keep unequal extra samples out of group totals.
+- *Decision tables.* Run every combination of results through the table, at small and large volumes. Each must reach one sensible action, and none may keep a losing choice running.
+- *Strength of wording.* "Clearly", "will", "absent" and "because" must be no firmer than the evidence. Qualify or cut them.
+
+**Learning.** When an independent reviewer reports a material defect, or the same lesser defect recurs, name its root cause in the run report. If a lesson already covers it, sharpen that lesson; add one only for a new, reusable cause. Wording preferences and optional suggestions never become lessons. Keep the list to 15 at most by merging. Lessons are general: no article names, PR numbers, scores or review records. A scheduled run may propose a change to the list in a draft PR titled "Insights rule:" that touches nothing else, but must never merge a change to this file or include one in an article PR.
+
+**Review log.** Every run report lists each independent review: version, score, verdict, material defects with their category, whether each defect came from an earlier correction, and any lesson that should have prevented it. It is private and stays out of this repository.
+
 **Quality gate.** Score at least 9.5/10 with no critical failure and no unresolved critical check. Never raise a score to reach the gate; hold the article and state the blocker. Any material factual error or unsupported claim blocks publication, whatever the overall score.
 
 **Independent review.** Before every merge, two separate agents with fresh context must review the built article, one after the other. The owner requires these agents; do not substitute the writer's own review or a fork of the writer's session. Give each the article, the source links and the review criteria, never the writer's score or reasoning, and never tell the second about the first. Each opens the sources, recomputes the figures and returns a score, defects, and PASS or HOLD. Their verdicts decide; the writer's score is never the final approval. Publish only when both have returned PASS, at 9.5 or above, on the same unchanged commit. Any HOLD or substantive correction resets the count to zero, and both reviews start again with new agents. Never repeat a review on an unchanged version to get a better result. If two separate reviews cannot be run, hold publication.
