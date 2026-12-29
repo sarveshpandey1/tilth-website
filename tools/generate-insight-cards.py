@@ -86,6 +86,7 @@ CATEGORY_LABEL = {
 
 # slug -> (display title lines, depth layer)
 CARDS = {
+    "ai-marketing-agents-paid-media":            (["AI marketing", "agents"], "MID"),
     "app-user-acquisition-metrics":              (["App acquisition", "beyond installs"], "DEEP"),
     "affiliate-program-not-converting":           (["Affiliate program", "not converting"], "MID"),
     "agency-vs-freelancer-vs-inhouse":            (["Agency, freelancer", "or in-house"], "SURFACE"),

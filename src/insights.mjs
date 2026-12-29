@@ -9,6 +9,7 @@
 // No `category` field: the site has no article taxonomy and one was not invented.
 
 export const insights = [
+  {"slug": "ai-marketing-agents-paid-media", "date": "2026-12-31", "title": "AI marketing agents: what they can and cannot do in paid media", "excerpt": "What AI marketing agents can do in paid media, how they differ from rules and platform AI, and what to check before you give one access."},
   {"slug": "app-user-acquisition-metrics", "date": "2026-12-28", "title": "App user acquisition metrics: when cheap installs cost more", "excerpt": "Compare app campaigns on activation, retention and paying users. Includes a break-even CPI formula, a worked example and a check for scaling losses."},
   { slug: "first-marketing-hire-startup", date: "2026-07-12",
     title: "Your startup's first marketing hire: who to hire first",
