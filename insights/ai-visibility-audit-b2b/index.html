@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2343
+      "wordCount": 2588
     },
     {
       "@type": "FAQPage",
@@ -213,7 +213,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
   <div data-acol>
     <header data-ahead>
       <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">SEO &amp; Growth</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>SEO &amp; Growth</span><span data-dot aria-hidden="true">·</span><span>11 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-29">29 Dec 2026</time></span></div>
+      <div data-postmeta data-meta><span data-pm-sec>SEO &amp; Growth</span><span data-dot aria-hidden="true">·</span><span>12 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-29">29 Dec 2026</time></span></div>
       <h1 data-ah1>AI visibility audit for B2B websites: a five-step check</h1>
       <p data-standfirst>Buyers can now ask an assistant for a shortlist before they visit a single website. Here is how to check whether yours is on it, whether the answer is right, and which problem to fix first.</p>
       <div data-byline>
@@ -273,7 +273,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <h2 id="check-crawler-access">2. Check that AI crawlers can read the site</h2>
 
-    <p>Open <code>yourdomain.com/robots.txt</code> and look for the names below. A company that blocked "AI bots" to keep its content out of model training may also have blocked the ones that feed search answers. They are separate controls.</p>
+    <p>Open <code>yourdomain.com/robots.txt</code> and look for the crawler names below. If a crawler is not named, check the rules under <code>User-agent: *</code>, which it may follow instead. (<a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec">Google explains</a> how its own crawlers choose between the two.) A company that blocked "AI bots" to keep its content out of model training may also have blocked the ones that feed search answers. Training and search usually have separate controls.</p>
 
     <div data-tbl=""><table data-stack="" class="price-table">
 <thead>
@@ -308,17 +308,19 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tr>
 <td data-th="Control">Bingbot</td>
 <td data-th="What it affects">Bing Search, and the web content behind Copilot answers.</td>
-<td data-th="What to check"><span>Allowed in robots.txt. Look for old <code>noarchive</code> or <code>nocache</code> tags too, which limit how Microsoft's AI uses a page. New settings replace them, and Microsoft will stop reading the old ones for this purpose after 1 March 2027</span></td>
+<td data-th="What to check"><span>Allowed in robots.txt. Look for old <code>noarchive</code> or <code>nocache</code> tags too, which limit how Microsoft's AI uses a page. They will no longer count for this purpose after 1 March 2027. From 1 February 2027, also look for <code>ai-grounding:disallow</code>, which keeps a page out of AI answers, and the milder <code>disallowextended</code></span></td>
 </tr>
 <tr>
 <td data-th="Control">Google-Extended</td>
 <td data-th="What it affects">Training, and grounding in other Google AI products such as the Gemini app. It does not affect inclusion in Search.</td>
-<td data-th="What to check">A business decision, as with GPTBot</td>
+<td data-th="What to check">Not the same as GPTBot. Blocking it also limits grounding in the Gemini app, so think twice if your buyers use Gemini</td>
 </tr>
 </tbody>
 </table></div>
 
     <p class="price-note">Sources, read on 29 December 2026: <a href="https://developers.openai.com/api/docs/bots">OpenAI's crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Anthropic's crawler page</a>, and Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">guide to generative AI features</a>, <a href="https://support.google.com/webmasters/answer/16908024">Search generative AI control</a> and <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">overview of AI controls</a>, and Microsoft's <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">training and grounding settings</a>. Other assistants have their own rules.</p>
+
+    <p>An open robots.txt does not prove that a crawler gets through. Ask whoever runs your hosting or firewall to search the logs for these names and look for blocked requests. OpenAI and Anthropic both publish the IP addresses their crawlers use, so you can tell the real ones from imitators.</p>
 
     <p>Then look at what a crawler would find. B2B sites often keep the useful detail, such as integrations, security, pricing terms and minimum contract size, in a gated PDF or a sales deck. Google says its AI models use publicly accessible, crawlable content. If a fact would help a buyer shortlist you and you are happy for it to be public, put it on an ordinary page.</p>
 
@@ -328,7 +330,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Start a new chat every time, with memory and custom instructions off where the product allows it. Write the buyer's country into the question if it matters. For each answer, record the date, the assistant, whether it searched the web, whether you were named, whether your site was linked as a source, which other sources were linked, and anything it got wrong about you.</p>
 
-    <p>Five runs will still miss things. Suppose an assistant names you in a quarter of its answers to a question. If each run is independent, the chance of five blanks in a row is 0.75<sup>5</sup>, or about 24%. After ten runs it falls to about 6%. So if a question matters enough to spend money on and you drew five blanks, run it five more times before you call yourself absent.</p>
+    <p>Five runs will still miss things. Suppose an assistant names you in a quarter of its answers to a question. If each run is independent, the chance of five blanks in a row is 0.75<sup>5</sup>, or about 24%. After ten runs it falls to about 6%. So if a question matters enough to spend money on and you drew five blanks, run it five more times. Ten blanks still do not prove you are never named: at a true rate of one in ten, that would happen about 35% of the time. They do tell you that you are not a regular suggestion.</p>
 
     <h3 id="a-worked-example">A worked example</h3>
 
@@ -379,7 +381,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Add the last row to the total and "named" rises from 28% to 40%, or 72 of 180, without a single extra buyer finding you. That is why the groups stay apart.</p>
 
-    <p>Three things stand out. Twelve of the 30 answers about the company are wrong, which is the first job. It is well known as an alternative to a rival, yet rarely suggested to someone starting from scratch. And 10% against 20% for shortlist and fit is not a ranking: with three or four questions in a group, one question can move the whole figure. Averages hide the assistants as well. Six of 60 could be six of 20 in one assistant and none in the other two, which is a different problem. So look at each question in each assistant before you decide anything.</p>
+    <p>Three things stand out. Twelve of the 30 answers about the company are wrong, which is the first job. It seems better known as an alternative to a rival than as a first suggestion, which is worth checking question by question. But 10% against 20% for shortlist and fit is not a ranking: with three or four questions in a group, one question can move the whole figure. Averages hide the assistants as well. Six of 60 could be six of 20 in one assistant and none in the other two, which is a different problem. So look at each question in each assistant before you decide anything.</p>
 
     <h2 id="compare-with-reports">4. Compare your answers with the official reports</h2>
 
@@ -398,7 +400,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tr>
 <td data-th="Report"><span><a href="https://support.google.com/webmasters/answer/16308503">Search Console: Insights</a></span></td>
 <td data-th="What it shows">Groups of searches where you appeared in Google's AI features. Impression share is the percentage of AI responses for a group that linked to you</td>
-<td data-th="What it leaves out">Impression share is given in bands of 20 points, and only for groups with at least 100 impressions</td>
+<td data-th="What it leaves out"><span>Impression share is given in bands of 20 points, and only for groups with at least 100 impressions. Google is <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">rolling this out gradually</a>, so you may not have it yet</span></td>
 </tr>
 <tr>
 <td data-th="Report"><span><a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/">Bing Webmaster Tools: AI Performance</a></span></td>
@@ -413,7 +415,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table></div>
 
-    <p>Read them against your own results. If Search Console shows AI impressions landing on blog posts while your product pages have almost none, Google is linking to you for learning more than for buying. That is a clue, not proof: these reports count links, citations and visits, so an answer that names you without linking to you will not show up in them. Your spreadsheet can show it. If the Search Console report is missing, Google says the usual reason is too few impressions, though an excluded property has the same effect. Check the setting from step 2 before you read anything into it.</p>
+    <p>Read them against your own results. If Search Console shows AI impressions landing on blog posts while your product pages have almost none, Google is linking to you for learning more than for buying. That is a clue, not proof: these reports count links, citations and visits, so an answer that names you without linking to you will not show up in them. Your spreadsheet can show it. If the generative AI performance report is missing, Google says the usual reason is too few impressions, though an excluded property has the same effect. Check the setting from step 2 before you read anything into it.</p>
 
     <p>GA4 sorts these visits by the site that referred them, so a visit that arrives with no referrer can be missed. Add an open "How did you first hear about us?" field to your enquiry form, and have sales ask the same thing on the first call. Then report qualified enquiries that mention an assistant, next to the visits. For most B2B companies that number will be small, so read the enquiries one by one instead of working out a conversion rate. If enquiries are not tracked reliably yet, start with the <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking checklist</a>.</p>
 
@@ -459,13 +461,15 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table></div>
 
+    <p>If the mistake is in a Google AI Overview or AI Mode answer, Google has its own <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality">correction route</a>: use the Feedback link under the answer, and if your own page caused the error, fix it and ask Google to recrawl it.</p>
+
     <p>Some work can wait. For its own Search features, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says</a> you do not need an llms.txt file, special schema markup or content cut into small chunks, and that chasing inauthentic mentions is not as helpful as it might seem. It also warns that making a separate page for every variation of a question, mainly to influence rankings or AI answers, breaks its spam policy. <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/">Microsoft's advice</a> puts more weight on format: it says clear headings, tables and FAQ sections make content easier for AI systems to reference. Both are reasons to write a clear page for a buyer, and neither promises a citation.</p>
 
-    <p>Make the fixes, give them a few weeks, then recheck the questions they were meant to improve, the same number of times. A question that moves from one answer in five to two has not clearly improved. Look for a change that holds across several questions, and check it against the platform reports.</p>
+    <p>Make the fixes, give them a few weeks, then recheck the questions they were meant to improve, the same number of times. Include two or three questions you did not work on. If those move by as much, the assistant itself may have changed. A question that moves from one answer in five to two has not clearly improved. Look for a change that holds across several questions, and check it against the platform reports.</p>
 
     <h2 id="when-to-skip-it">When to leave this for later</h2>
 
-    <p>Do not start here if your main service pages are thin, are not indexed, or attract visitors who never enquire. Google describes optimising for its AI features as "still SEO", so those problems will hold you back in both places. <a href="/insights/seo-not-bringing-leads/">Work out why your SEO isn't bringing leads</a> first.</p>
+    <p>Do not start here if your main service pages are thin or not indexed. Google describes optimising for its AI features as "still SEO", so those problems will hold you back in both places. The same goes if you already have search visitors and none of them enquire, because more visibility will not fix a page that does not convince people. <a href="/insights/seo-not-bringing-leads/">Work out why your SEO isn't bringing leads</a> first.</p>
 
     <p>If the basics are sound, begin with the two questions about your own company. Ask each one five times in the assistant your buyers use most. If the answers are wrong, you already have your first week's work.</p>
 
