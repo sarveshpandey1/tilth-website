@@ -363,24 +363,30 @@ html[data-theme="light"] .v3-theme-dot { transform: rotate(180deg); }
 .v3-menu__cta:hover { color: var(--tilth-carbon); }
 
 /* "In development" entry in the expanded menu (see AA_PATH in src/render.mjs).
-   A rule separates it from the active services list above so it can never be
-   read as a ninth service. The link is --fg rather than the list's --stone, so
-   the two groups are distinguishable without colour alone carrying the
-   meaning: the rule, the gap and the status label all say it too.
-   `.v3-menu__col a` is (0,2,0), so the link rules are written compound to win
-   on specificity rather than on source order. */
+   A rule, a gap and a heading of its own separate it from the active services
+   list above, so it can never be read as a ninth service. The separation is
+   structural rather than a colour: the label is a real <h2>, a quieter sibling
+   of the SERVICES and CONTACT headings, so the link sits under its own heading
+   instead of inside the SERVICES heading's scope for anyone navigating by
+   heading.
+   The link itself deliberately carries no colour, size or hover rule. It
+   inherits `.v3-menu__col a` (--stone) and `.v3-menu__col a[aria-current]`, so
+   it weighs exactly the same as the eight services and picks up the site-wide
+   `.v3 :where(a):hover` moss like every other link. An earlier draft set it to
+   --fg via `.v3-menu__col a.v3-menu__devlink`: that made the in-development
+   item the brightest thing in the column, and at (0,2,1) it also outranked the
+   (0,2,0) hover rule and silently removed the link's hover state. */
 .v3-menu__dev {
   display: flex; flex-direction: column; gap: 8px;
   margin-top: 6px; padding-top: 18px; border-top: 1px solid var(--line);
 }
-.v3-menu__devk {
+.v3-menu__col h2.v3-menu__devk {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px;
-  letter-spacing: .16em; line-height: 1; text-transform: uppercase; color: var(--stone);
+  font-weight: 400; letter-spacing: .16em; line-height: 1; margin: 0;
+  text-transform: uppercase; color: var(--stone);
 }
 .v3-menu__devdot { width: 6px; height: 6px; border-radius: 50%; background: var(--mosstext); flex: none; }
-.v3-menu__col a.v3-menu__devlink { color: var(--fg); font-size: 15.5px; line-height: 1.4; }
-.v3-menu__col a.v3-menu__devlink[aria-current] { color: var(--mosstext); }
 
 /* --- shared section furniture --------------------------------------------- */
 .v3-sec { padding: var(--sy) var(--pad); }

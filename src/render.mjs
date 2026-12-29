@@ -179,7 +179,7 @@ export function v3Header(currentPath = "", ctaLabel = "Discuss your growth") {
       <h2>SERVICES</h2>
       ${services.map(s => `<a href="/services/${s.slug}/"${navCurrent(`/services/${s.slug}/`, currentPath)}>${esc(s.name)}</a>`).join("\n      ")}
       <div class="v3-menu__dev">
-        <span class="v3-menu__devk" id="v3-menu-devk"><span class="v3-menu__devdot" aria-hidden="true"></span>In development</span>
+        <h2 class="v3-menu__devk" id="v3-menu-devk"><span class="v3-menu__devdot" aria-hidden="true"></span>In development</h2>
         <a class="v3-menu__devlink" href="${AA_PATH}" aria-describedby="v3-menu-devk"${navCurrent(AA_PATH, currentPath)}>Agentic Advertising</a>
       </div>
     </div>
