@@ -262,11 +262,20 @@ export const insightHub = {
     { id: "all", label: `All`, count: "26" },
     { id: "paid-ads", label: `Paid Ads`, count: "8" },
     { id: "tracking", label: `Tracking &amp; Attribution`, count: "6" },
-    { id: "seo-growth", label: `SEO &amp; Growth`, count: "4" },
+    { id: "seo-growth", label: `SEO &amp; Growth`, count: "5" },
     { id: "hiring", label: `Hiring &amp; Agencies`, count: "4" },
     { id: "strategy", label: `Strategy`, count: "4" },
   ],
   cards: [
+    {
+      slug: "ai-visibility-audit-b2b", href: "/insights/ai-visibility-audit-b2b/", cat: "seo-growth",
+      catLabel: `SEO &amp; Growth`,
+      title: "AI visibility audit for B2B websites: a five-step check",
+      excerpt: "Do AI assistants name your company when a buyer asks for options, and do they get it right? How to choose the questions, repeat the answers, read the official reports and decide what to fix first.",
+      meta: `10 min read &middot; 29 Dec 2026`,
+      read: `Read the article &rarr;`,
+      img: `<img class="blog-card__media" src="/assets/insight-cards/ai-visibility-audit-b2b.webp" alt="" loading="lazy" width="1200" height="630">`
+    },
     {
       slug: "app-user-acquisition-metrics", href: "/insights/app-user-acquisition-metrics/", cat: "tracking",
       catLabel: `Tracking &amp; Attribution`,
@@ -514,6 +523,124 @@ export const insightHub = {
 };
 
 export const insightArticles = [
+{
+  "slug": "ai-visibility-audit-b2b",
+  "section": "SEO & Growth",
+  "readTime": "10 min read",
+  "date": "29 Dec 2026",
+  "h1": "AI visibility audit for B2B websites: a five-step check",
+  "standfirst": "Buyers can now ask an assistant for a shortlist before they visit a single website. Here is how to check whether yours is on it, whether the answer is right, and which problem to fix first.",
+  "bylineImg": "",
+  "bylineWho": "Sarvesh Pandey &middot; Co-Founder | Growth &amp; Strategy",
+  "meta": {
+    "title": "AI Visibility Audit for B2B Websites: 5 Steps | Tilth",
+    "description": "Run your own AI visibility audit: choose buyer questions, check crawler access, repeat the answers, fix wrong facts and tie what you find to enquiries.",
+    "canonical": "https://wearetilth.com/insights/ai-visibility-audit-b2b/",
+    "robots": "index, follow",
+    "ogTitle": "AI visibility audit for B2B websites: a five-step check",
+    "ogDescription": "Run your own AI visibility audit: choose buyer questions, check crawler access, repeat the answers, fix wrong facts and tie what you find to enquiries.",
+    "ogType": "article",
+    "ogImage": "https://wearetilth.com/assets/insight-cards/ai-visibility-audit-b2b.webp",
+    "ogLocale": "en_IN",
+    "twTitle": "AI visibility audit for B2B websites: a five-step check",
+    "twDescription": "Run your own AI visibility audit: choose buyer questions, check crawler access, repeat the answers, fix wrong facts and tie what you find to enquiries.",
+    "twImage": "https://wearetilth.com/assets/insight-cards/ai-visibility-audit-b2b.webp"
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://wearetilth.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Insights",
+              "item": "https://wearetilth.com/insights/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "AI visibility audit for B2B websites: a five-step check",
+              "item": "https://wearetilth.com/insights/ai-visibility-audit-b2b/"
+            }
+          ]
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "AI visibility audit for B2B websites: a five-step check",
+          "description": "Run your own AI visibility audit: choose buyer questions, check crawler access, repeat the answers, fix wrong facts and tie what you find to enquiries.",
+          "image": "https://wearetilth.com/assets/insight-cards/ai-visibility-audit-b2b.webp",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "inLanguage": "en-IN",
+          "url": "https://wearetilth.com/insights/ai-visibility-audit-b2b/",
+          "mainEntityOfPage": "https://wearetilth.com/insights/ai-visibility-audit-b2b/",
+          "articleSection": "SEO & Growth",
+          "keywords": [
+            "AI visibility audit",
+            "AI search audit",
+            "B2B AI search visibility",
+            "ChatGPT brand visibility",
+            "AI Overviews reporting",
+            "generative engine optimisation"
+          ],
+          "author": {
+            "@type": "Person",
+            "name": "Sarvesh Pandey",
+            "jobTitle": "Co-Founder | Growth & Strategy"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Tilth",
+            "url": "https://wearetilth.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "faqHeading": "AI visibility audits: common questions",
+  "faq": [
+    {
+      "q": "Will blocking GPTBot remove us from ChatGPT search?",
+      "a": "<p>Not by itself. OpenAI uses GPTBot for content that may train its models and OAI-SearchBot for ChatGPT search, and says each setting is independent. You can disallow the first and allow the second. OpenAI says a robots.txt change can take about 24 hours to reach its search systems.</p>"
+    },
+    {
+      "q": "Do we need a paid AI visibility tool?",
+      "a": "<p>Not for a first audit. A tool saves time once you track many questions, markets or competitors. Before you buy one, ask how many times it runs each question, which country it runs them from, and whether it separates questions that already contain your name.</p>"
+    },
+    {
+      "q": "How often should we repeat the audit?",
+      "a": "<p>Once a quarter is a sensible starting point, plus a repeat after a major change such as a new product, a rebrand or a site migration. Keep the questions, assistants and number of runs the same, or you cannot compare the results.</p>"
+    },
+    {
+      "q": "Can anyone guarantee that ChatGPT or Google will cite us?",
+      "a": "<p>No. Google says that meeting every requirement and best practice does not guarantee a page will be crawled, indexed or served. You can make a page accessible, accurate and useful. Whether it is cited is up to the platform.</p>"
+    }
+  ],
+  "bio": {
+    "img": "",
+    "html": "<strong>Sarvesh Pandey</strong> is Co-Founder | Growth &amp; Strategy at <a href=\"/\">Tilth</a>. He writes about acquisition, growth strategy and marketing measurement."
+  },
+  "cta": {
+    "heading": "Find out what buyers are told about you",
+    "body": "If the answers are wrong, or leave you out, the cause may be access, content or positioning. Our <a href=\"/services/seo-ai-search/\">SEO, content and AI search</a> work finds which one, and puts the pages closest to an enquiry first. We do not promise rankings or citations.",
+    "href": "/contact/",
+    "label": "Discuss your growth project"
+  },
+  "bodyHtml": "<h2 id=\"what-the-audit-should-tell-you\">What the audit should tell you</h2>\n\n    <p>An AI visibility audit checks whether assistants such as ChatGPT, Copilot and Google's AI Mode can reach your website, name your company when a buyer asks for options, and describe it correctly. For a B2B company it should also show whether any of that leads to enquiries.</p>\n\n    <p>You can run a useful first version with a spreadsheet and the free reports from Google and Microsoft. Work in this order, because each step helps to explain the next:</p>\n\n    <ol>\n<li>Choose the buyer questions you want to be found for.</li>\n<li>Check that the crawlers behind those answers can read your pages.</li>\n<li>Ask each question several times and record what comes back.</li>\n<li>Compare that with the reports in Search Console, Bing Webmaster Tools and GA4.</li>\n<li>Fix wrong facts first, then the gaps closest to a sale.</li>\n</ol>\n\n    <h2 id=\"choose-buyer-questions\">1. Choose questions a buyer would ask</h2>\n\n    <p>Start with your sales calls, not a keyword tool. Write down what prospects asked before they shortlisted you, then turn those into about 12 questions in four groups. The examples below are for an imaginary payroll software company.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr><th scope=\"col\">Question group</th><th scope=\"col\">Example</th><th scope=\"col\">What it tests</th></tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Question group\">Shortlist</td>\n<td data-th=\"Example\">Which payroll software suits a 200-person company in India?</td>\n<td data-th=\"What it tests\">Whether you are an option at all</td>\n</tr>\n<tr>\n<td data-th=\"Question group\">Alternatives</td>\n<td data-th=\"Example\">What are the alternatives to [competitor]?</td>\n<td data-th=\"What it tests\">Whether you are linked with the right rivals</td>\n</tr>\n<tr>\n<td data-th=\"Question group\">Fit</td>\n<td data-th=\"Example\">Which payroll tools handle staff in both India and the UAE?</td>\n<td data-th=\"What it tests\">Whether your real strengths are known</td>\n</tr>\n<tr>\n<td data-th=\"Question group\">About you</td>\n<td data-th=\"Example\">What does [your company] do, and who is it for?</td>\n<td data-th=\"What it tests\">Whether the facts are right</td>\n</tr>\n</tbody>\n</table></div>\n\n    <p>Keep the fourth group separate in every total. Those questions contain your name, so the answers will too, and mixing them in makes you look more visible than you are.</p>\n\n    <p>Leave out broad definitions such as \"what is payroll software\" unless they bring you customers. Being cited there is pleasant, but it says little about whether you reach a shortlist. And keep customer names and deal details out of anything you type into an assistant.</p>\n\n    <h2 id=\"check-crawler-access\">2. Check that AI crawlers can read the site</h2>\n\n    <p>Open <code>yourdomain.com/robots.txt</code> and look for the names below. A company that blocked \"AI bots\" to keep its content out of model training may also have blocked the ones that feed search answers. They are separate controls.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr><th scope=\"col\">Control</th><th scope=\"col\">What it affects</th><th scope=\"col\">What to check</th></tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Control\">OAI-SearchBot</td>\n<td data-th=\"What it affects\">ChatGPT search. OpenAI says sites that opt out will not be shown in its search answers, though they can still appear as navigational links.</td>\n<td data-th=\"What to check\">Allowed in robots.txt, and not stopped by your firewall</td>\n</tr>\n<tr>\n<td data-th=\"Control\">GPTBot</td>\n<td data-th=\"What it affects\">Training of OpenAI's models. It is set independently of search.</td>\n<td data-th=\"What to check\">A business decision, not a visibility fix</td>\n</tr>\n<tr>\n<td data-th=\"Control\">Claude-SearchBot and Claude-User</td>\n<td data-th=\"What it affects\">Claude's search index, and pages fetched when a user asks a question. Anthropic says blocking either may reduce your visibility.</td>\n<td data-th=\"What to check\">Both allowed. ClaudeBot, which collects training data, is separate</td>\n</tr>\n<tr>\n<td data-th=\"Control\">Googlebot</td>\n<td data-th=\"What it affects\">Google Search, including AI Overviews and AI Mode. A page must be indexed and eligible to show with a snippet.</td>\n<td data-th=\"What to check\"><span>No stray <code>noindex</code> or <code>nosnippet</code> on commercial pages</span></td>\n</tr>\n<tr>\n<td data-th=\"Control\">Search generative AI control</td>\n<td data-th=\"What it affects\">Whether your site can appear in Google's AI features at all. It is set in Search Console, and the default is to include you.</td>\n<td data-th=\"What to check\">Settings &gt; Search generative AI has not been switched to exclude</td>\n</tr>\n<tr>\n<td data-th=\"Control\">Google-Extended</td>\n<td data-th=\"What it affects\">Training, and grounding in other Google AI products such as the Gemini app. It does not affect inclusion in Search.</td>\n<td data-th=\"What to check\">A business decision, as with GPTBot</td>\n</tr>\n</tbody>\n</table></div>\n\n    <p class=\"price-note\">Sources, read on 29 December 2026: <a href=\"https://developers.openai.com/api/docs/bots\">OpenAI's crawler documentation</a>, <a href=\"https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler\">Anthropic's crawler page</a>, and Google's <a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\">guide to generative AI features</a>, <a href=\"https://support.google.com/webmasters/answer/16908024\">Search generative AI control</a> and <a href=\"https://developers.google.com/search/docs/fundamentals/gen-ai-controls\">overview of AI controls</a>. Other assistants have their own rules.</p>\n\n    <p>Then look at what a crawler would find. B2B sites often keep the useful detail, such as integrations, security, pricing terms and minimum contract size, in a gated PDF or a sales deck. Google says its AI models use publicly accessible, crawlable content. If a fact would help a buyer shortlist you and you are happy for it to be public, put it on an ordinary page.</p>\n\n    <h2 id=\"repeat-the-answers\">3. Ask each question more than once</h2>\n\n    <p>One screenshot is not a finding. Microsoft describes AI-generated answers as <a href=\"https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare\">\"dynamic, contextual\"</a>, and the same question can bring back a different set of companies the next time you ask. Pick the three assistants your buyers use, and ask new customers if you do not know which those are. Then ask every question five times in each. Twelve questions, three assistants and five runs give you 180 answers.</p>\n\n    <p>Start a new chat every time, with memory and custom instructions off where the product allows it. Write the buyer's country into the question if it matters. For each answer, record the date, the assistant, whether you were named, whether your site was linked as a source, which other sources were linked, and anything it got wrong about you.</p>\n\n    <p>Five runs will still miss things. Suppose an assistant names you in a quarter of its answers to a question. If each run is independent, the chance of five blanks in a row is 0.75<sup>5</sup>, or about 24%. After ten runs it falls to about 6%. So if a question matters enough to spend money on and you drew five blanks, run it five more times before you call yourself absent.</p>\n\n    <h3 id=\"a-worked-example\">A worked example</h3>\n\n    <p>Here is how the payroll company's 180 answers might look. The figures are invented to show the method. They are not benchmarks.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr><th scope=\"col\">Question group</th><th scope=\"col\">Answers</th><th scope=\"col\">Named</th><th scope=\"col\">Site linked</th><th scope=\"col\">Wrong about you</th></tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Question group\">Shortlist (4 questions)</td>\n<td data-th=\"Answers\">60</td>\n<td data-th=\"Named\">6 (10%)</td>\n<td data-th=\"Site linked\">3 (5%)</td>\n<td data-th=\"Wrong about you\">0</td>\n</tr>\n<tr>\n<td data-th=\"Question group\">Alternatives (3 questions)</td>\n<td data-th=\"Answers\">45</td>\n<td data-th=\"Named\">27 (60%)</td>\n<td data-th=\"Site linked\">9 (20%)</td>\n<td data-th=\"Wrong about you\">3</td>\n</tr>\n<tr>\n<td data-th=\"Question group\">Fit (3 questions)</td>\n<td data-th=\"Answers\">45</td>\n<td data-th=\"Named\">9 (20%)</td>\n<td data-th=\"Site linked\">9 (20%)</td>\n<td data-th=\"Wrong about you\">0</td>\n</tr>\n<tr>\n<td data-th=\"Question group\">Total without your name in the question</td>\n<td data-th=\"Answers\">150</td>\n<td data-th=\"Named\">42 (28%)</td>\n<td data-th=\"Site linked\">21 (14%)</td>\n<td data-th=\"Wrong about you\">3</td>\n</tr>\n<tr>\n<td data-th=\"Question group\">About you (2 questions)</td>\n<td data-th=\"Answers\">30</td>\n<td data-th=\"Named\">30 (100%)</td>\n<td data-th=\"Site linked\">18 (60%)</td>\n<td data-th=\"Wrong about you\">12</td>\n</tr>\n</tbody>\n</table></div>\n\n    <p>Add the last row to the total and \"named\" rises from 28% to 40%, or 72 of 180, without a single extra buyer finding you. That is why the groups stay apart.</p>\n\n    <p>Three things stand out. Twelve of the 30 answers about the company are wrong, which is the first job. It is well known as an alternative to a rival, yet rarely suggested to someone starting from scratch. And 10% against 20% for shortlist and fit is not a ranking: with three or four questions in a group, one question can move the whole figure. Look at the individual questions before deciding anything.</p>\n\n    <h2 id=\"compare-with-reports\">4. Compare your answers with the official reports</h2>\n\n    <p>Your spreadsheet shows what a handful of test questions return. The platform reports show what happened with real users, but each covers only part of the picture.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr><th scope=\"col\">Report</th><th scope=\"col\">What it shows</th><th scope=\"col\">What it leaves out</th></tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"Report\"><span><a href=\"https://support.google.com/webmasters/answer/16984139\">Search Console: generative AI performance</a></span></td>\n<td data-th=\"What it shows\">Clicks, impressions and click-through rate from AI Overviews and AI Mode, by page, country, device and date</td>\n<td data-th=\"What it leaves out\"><span>The Gemini app, and <a href=\"https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms\">query-level data</a></span></td>\n</tr>\n<tr>\n<td data-th=\"Report\"><span><a href=\"https://support.google.com/webmasters/answer/16308503\">Search Console: Insights</a></span></td>\n<td data-th=\"What it shows\">Groups of searches where you appeared in Google's AI features. Impression share is the percentage of AI responses for a group that linked to you</td>\n<td data-th=\"What it leaves out\">Impression share is given in bands of 20 points, and only for groups with at least 100 impressions</td>\n</tr>\n<tr>\n<td data-th=\"Report\"><span><a href=\"https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview\">Bing Webmaster Tools: AI Performance</a></span></td>\n<td data-th=\"What it shows\"><span>Citations in Copilot, Bing's AI summaries and some partner products, the pages cited, and a sample of the phrases used to find them. <a href=\"https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare\">Citation share</a> is in preview</span></td>\n<td data-th=\"What it leaves out\">Where you appeared in the answer. Microsoft also says citation share is not traffic share</td>\n</tr>\n<tr>\n<td data-th=\"Report\"><span><a href=\"https://support.google.com/analytics/answer/9756891\">GA4: AI Assistant channel</a></span></td>\n<td data-th=\"What it shows\">Visits from sources such as ChatGPT, Gemini, Copilot, Deepseek and Grok</td>\n<td data-th=\"What it leaves out\">Google's AI Overviews and AI Mode, which GA4 counts under Organic Search</td>\n</tr>\n</tbody>\n</table></div>\n\n    <p>Read them against your own results. If Search Console shows AI impressions landing on blog posts while your product pages have almost none, Google is linking to you for learning more than for buying. That is a clue, not proof: these reports count links, citations and visits, so an answer that names you without linking to you will not show up in them. Your spreadsheet is the only place you will see it. If the Search Console report is missing, Google says the usual reason is too few impressions, though an excluded property has the same effect. Check the setting from step 2 before you read anything into it.</p>\n\n    <p>GA4 sorts these visits by the site that referred them, so a visit that arrives with no referrer can be missed. Add an open \"How did you first hear about us?\" field to your enquiry form, and have sales ask the same thing on the first call. Then report qualified enquiries that mention an assistant, next to the visits. For most B2B companies that number will be small, so read the enquiries one by one instead of working out a conversion rate. If enquiries are not tracked reliably yet, start with the <a href=\"/insights/ga4-conversion-tracking/\">GA4 conversion tracking checklist</a>.</p>\n\n    <h2 id=\"decide-what-to-fix\">5. Decide what to fix first</h2>\n\n    <p>Start with anything that is wrong about you, since that can put off a buyer who already knows your name. Sort the rest by how close it is to a sale, not by how easy it is to count.</p>\n\n    <div data-tbl=\"\"><table data-stack=\"\" class=\"price-table\">\n<thead>\n<tr><th scope=\"col\">What you found</th><th scope=\"col\">Where to look</th><th scope=\"col\">What to do</th></tr>\n</thead>\n<tbody>\n<tr>\n<td data-th=\"What you found\">It gets your facts wrong</td>\n<td data-th=\"Where to look\">The sources linked in the wrong answers, then your own site</td>\n<td data-th=\"What to do\">Correct your own page first. Then ask the directory, partner or publisher to update theirs</td>\n</tr>\n<tr>\n<td data-th=\"What you found\">A page is blocked or not indexed</td>\n<td data-th=\"Where to look\">robots.txt, firewall rules, Search Console</td>\n<td data-th=\"What to do\">Fix access before you rewrite any content</td>\n</tr>\n<tr>\n<td data-th=\"What you found\">Rivals are named and you are not</td>\n<td data-th=\"Where to look\">The pages linked in those answers</td>\n<td data-th=\"What to do\">Publish the comparison, use case or pricing detail you lack. Seek a place on third-party lists only where you belong there</td>\n</tr>\n<tr>\n<td data-th=\"What you found\">You are linked but not named</td>\n<td data-th=\"Where to look\">The page being linked</td>\n<td data-th=\"What to do\">Say on that page what you sell and who it is for, and link to the product page</td>\n</tr>\n<tr>\n<td data-th=\"What you found\">You are named but not linked</td>\n<td data-th=\"Where to look\">Whose pages are linked instead</td>\n<td data-th=\"What to do\">Check whether you have a page that answers the question directly</td>\n</tr>\n<tr>\n<td data-th=\"What you found\">You are named for the wrong buyer</td>\n<td data-th=\"Where to look\">Your homepage and main service page</td>\n<td data-th=\"What to do\">State company size, market and use case plainly</td>\n</tr>\n</tbody>\n</table></div>\n\n    <p>Some work can wait. For its own Search features, <a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\">Google says</a> you do not need an llms.txt file, special schema markup or content cut into small chunks, and that chasing inauthentic mentions is not as helpful as it might seem. It also warns that making a separate page for every variation of a question, mainly to influence rankings or AI answers, breaks its spam policy. <a href=\"https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview\">Microsoft's advice</a> puts more weight on format: it says clear headings, tables and FAQ sections make content easier for AI systems to reference. Both are reasons to write a clear page for a buyer, and neither promises a citation.</p>\n\n    <p>Make the fixes, give them a few weeks, then ask the same questions the same number of times. A question that moves from one answer in five to two has not clearly improved. Look for a change that holds across several questions, and check it against the platform reports.</p>\n\n    <h2 id=\"when-to-skip-it\">When to leave this for later</h2>\n\n    <p>Do not start here if your main service pages are thin, are not indexed, or attract visitors who never enquire. Google describes optimising for its AI features as \"still SEO\", so those problems will hold you back in both places. <a href=\"/insights/seo-not-bringing-leads/\">Work out why your SEO isn't bringing leads</a> first.</p>\n\n    <p>If the basics are sound, begin with the two questions about your own company. Ask each one five times in the assistant your buyers use most. If the answers are wrong, you already have your first week's work.</p>\n"
+},
 {
   "slug": "app-user-acquisition-metrics",
   "section": "Tracking & Attribution",
@@ -2656,7 +2783,7 @@ export const insightArticles = [
 
     <h2>Choosing channels without a ranking</h2>
     <p>Channel league tables are the laziest genre in SaaS marketing content, so here's the conditional version.</p>
-    <p><strong>Search</strong> earns its place when buyers already describe your category in a search box. If people search "GST billing software", search captures demand that exists. If your category has no name yet, search has nothing to capture and you'll spend the budget discovering that.</p>
+    <p><strong>Search</strong> earns its place when buyers already describe your category in a search box. If people search "GST billing software", search captures demand that exists. If your category has no name yet, search has nothing to capture and you'll spend the budget discovering that. Buyers may also ask an AI assistant for a shortlist; <a href="/insights/ai-visibility-audit-b2b/">here is how to check whether you are on it</a>.</p>
     <p><strong>Paid social</strong> works when the offer is broad enough to interrupt someone usefully — SMB products, founder-led positioning, education-led creative, remarketing. It demands creative at a cadence, which is a production question before it's a media one.</p>
     <p><strong>Role and company targeting</strong> suits narrow, higher-value audiences where reaching the right 2,000 people beats reaching 200,000. The trade-off is volume: fewer events mean slower, noisier learning.</p>
     <p>What decides it: contract value, how sharply you've defined the buyer, sales motion, whether demand exists, geography, creative capacity, and whether sales can work the pipeline. Deciding that deliberately is what <a href="/services/performance-marketing/">performance marketing</a> planning is; picking from a listicle isn't.</p>
@@ -5749,7 +5876,7 @@ export const insightArticles = [
     <p>A broader <a href="/insights/marketing-foundation-audit/">marketing foundation audit</a> covers these at once, which is usually faster than fixing them one at a time by trial and error. If the underlying problem is that content and commercial intent were never joined up, that's what <a href="/services/seo-ai-search/">SEO and AI search</a> work is for — and if you can't yet trust the lead numbers at all, start with <a href="/services/growth-strategy-measurement/">measurement</a>.</p>
 
     <h2>What about AI results?</h2>
-    <p>Founders increasingly ask whether AI Overviews and AI Mode have taken the clicks. There's a lot of confident noise, so be precise: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says its generative AI features</a> are "rooted in our core Search ranking and quality systems", that optimising for them "is optimising for the search experience, and thus still SEO", and that they show clickable links. Google doesn't publish a claim that they reduce clicks. Search Console has a generative AI performance report — measure your own rather than arguing from headlines.</p>
+    <p>Founders increasingly ask whether AI Overviews and AI Mode have taken the clicks. There's a lot of confident noise, so be precise: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says its generative AI features</a> are "rooted in our core Search ranking and quality systems", that optimising for them "is optimising for the search experience, and thus still SEO", and that they show clickable links. Google doesn't publish a claim that they reduce clicks. Search Console has a generative AI performance report — measure your own rather than arguing from headlines. For B2B sites, an <a href="/insights/ai-visibility-audit-b2b/">AI visibility audit</a> goes a step further and checks what assistants say about you.</p>
 
     <h2>On timing</h2>
     <p>Google doesn't publish how long SEO takes to produce leads, and anyone quoting a precise figure is guessing. What it does say is narrower and more useful: some changes take effect within hours, others several months; wait a few weeks before judging whether one helped; and not every change produces a noticeable effect. It also states plainly that nobody can guarantee a number-one ranking. Give real changes weeks rather than days — but months of traffic that converts nothing isn't a patience problem.</p>`
