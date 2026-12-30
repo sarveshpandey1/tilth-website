@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2957
+      "wordCount": 3070
     },
     {
       "@type": "FAQPage",
@@ -217,7 +217,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
   <div data-acol>
     <header data-ahead>
       <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">SEO &amp; Growth</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>SEO &amp; Growth</span><span data-dot aria-hidden="true">·</span><span>13 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-30">30 Dec 2026</time></span></div>
+      <div data-postmeta data-meta><span data-pm-sec>SEO &amp; Growth</span><span data-dot aria-hidden="true">·</span><span>14 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2026-12-30">30 Dec 2026</time></span></div>
       <h1 data-ah1>AI visibility audit for B2B websites: a five-step check</h1>
       <p data-standfirst>Buyers can now ask an assistant for a shortlist before they visit a single website. Here is how to check whether yours is on it, whether the answer is right, and which problem to fix first.</p>
       <div data-byline>
@@ -324,7 +324,14 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p class="price-note">Sources, read on 30 December 2026: <a href="https://developers.openai.com/api/docs/bots">OpenAI's crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Anthropic's crawler page</a>, and Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">guide to generative AI features</a>, <a href="https://support.google.com/webmasters/answer/16908024">Search generative AI control</a> and <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">overview of AI controls</a>, and Microsoft's <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">training and grounding settings</a>. Other assistants have their own rules.</p>
 
-    <p>Microsoft's page tags are changing. <code>noarchive</code> and <code>nocache</code> limit how its AI uses a page today, but will stop counting for that after 1 March 2027. The replacement is an <code>ai-grounding</code> tag, which Microsoft starts to honour from 1 February 2027. Set to <code>disallow</code>, it keeps a page out of Microsoft's AI answers. Set to <code>disallowextended</code>, it limits use to Microsoft's own products. If your site used the old tags, also check whether someone has recorded a temporary grounding preference in Bing Webmaster Tools.</p>
+    <p>Microsoft's page tags are changing. <code>noarchive</code> and <code>nocache</code> limit how its AI uses a page today, but will stop counting for that after 1 March 2027. Two independent settings replace them. Microsoft starts to honour both from 1 February 2027, and both allow use unless you say otherwise:</p>
+
+    <ul>
+<li><strong><code>ai-training</code></strong> covers model training. It can be set for a whole site in robots.txt or for a single page.</li>
+<li><strong><code>ai-grounding</code></strong> covers AI answers, and is set page by page. <code>disallow</code> stops Microsoft using the page to inform those answers. <code>disallowextended</code> limits that use to Microsoft's own products.</li>
+</ul>
+
+    <p>If the old tags were left on by accident, remove them, and check that nobody has recorded a temporary grounding preference in Bing Webmaster Tools. If you use them on purpose, publish the new settings before 1 March 2027. To keep a page out of AI answers during the change, also record that temporary preference by then. It is open only to sites that had the old tags on 15 December 2026. <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">Microsoft's guide</a> gives the exact wording for each setting.</p>
 
     <p>An open robots.txt does not prove that a crawler gets through. Ask whoever runs your hosting or firewall to search the logs for these names and look for blocked requests. Google-Extended will not appear there, because it is <a href="https://developers.google.com/crawling/docs/google-extended">a robots.txt setting, not a separate crawler</a>. OpenAI and Anthropic both publish the IP addresses their crawlers use, so you can tell the real ones from imitators.</p>
 
@@ -387,7 +394,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Add the last row to the total and "named" rises from 28% to 40%, or 72 of 180, without a single extra buyer finding you. That is why the groups stay apart.</p>
 
-    <p>Two things stand out. Twelve of the 30 answers about the company are wrong, which is the first job. It seems better known as an alternative to a rival than as a first suggestion, which is worth checking question by question.</p>
+    <p>Two things stand out. Twelve of the 30 answers about the company are wrong, which is the first job, along with the three wrong ones in the alternatives group. It seems better known as an alternative to a rival than as a first suggestion, which is worth checking question by question.</p>
 
     <p>Do not read 10% for shortlist and 20% for fit as a ranking. With three or four questions in a group, one question can move the whole figure. Averages hide the assistants as well. Six of 60 could be six of 20 in one assistant and none in the other two, which is a different problem. So look at each question in each assistant before you decide anything.</p>
 
@@ -481,9 +488,9 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <ul>
 <li><strong>Your fixed questions improved clearly more than the ones you left alone.</strong> That is encouraging, not proof. Move on to the next gap and fix it the same way.</li>
-<li><strong>Both improved by about the same.</strong> The assistant may simply have changed, so do not credit the work. Leave the page as it is and take the next gap.</li>
+<li><strong>Both moved by about the same.</strong> The assistant may simply have changed, so do not credit the work, or blame it if both fell. Leave the page as it is and take the next gap.</li>
 <li><strong>Little changed, or the results are mixed.</strong> Treat it as unclear. Keep the page if it helps buyers, look once more at your next full audit, and move on if it is still unclear then.</li>
-<li><strong>Your fixed questions got worse.</strong> Repeat the access checks in step 2 before you touch the content again.</li>
+<li><strong>Your fixed questions got worse and the others did not.</strong> Repeat the access checks in step 2 before you touch the content again.</li>
 </ul>
 
     <p>Wrong facts are simpler to judge. If the error still comes back, look at which source the answer links to and correct that one next. If it links to nothing, make the fact plainer on your own site. If it is gone from every run, check it again at your next full audit.</p>
