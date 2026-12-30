@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 3070
+      "wordCount": 3136
     },
     {
       "@type": "FAQPage",
@@ -302,7 +302,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tr>
 <td data-th="Control">Googlebot</td>
 <td data-th="What it affects">Google Search, including AI Overviews and AI Mode. A page must be indexed and eligible to show with a snippet.</td>
-<td data-th="What to check"><span>No stray <code>noindex</code> or <code>nosnippet</code> on commercial pages</span></td>
+<td data-th="What to check"><span>Allowed in robots.txt, with no stray <code>noindex</code> or <code>nosnippet</code> on commercial pages</span></td>
 </tr>
 <tr>
 <td data-th="Control">Search generative AI control</td>
@@ -324,14 +324,16 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p class="price-note">Sources, read on 30 December 2026: <a href="https://developers.openai.com/api/docs/bots">OpenAI's crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Anthropic's crawler page</a>, and Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">guide to generative AI features</a>, <a href="https://support.google.com/webmasters/answer/16908024">Search generative AI control</a> and <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">overview of AI controls</a>, and Microsoft's <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">training and grounding settings</a>. Other assistants have their own rules.</p>
 
-    <p>Microsoft's page tags are changing. <code>noarchive</code> and <code>nocache</code> limit how its AI uses a page today, but will stop counting for that after 1 March 2027. Two independent settings replace them. Microsoft starts to honour both from 1 February 2027, and both allow use unless you say otherwise:</p>
+    <p>Microsoft's page tags are changing. If your site has never used <code>noarchive</code> or <code>nocache</code>, and you are happy for Microsoft's AI to use your pages, skip to the next check. <code>noarchive</code> and <code>nocache</code> limit how its AI uses a page today, but will stop counting for that after 1 March 2027. Two independent settings replace them. Microsoft starts to honour both from 1 February 2027, and both allow use unless you say otherwise:</p>
 
     <ul>
-<li><strong><code>ai-training</code></strong> covers model training. It can be set for a whole site in robots.txt or for a single page.</li>
+<li><strong><code>ai-training</code></strong> covers model training. It can be set for a whole site in robots.txt or for a single page. Google says it <a href="https://developers.google.com/crawling/docs/google-extended">intends to support</a> the same robots.txt signal in early 2027.</li>
 <li><strong><code>ai-grounding</code></strong> covers AI answers, and is set page by page. <code>disallow</code> stops Microsoft using the page to inform those answers. <code>disallowextended</code> limits that use to Microsoft's own products.</li>
 </ul>
 
-    <p>If the old tags were left on by accident, remove them, and check that nobody has recorded a temporary grounding preference in Bing Webmaster Tools. If you use them on purpose, publish the new settings before 1 March 2027. To keep a page out of AI answers during the change, also record that temporary preference by then. It is open only to sites that had the old tags on 15 December 2026. <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">Microsoft's guide</a> gives the exact wording for each setting.</p>
+    <p>If the old tags were left on by accident, remove them, and check that nobody has recorded a temporary grounding preference in Bing Webmaster Tools.</p>
+
+    <p>If you use them on purpose, act before 1 March 2027. To keep pages out of AI answers during the change, first record that temporary preference, which is open only to sites that had the old tags on 15 December 2026. Then publish the new settings you want on every page that needs them, together. Once Microsoft finds a new setting on your site, it ignores any old tags left there. <a href="https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/">Microsoft's guide</a> gives the exact wording for each setting.</p>
 
     <p>An open robots.txt does not prove that a crawler gets through. Ask whoever runs your hosting or firewall to search the logs for these names and look for blocked requests. Google-Extended will not appear there, because it is <a href="https://developers.google.com/crawling/docs/google-extended">a robots.txt setting, not a separate crawler</a>. OpenAI and Anthropic both publish the IP addresses their crawlers use, so you can tell the real ones from imitators.</p>
 
