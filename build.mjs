@@ -25,6 +25,7 @@ import affiliatePartnerships from "./src/pages/affiliate-partnerships.mjs";
 import paidMedia from "./src/pages/paid-media.mjs";
 import brandCreative from "./src/pages/brand-creative.mjs";
 import influencerPrEvents from "./src/pages/influencer-pr-events.mjs";
+import agenticAdvertising from "./src/pages/agentic-advertising.mjs";
 import { allServicePages } from "./src/templates/servicePage.mjs";
 import { allIndustryPages } from "./src/templates/industryPage.mjs";
 import { allToolPages } from "./src/templates/toolPage.mjs";
@@ -45,6 +46,7 @@ const PAGES = [
   paidMedia,
   brandCreative,
   influencerPrEvents,
+  agenticAdvertising,
   ...allServicePages,
   industriesIndex,
   ...allIndustryPages,

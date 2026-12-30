@@ -37,8 +37,16 @@ const FORM_ACTION = "https://formsubmit.co/1312a0b0464cf419c03910b58a623861";
 const needs = [
   "Scaling customer acquisition", "Improving paid-media performance", "Increasing organic visibility",
   "Building or redesigning a website", "Fixing tracking and attribution", "Growing affiliate partnerships",
-  "Clarifying brand positioning", "Not sure yet"
+  "Clarifying brand positioning", "Agentic advertising interest", "Not sure yet"
 ];
+// "Agentic advertising interest" is the one option /agentic-advertising/ can
+// preselect. It is a plain member of this list, so it stays selectable by hand
+// with JavaScript off, and the preselect script below matches it by exact
+// string — no query text is ever written into the page.
+const AA_OPTION = "Agentic advertising interest";
+if (!needs.includes(AA_OPTION)) {
+  throw new Error("contact: needs[] must contain " + AA_OPTION + " — /contact-interest.js matches it by exact text");
+}
 // Owner-approved monthly budget bands (content pack §10). "One-off project"
 // is dropped because it does not answer a monthly-budget question. The field
 // name and behaviour are unchanged.
@@ -148,5 +156,9 @@ export default {
   ogTitle: "Tell us what you're trying to grow",
   ogDescription: "Start a growth conversation with Tilth — performance-led, foundation-first growth marketing across India and the US.",
   schema: [bc.schema, contactSchema],
+  // Preselects only the one approved enquiry option when /contact/ is
+  // reached with ?interest=agentic-advertising. Exact-match only; the query
+  // value is never rendered. The option remains selectable without JS.
+  bodyScripts: ["/contact-interest.js"],
   main
 };
