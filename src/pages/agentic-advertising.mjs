@@ -286,6 +286,7 @@ const main = `
     </div>
     <div>
       <p data-aa-p class="v3-reveal">Practical perspectives on how advertising, measurement and human judgement are evolving.</p>
+      <p data-aa-p class="v3-reveal"><a data-textlink href="/insights/ai-marketing-agents-paid-media/"><span>AI marketing agents: what they can and cannot do in paid media &rarr;</span></a></p>
       <p data-aa-p class="v3-reveal"><a data-textlink href="/insights/"><span>Read our insights on measurement and growth &rarr;</span></a></p>
     </div>
   </div>
