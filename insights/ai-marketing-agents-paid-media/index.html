@@ -103,7 +103,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2619
+      "wordCount": 2730
     }
   ]
 }
@@ -352,7 +352,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Nor is a qualified lead the same as revenue or profit. Ten qualified leads that buy larger contracts could be worth more than 20 that do not. Keep following both groups through to sales, and use contribution margin to judge the return, as in our guide to <a href="/insights/break-even-roas/">break-even ROAS</a>.</p>
 
-    <p><strong>What to do next.</strong> Hold the budget steady, read the reasons sales gave for rejecting leads in both periods, and check what changed between them. Then look at the signal. In Google Ads, automated bidding for conversions uses the <a href="https://support.google.com/google-ads/answer/6270625?hl=en">"Conversions" column</a>, which normally counts your primary conversion actions. If the only action used for bidding is a form fill, bidding works towards form fills. Google's <a href="https://support.google.com/google-ads/answer/15713840?hl=en">enhanced conversions for leads</a> lets you import later outcomes from your CRM. Meta has a <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration">CRM integration</a> for the same purpose, though the performance goal built on it currently works only with its Instant Forms. Meta also suggests having at least 200 leads a month and optimising for a stage that leads reach within 28 days, which can rule out a slow sales process. If qualified leads are too rare to bid on, keep the earlier event for bidding and judge the campaign on the qualified ones.</p>
+    <p><strong>What to do next.</strong> Hold the budget steady, read the reasons sales gave for rejecting leads in both periods, and check what changed between them. Then look at the signal. In Google Ads, automated bidding for conversions uses the <a href="https://support.google.com/google-ads/answer/6270625?hl=en">"Conversions" column</a>, which normally counts your primary conversion actions. If the only action used for bidding is a form fill, bidding works towards form fills. Google's <a href="https://support.google.com/google-ads/answer/15713840?hl=en">enhanced conversions for leads</a> lets you import later outcomes from your CRM. Meta has a <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration">CRM integration</a> for the same purpose, though the performance goal built on it currently works only with its Instant Forms. Among other conditions, Meta suggests having at least 200 leads a month and optimising for a stage that leads reach within 28 days, which can rule out a slow sales process. If qualified leads are too rare to bid on, keep the earlier event for bidding and judge the campaign on the qualified ones.</p>
 
     <h2 id="is-your-team-ready-for-an-ad-agent">Is your team ready? A checklist</h2>
 
@@ -389,7 +389,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Check">Access can be limited</td>
-<td data-th="How to test it"><span>Set the tool to read-only, on its own login where possible. Meta's server, for example, <a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-get-started">accepts the ads_read permission</a> in place of ads_management. Then ask for a change it could normally make in a paused campaign. It should be refused</span></td>
+<td data-th="How to test it"><span>Set the tool to read-only, on its own login where possible. Meta's server, for example, <a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-get-started">accepts the ads_read permission</a> in place of ads_management. Then ask for a change it could normally make in a paused campaign. The tool or platform must block it, with a permission error or no such option. The model declining in chat does not count</span></td>
 <td data-th="If it fails">Give it exported reports, not account access</td>
 </tr>
 <tr>
@@ -447,19 +447,24 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Enforce the limits in the platform or the tool's settings where you can. An instruction in a prompt is a request, while a missing permission is a control. In Google Ads, for example, a user with <a href="https://support.google.com/google-ads/answer/9978556?hl=en">read-only access</a> can view campaigns but cannot edit them.</p>
 
-    <p>Then widen access in stages:</p>
+    <p>Then widen access in stages. Keep one record throughout: every proposal the agent makes, the evidence it gave, whether you accepted, corrected or rejected it, and whether it later had to be reversed.</p>
 
     <ol>
-<li><strong>Read-only.</strong> Run the agent beside your normal process for a period you set in advance. For each recommendation, record its evidence, what you decided and why. Then wait until the leads behind the last recommendation have had time to qualify before you judge the record.</li>
-<li><strong>Approval on every change.</strong> Move here only if the agent's figures matched the platform and its reasoning held up. If the record is mixed, or too short to judge, run the first stage once more. If it is poor, or still unclear after that, keep the agent for reports that someone checks, or drop it.</li>
-<li><strong>Limited changes.</strong> Before you approve the first change, set a review date and the fewest changes you will judge on. We would want at least ten of the kind you plan to hand over, which is our judgement and not a statistical test. If you reach that number by the review date with no breach, allow the second level in the table for that kind of change. If you do not, keep approving each one and set a new date.</li>
+<li><strong>Read-only.</strong> Run the agent beside your normal process for a period you set in advance, and check the facts behind each proposal yourself. Judge the record once the leads behind the last proposal have had time to qualify. If the agent's figures matched the platform and its reasoning held up, move on. If the record is mixed or too short to judge, repeat this stage once. If it is poor, or still unclear after that, keep the agent for reports that someone checks, or drop it.</li>
+<li><strong>Approval on every change.</strong> Go on checking the facts, such as whether the page really is broken, before you approve anything. If that takes longer than doing the job yourself, go back to read-only.</li>
+<li><strong>Limited changes.</strong> Hand over one kind of easily reversed change at a time, and only when the agent's last ten proposals of that kind were all right: accepted without correction and not reversed since. One wrong proposal restarts the count. If ten in a row never comes, leave that change on approval.</li>
 </ol>
+    <p>Ten is our judgement, not proof. An agent that is wrong one time in ten would still get a given run of ten right about 35% of the time, assuming each proposal is independent. That is why only changes that are cheap to undo belong at this level, and why someone should still check them afterwards.</p>
 
-    <p>One rule overrides the others from the second stage onwards. If the agent acts without a required approval, exceeds a limit, makes a change nobody can explain, or makes one that appears in neither the platform's log nor its own, return it to read-only that day. Start the trial again only when you know why it happened.</p>
+    <p>Two rules then apply for as long as the agent has edit access:</p>
 
-    <p>This trial tells you whether the agent has been dependable so far. It does not tell you whether it improves results. That takes a controlled comparison, and many accounts have too few qualified leads for one to give a clear answer. If yours does, treat the agent as a way to save time and make no performance claim for it.</p>
+    <ul>
+<li><strong>It makes a wrong change within its limits.</strong> Reverse it, put that kind of change back on approval and restart the count.</li>
+<li><strong>It breaks a control.</strong> If it acts without a required approval, exceeds a limit, or makes a change that is in neither the platform's log nor its own, return it to read-only that day. Start again only when you know why it happened.</li>
+</ul>
+    <p>None of this tells you whether the agent improves results. That takes a controlled comparison, and many accounts have too few qualified leads for one to give a clear answer. If yours does, treat the agent as a way to save time and make no performance claim for it.</p>
 
-    <p>Once it is running, review the change log and the cost per qualified lead on a fixed day, using only periods old enough to judge. Accountability does not move to the software. Whoever approves the budget still answers for how it was spent.</p>
+    <p>Once it is running, use a fixed day to check the changes it made and to review the cost per qualified lead, using only periods old enough to judge. Accountability does not move to the software. Whoever approves the budget still answers for how it was spent.</p>
 
     <h2 id="where-to-start">Where to start</h2>
 
