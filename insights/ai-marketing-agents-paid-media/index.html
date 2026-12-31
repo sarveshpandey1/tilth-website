@@ -103,7 +103,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2352
+      "wordCount": 2465
     }
   ]
 }
@@ -266,7 +266,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <tr>
 <td data-th="Capability">Documented controls</td>
 <td data-th="Google Ads">Proposes each change for confirmation. Can be configured as read-only, which is the firmer control</td>
-<td data-th="Meta ads"><span><a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-rules-best-practices">Rules</a> can block actions or cap budget increases, in limited availability. The agent's app also asks before anything is activated</span></td>
+<td data-th="Meta ads"><span><a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-rules-best-practices">Rules</a> can block actions or cap budget increases, in limited availability. The agent's app also asks before anything is activated. Check what it does before editing something already live</span></td>
 </tr>
 </tbody>
 </table>
@@ -352,11 +352,11 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Nor is a qualified lead the same as revenue or profit. Ten qualified leads that buy larger contracts could be worth more than 20 that do not. Keep following both groups through to sales, and use contribution margin to judge the return, as in our guide to <a href="/insights/break-even-roas/">break-even ROAS</a>.</p>
 
-    <p><strong>What to do next.</strong> Hold the budget steady, read the reasons sales gave for rejecting leads in both periods, and check what changed between them. Then look at the signal. In Google Ads, automated bidding for conversions uses the <a href="https://support.google.com/google-ads/answer/6270625?hl=en">"Conversions" column</a>, which normally counts your primary conversion actions. If the only action used for bidding is a form fill, bidding works towards form fills. Google's <a href="https://support.google.com/google-ads/answer/15713840?hl=en">enhanced conversions for leads</a> lets you import later outcomes from your CRM. If qualified leads are too rare to bid on, keep the earlier event for bidding and judge the campaign on the qualified ones.</p>
+    <p><strong>What to do next.</strong> Hold the budget steady, read the reasons sales gave for rejecting leads in both periods, and check what changed between them. Then look at the signal. In Google Ads, automated bidding for conversions uses the <a href="https://support.google.com/google-ads/answer/6270625?hl=en">"Conversions" column</a>, which normally counts your primary conversion actions. If the only action used for bidding is a form fill, bidding works towards form fills. Google's <a href="https://support.google.com/google-ads/answer/15713840?hl=en">enhanced conversions for leads</a> lets you import later outcomes from your CRM. Meta has a <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration">CRM integration</a> for the same purpose, though the performance goal built on it currently works only with its Instant Forms, and Meta suggests at least 200 leads a month. If qualified leads are too rare to bid on, keep the earlier event for bidding and judge the campaign on the qualified ones.</p>
 
     <h2 id="is-your-team-ready-for-an-ad-agent">Is your team ready? A checklist</h2>
 
-    <p>Run these checks before an agent gets standing permission to edit. The first four do not need an agent at all.</p>
+    <p>Run these checks, in this order, before an agent gets standing permission to edit. The first four do not need an agent at all.</p>
 
     <div data-tbl=""><table data-stack="" class="price-table">
 <thead>
@@ -374,8 +374,8 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Check">The right conversion is counted</td>
-<td data-th="How to test it"><span>In Google Ads, open Goals, then Conversions, then Summary, and list the <a href="https://support.google.com/google-ads/answer/11461796?hl=en">primary actions</a>. Then check which goals each campaign bids on, because a custom goal can also use secondary actions</span></td>
-<td data-th="If it fails">Correct the actions or the campaign goal before giving any tool edit access</td>
+<td data-th="How to test it"><span>In Google Ads, open Goals, then Conversions, then Summary, and list the <a href="https://support.google.com/google-ads/answer/11461796?hl=en">primary actions</a>. Then check which goals each campaign bids on, because a custom goal can also use secondary actions. In Meta, check the <a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/ad-campaign">optimisation goal</a> and conversion event of each ad set</span></td>
+<td data-th="If it fails">Correct the actions or the goal before giving any tool edit access</td>
 </tr>
 <tr>
 <td data-th="Check">Records agree</td>
@@ -389,12 +389,12 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Check">Access can be limited</td>
-<td data-th="How to test it">Confirm that the tool can run read-only, on its own login where possible</td>
+<td data-th="How to test it"><span>Set the tool to read-only, on its own login where possible. Meta's server, for example, <a href="https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-get-started">accepts the ads_read permission</a> in place of ads_management. Then ask for a change it could normally make in a paused campaign. It should be refused</span></td>
 <td data-th="If it fails">Give it exported reports, not account access</td>
 </tr>
 <tr>
 <td data-th="Check">Changes can be traced</td>
-<td data-th="How to test it"><span>Use the tool to add a negative keyword to a paused campaign, then find it in the platform's log, such as <a href="https://support.google.com/google-ads/answer/19888?hl=en">change history</a> in Google Ads, and reverse it</span></td>
+<td data-th="How to test it"><span>Allow edits for this test only. Have the tool make one small change to a paused campaign, such as adding a negative keyword in Google Ads or renaming the campaign in Meta. Find it in the platform's log (<a href="https://support.google.com/google-ads/answer/19888?hl=en">change history</a> in Google Ads, <a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/reference/ad-activity">account activity</a> in Meta), then reverse it</span></td>
 <td data-th="If it fails">Look in the tool's own log. If the change is in neither, do not allow edits</td>
 </tr>
 <tr>
@@ -449,7 +449,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <ol>
 <li><strong>Read-only.</strong> Run the agent beside your normal process for at least as long as your slowest leads usually take to qualify. For each recommendation, record its evidence, what you decided and why.</li>
-<li><strong>Approval on every change.</strong> Move here only if its figures match the platform and its reasoning holds up once results have matured. If the record is mixed, run one more cycle. If it is still mixed, keep the agent for reports or drop it.</li>
+<li><strong>Approval on every change.</strong> Move here only if its figures match the platform and its reasoning holds up once results have matured. If the record is mixed, run one more cycle. If it is poor, or still mixed after that, keep the agent for reports that someone checks, or drop it.</li>
 <li><strong>Limited changes.</strong> Set a review date before you begin approving changes. Allow the second level in the table only if, by then, every change was logged, stayed within its limits and could be explained. Otherwise, keep approving each one. Go back a stage if the agent exceeds a limit or makes a change nobody can explain.</li>
 </ol>
 
