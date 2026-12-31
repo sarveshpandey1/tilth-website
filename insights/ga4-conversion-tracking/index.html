@@ -90,7 +90,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
         "purchase event GA4",
         "conversion tracking"
       ],
-      "wordCount": 1454,
+      "wordCount": 1468,
       "author": {
         "@type": "Person",
         "name": "Sarvesh Pandey",
@@ -225,7 +225,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
     <p>So treat consent state and modelling eligibility as part of reconciliation rather than assuming the shortfall equals your opt-out rate. Google publishes no figure for the size of that gap, and the honest position is that it depends on your implementation. Your order system remains the truth for revenue either way, and a period measured under different consent or modelling conditions is not directly comparable with this one.</p>
 
     <h2>9. Import to Google Ads deliberately</h2>
-    <p><a href="https://support.google.com/analytics/answer/14710559">You can create a Google Ads conversion from a GA4 key event</a>. Import one — the revenue event — and be aware that Google Ads conversions do not appear in standard GA4 reports, so the two interfaces are not meant to tie out line for line. Importing several overlapping events is how bidding ends up optimising toward the same customer counted three ways.</p>
+    <p><a href="https://support.google.com/analytics/answer/14710559">You can create a Google Ads conversion from a GA4 key event</a>. Import one — the revenue event — and be aware that Google Ads conversions do not appear in standard GA4 reports, so the two interfaces are not meant to tie out line for line. Importing several overlapping events is how bidding ends up optimising toward the same customer counted three ways. The same caution applies before you give <a href="/insights/ai-marketing-agents-paid-media/">AI marketing agents</a> access to the account.</p>
 
     <h2>What must be true before you scale paid media</h2>
     <p>One revenue event, marked as a key event, carrying value, currency and a transaction ID. Count reconciled against the backend within a tolerance you have written down. Cross-domain configured and verified if the journey crosses domains. Payment processors excluded from referrals. The event confirmed firing once in DebugView. One conversion imported to Google Ads. If any of those is missing, extra budget buys noise at scale.</p>
