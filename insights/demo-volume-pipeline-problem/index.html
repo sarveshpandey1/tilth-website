@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2743
+      "wordCount": 2795
     }
   ]
 }
@@ -180,7 +180,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
   <div data-acol>
     <header data-ahead>
       <nav data-crumb aria-label="Breadcrumb"><a href="/">Home</a> <span data-sep aria-hidden="true">/</span> <a href="/insights/">Insights</a> <span data-sep aria-hidden="true">/</span> <span aria-current="page">Strategy</span></nav>
-      <div data-postmeta data-meta><span data-pm-sec>Strategy</span><span data-dot aria-hidden="true">·</span><span>12 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2027-01-01">1 Jan 2027</time></span></div>
+      <div data-postmeta data-meta><span data-pm-sec>Strategy</span><span data-dot aria-hidden="true">·</span><span>13 min read</span><span data-dot aria-hidden="true">·</span><span>Published <time datetime="2027-01-01">1 Jan 2027</time></span></div>
       <h1 data-ah1>Why demo volume can hide a pipeline problem</h1>
       <p data-standfirst>Bookings are up, cost per demo is down, and sales still has nothing new to close. Here is how to find where the demos are going, and how to decide which campaigns deserve the money.</p>
       <div data-byline>
@@ -393,7 +393,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <p>Nothing about quality changed. The ratio fell when bookings grew, then jumped to 50% when they halved. A team using it would worry in month two and celebrate in month four, and be wrong both times.</p>
 
-    <p>Group companies by the month they booked, and give every group the same number of days. To choose that number, look at qualified opportunities from bookings made at least six months ago and find how many days it took for about 90% of them to be created. Use a longer look-back if your sales cycle needs it. Leave out any group that has not reached the limit, and label it "too early".</p>
+    <p>Group companies by the month they booked, and give every group the same number of days. To choose that number, look at qualified opportunities from bookings made at least six months ago and find how many days it took for about 95% of them to be created. Use a longer look-back if your sales cycle needs it. Leave out any group that has not reached the limit, and label it "too early".</p>
 
     <h2 id="needed-rate">What is a good demo-to-opportunity rate?</h2>
 
@@ -472,9 +472,9 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tbody>
 </table></div>
 
-    <p>For other numbers, Google Sheets can do the sum: <code>=BINOMDIST(opportunities, bookings, needed rate, TRUE)</code> gives the <a href="https://support.google.com/docs/answer/3093987">probability of that many successes or fewer</a>. Below 0.05 is the same test as the table. The new campaign, with one opportunity from 65 bookings and a needed rate of 8.9%, comes out at about 0.017, so the rules below would pause it. The established campaigns are above their needed rate and carry on.</p>
+    <p>For other numbers, Google Sheets can do the sum: <code>=BINOMDIST(opportunities, bookings, needed rate, TRUE)</code> gives the <a href="https://support.google.com/docs/answer/3093987">probability of that many successes or fewer</a>. Below 0.05 is the same test as the table. The new campaign, with one opportunity from 65 bookings and a needed rate of 8.9%, comes out at about 0.017, so the rules below would pause it. Taken together, the established campaigns are above their needed rate and carry on, although each one still needs its own check.</p>
 
-    <p>Before you launch, choose how many bookings make up the first round. Use at least the number in the "No opportunities" column. For a rate that is not in the table, enter 0 opportunities in the formula and raise the number of bookings until the answer drops below 0.05. Check the result once, when all of those bookings have had their full number of days, using the cost per booking you actually paid. Looking every week and stopping at the first bad reading will end good campaigns by chance.</p>
+    <p>Before you launch, choose how many bookings make up the first round. Use at least the number in the "No opportunities" column. For a rate that is not in the table, enter 0 opportunities in the formula and raise the number of bookings until the answer drops below 0.05. Check the result once, when all of those bookings have had their full number of days, using the cost per booking you actually paid. Looking every week and stopping at the first bad reading will end some good campaigns by chance.</p>
 
     <div data-tbl=""><table data-stack="" class="price-table">
 <thead>
@@ -487,16 +487,16 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 </tr>
 <tr>
 <td data-th="Result at the end of the round">Below the needed rate, but the formula gives 0.05 or more</td>
-<td data-th="What to do">Keep spend level for one more round of the same size. Add the two rounds together and stop if the rate is still too low.</td>
+<td data-th="What to do">Keep spend level for one more round of the same size, made up of the next bookings in date order, including any that arrived while you were waiting. Add the two rounds together and stop if the rate is still too low.</td>
 </tr>
 <tr>
 <td data-th="Result at the end of the round">At or above the needed rate</td>
-<td data-th="What to do">Keep it running at the current spend. Raise the budget only if the next group of bookings also meets the needed rate, then judge the extra bookings separately, because they may cost more and convert less often.</td>
+<td data-th="What to do">Keep it running at the current spend, and put the next group of bookings through this table as a new first round. If that group passes too, you can raise the budget. Then judge the extra bookings separately, because they may cost more and convert less often.</td>
 </tr>
 </tbody>
 </table></div>
 
-    <p>With the smallest first round, and needed rates between 5% and 25%, this rule stops a campaign that converts at half the needed rate about 80% of the time. It stops one that converts at twice the needed rate about 1% of the time. A campaign sitting exactly on the line is stopped about a third of the time, which costs little because it was only just paying its way. A larger first round catches more of the weak ones.</p>
+    <p>With the smallest first round, and needed rates between 5% and 25%, this rule stops a campaign that converts at half the needed rate about 80% of the time. It stops one that converts at twice the needed rate about 1% of the time. A campaign sitting exactly on the line is stopped roughly a third of the time, or slightly more often once you allow for opportunities that arrive after the cut-off. That costs little, because it was only just meeting your limit. A larger first round catches more of the weak ones.</p>
 
     <p>If the first round would take more than a quarter or so to fill, you cannot test the campaign this way at its current size. Judge it on good-fit demos in the meantime, and limit spend to what you can afford to lose.</p>
 
