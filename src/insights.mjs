@@ -9,6 +9,7 @@
 // No `category` field: the site has no article taxonomy and one was not invented.
 
 export const insights = [
+  {"slug": "demo-volume-pipeline-problem", "date": "2027-01-01", "title": "Why demo volume can hide a pipeline problem", "excerpt": "More demos but no more pipeline? Follow bookings to qualified opportunities, set the rate each campaign needs, then decide what to fix, hold or stop."},
   {"slug": "ai-marketing-agents-paid-media", "date": "2026-12-31", "title": "AI marketing agents: what they can and cannot do in paid media", "excerpt": "What AI marketing agents can do in paid media, how they differ from rules and platform AI, and what to check before you give one access."},
   {"slug": "ai-visibility-audit-b2b", "date": "2026-12-30", "title": "AI visibility audit for B2B websites: a five-step check", "excerpt": "Run your own AI visibility audit: choose buyer questions, check crawler access, repeat the answers, fix wrong facts and tie what you find to enquiries."},
   {"slug": "app-user-acquisition-metrics", "date": "2026-12-28", "title": "App user acquisition metrics: when cheap installs cost more", "excerpt": "Compare app campaigns on activation, retention and paying users. Includes a break-even CPI formula, a worked example and a check for scaling losses."},
