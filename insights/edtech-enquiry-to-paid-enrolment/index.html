@@ -105,7 +105,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
           "url": "https://wearetilth.com/assets/brand/logo-carbon.png"
         }
       },
-      "wordCount": 2910
+      "wordCount": 2929
     }
   ]
 }
@@ -354,37 +354,39 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <div data-tbl=""><table data-stack="" class="price-table">
 <thead>
-<tr><th scope="col">Kept enrolments, once the group has had its full time</th><th scope="col">What to do</th></tr>
+<tr><th scope="col">Once the group has had its full time</th><th scope="col">What to do</th></tr>
 </thead>
 <tbody>
 <tr>
-<td data-th="Kept enrolments, once the group has had its full time">At least 20, and at least one and a half times the number needed</td>
-<td data-th="What to do">Keep it. Add budget in steps if counsellors have free hours, and judge each new intake with this table.</td>
+<td data-th="Once the group has had its full time">You needed fewer than 10</td>
+<td data-th="What to do">Too early to say, whatever the result. Keep spend level and add the next intake to this one until you have needed 10, then use the rows below. Stop sooner if you have needed 5 or more and nobody has stayed.</td>
 </tr>
 <tr>
-<td data-th="Kept enrolments, once the group has had its full time">At or above the number needed, but short of the row above</td>
-<td data-th="What to do">Hold the budget. Fix the weakest stage and judge the next intake on its own.</td>
+<td data-th="Once the group has had its full time">You needed 10 or more, and kept at least 20 and at least one and a half times the number needed</td>
+<td data-th="What to do">Keep it. Add budget in steps if counsellors have free hours.</td>
 </tr>
 <tr>
-<td data-th="Kept enrolments, once the group has had its full time">Below the number needed, and the number needed is 10 or more</td>
+<td data-th="Once the group has had its full time">You needed 10 or more, and kept at least that number but short of the row above</td>
+<td data-th="What to do">Hold the budget and fix the weakest stage.</td>
+</tr>
+<tr>
+<td data-th="Once the group has had its full time">You needed 10 or more, and kept fewer</td>
 <td data-th="What to do">Pause it. Restart only with a specific fix, as a new test.</td>
-</tr>
-<tr>
-<td data-th="Kept enrolments, once the group has had its full time">Below the number needed, and the number needed is under 10</td>
-<td data-th="What to do">Too early to say. Carry on only until spend reaches the point where you need 10, then decide.</td>
 </tr>
 </tbody>
 </table></div>
 
-    <p>Search belongs in the first row. Social belongs in the second: six fewer students would have turned its surplus into a loss, and a swing of that size can easily happen by chance.</p>
+    <p>After a decision to keep or hold, start a fresh count with the next intake and use the table again. In the example, needing 10 means spending ₹2,40,000 on media and counselling together.</p>
 
-    <p>These cut-offs are a working rule, not a law. At the smallest size they allow, a campaign that is really only breaking even would reach the first row about 5% of the time. One that converts at half the rate it needs would escape a pause about 3% of the time. One sitting exactly at break-even would be paused nearly half the time, which costs you little because it was adding nothing. A campaign only slightly below break-even will often escape it, which is why every intake goes through the table again. If 10 enrolments' worth of spend is more than you can afford to lose, set a lower cap before you start and accept that you may stop without a clear answer. For a closer calculation, see <a href="/insights/demo-volume-pipeline-problem/#how-many-bookings">how many results to wait for before you judge a campaign</a>.</p>
+    <p>Search earns a "keep". Social gets a "hold": six fewer students would have turned its surplus into a loss, and a swing of that size can easily happen by chance.</p>
+
+    <p>These cut-offs are a working rule, not a law. On each pass, a campaign that is really only breaking even has a 5% chance at most of being told to grow, and one converting at half the rate it needs has about a 3% chance at most of escaping a pause. One sitting exactly at break-even will be paused nearly half the time, which costs you little because it was adding nothing. A campaign only slightly below break-even will often escape, which is why you keep checking. If you cannot afford to lose what it costs to need 10, set a lower cap before you start and accept that you may stop without a clear answer. For a closer calculation, see <a href="/insights/demo-volume-pipeline-problem/#how-many-bookings">how many results to wait for before you judge a campaign</a>.</p>
 
     <p>The table also trusts your attribution. Before you pause anything, check whether students credited to another channel first enquired through this one.</p>
 
     <h2 id="find-the-leak">Find the stage that is losing students</h2>
 
-    <p>Compare the same stage across campaigns. In the example, eligible people paid at the same rate, 20%, whichever campaign they came from. So there is no sign that closing the sale is what separates the two, and sales training is not the first thing to try. Social falls behind at three other points: reaching people, eligibility and keeping them.</p>
+    <p>Compare the same stage across campaigns, and with the same campaign in earlier intakes. If you have nothing to compare, start with the stage where you lose the most people and work through its checks in the second table below. In the example, eligible people paid at the same rate, 20%, whichever campaign they came from. So there is no sign that closing the sale is what separates the two, and sales training is not the first thing to try. Social falls behind at three other points: reaching people, eligibility and keeping them.</p>
 
     <p>Next, see what each fix might be worth. This table raises one social rate at a time to the search level and leaves the rest alone.</p>
 
@@ -444,7 +446,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <td data-th="Then try">Compare what the advert and the call promised with the first two weeks of the course</td>
 </tr>
 <tr>
-<td data-th="Where you lose them">No stage stands out</td>
+<td data-th="Where you lose them">No stage is worse than elsewhere or than before</td>
 <td data-th="Check first">Cost per enquiry against its break-even limit</td>
 <td data-th="Then try">Work on the cost of the enquiry, the fee or the cost of teaching</td>
 </tr>
@@ -492,23 +494,20 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 
     <ul>
 <li><strong>Know the time limit.</strong> Google accepts an imported conversion <a href="https://support.google.com/google-ads/answer/10029210">up to 90 days after the click if you send its click ID (GCLID), and up to 63 days if you rely on customer details</a> such as an email address. For the first, save the GCLID with each enquiry in your CRM. For the second, set up <a href="https://support.google.com/google-ads/answer/15713840">enhanced conversions for leads</a> on your website. In the example, someone who pays on day 60 passes the refund window on day 74. That is too late for the second route.</li>
-<li><strong>Send the payment, then correct it.</strong> Import "paid" when it happens, with an order ID. If the student is refunded, <a href="https://support.google.com/google-ads/answer/7686447">retract the conversion, or restate its value for a part refund</a>. Do it as soon as you know, but at least 24 hours after the payment was recorded, as Google advises.</li>
-<li><strong>Do not expect every correction to reach the bidding.</strong> Google's instructions allow about 55 days to adjust a conversion, but say that automated bidding can use the change only in the <a href="https://support.google.com/google-ads/answer/7686280">first 7 days after it is recorded</a>. Another Google page gives that limit under hotel ads only, so plan for the stricter reading. With a 14-day refund window, a refund in the second week may correct your reports but not your bids.</li>
+<li><strong>Send payments, but do not rely on corrections.</strong> Import "paid" when it happens, with an order ID. If the student is refunded, you can <a href="https://support.google.com/google-ads/answer/7686447">retract the conversion, or restate its value for a part refund</a>, for about 55 days. Google's instructions add that automated bidding can use the change only in the <a href="https://support.google.com/google-ads/answer/7686280">first 7 days after the conversion is recorded</a>, although <a href="https://support.google.com/google-ads/answer/7686447">its overview page</a> gives that limit under hotel ads only. So a refund in the second week may correct your reports but not your bids.</li>
 <li><strong>Keep stages apart.</strong> Google advises a separate conversion action for each stage and says you would usually bid to only one. If payments are few or slow, bid to "eligible" and keep "paid" for reporting.</li>
 </ul>
 
     <h3>Meta</h3>
 
     <ul>
-<li><strong>Check that you qualify.</strong> Meta's conversion leads goal <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration">works only with its instant forms</a>, not with leads from your own website. Its guidelines suggest at least 200 leads a month and uploads at least once a day.</li>
+<li><strong>Check that you qualify.</strong> Meta's conversion leads goal <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration">works only with its instant forms</a>, not with leads from your own website. Its guidelines suggest at least 200 leads a month and uploads at least once a day. Store the Meta lead ID with each enquiry in your CRM, so that later stages can be matched to it.</li>
 <li><strong>Choose a stage that happens in time.</strong> The stage should occur within 28 days of the lead and convert between 1% and 40% of leads. If the social campaign in the example used instant forms, both later stages would fit that range: 15% of its enquiries became eligible and 3% paid. If many payments arrive after day 28, "eligible" is the safer choice.</li>
 </ul>
 
-    <p>Neither platform's "paid" count will fully reflect students who leave, so allow for them in the target you set, or in the cost you judge the campaign by if it has no target. In the example, social kept 27 of its 45 paying students. After counselling, those 45 payments can bear a media cost of ₹9,400 each before the campaign starts to lose money. Search can bear ₹19,438. Set each campaign's target cost per paid enrolment below its own figure, and update it as refund rates change.</p>
+    <p>On either platform, the "paid" count can include students who later leave. Use the platforms to find people, and use the kept enrolments in your own records to judge the result. If a campaign has a target cost, do not copy the break-even limit into it, because the platform is counting a different stage. Start from what the campaign pays now for the stage you bid to, and move the target in steps according to the decision table.</p>
 
-    <p><strong>Break-even media cost per paid enrolment = (contribution from kept students − counselling cost) ÷ paid enrolments</strong></p>
-
-    <p>If you bid to "eligible", divide by eligible people instead to get the target. Also have someone other than the counsellor check a sample every month. A loose definition teaches the platform to find more of the wrong people. Many learners are under 18, so also take privacy advice and read each platform's data terms before you upload anyone's details. Our guide to <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking</a> covers the website side.</p>
+    <p>If you bid to "eligible", have someone other than the counsellor check a sample every month. A loose definition teaches the platform to find more of the wrong people. Many learners are under 18, so also take privacy advice and read each platform's data terms before you upload anyone's details. Our guide to <a href="/insights/ga4-conversion-tracking/">GA4 conversion tracking</a> covers the website side.</p>
 
     <h2 id="first-steps">What to do first</h2>
 
@@ -518,7 +517,7 @@ window.__tilthAnalyticsConsent=c;if(c==='granted')window.__tilthEnableGa();})();
 <li>Add counselling time, then work out each campaign's break-even cost per enquiry and the kept enrolments it needed.</li>
 <li>Use the decision table to keep, hold or pause.</li>
 <li>Find the weakest stage and compare the hours you need with the hours you have.</li>
-<li>Fix one stage, then judge the next intake the same way.</li>
+<li>Fix one stage, then judge the next group the same way.</li>
 </ol>
 
     <p>If your records cannot link a refund to the campaign that brought the student, do that first. Until then, you can see what an enquiry costs but not what it is worth.</p>
