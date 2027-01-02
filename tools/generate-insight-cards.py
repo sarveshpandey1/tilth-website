@@ -86,6 +86,7 @@ CATEGORY_LABEL = {
 
 # slug -> (display title lines, depth layer)
 CARDS = {
+    "edtech-enquiry-to-paid-enrolment":          (["From enquiry", "to enrolment"], "DEEP"),
     "demo-volume-pipeline-problem":              (["More demos,", "same pipeline"], "MID"),
     "ai-marketing-agents-paid-media":            (["AI marketing", "agents"], "MID"),
     "ai-visibility-audit-b2b":                   (["AI visibility", "audit"], "SURFACE"),
