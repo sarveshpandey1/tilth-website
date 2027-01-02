@@ -9,6 +9,7 @@
 // No `category` field: the site has no article taxonomy and one was not invented.
 
 export const insights = [
+  {"slug": "edtech-enquiry-to-paid-enrolment", "date": "2027-01-02", "title": "From enquiry to paid enrolment: where edtech marketing loses students", "excerpt": "Plenty of course enquiries, too few paying students? Count enrolments after refunds, work out what an enquiry is worth and find the stage to fix first."},
   {"slug": "demo-volume-pipeline-problem", "date": "2027-01-01", "title": "Why demo volume can hide a pipeline problem", "excerpt": "More demos but no more pipeline? Follow bookings to qualified opportunities, set the rate each campaign needs, then decide what to fix, hold or stop."},
   {"slug": "ai-marketing-agents-paid-media", "date": "2026-12-31", "title": "AI marketing agents: what they can and cannot do in paid media", "excerpt": "What AI marketing agents can do in paid media, how they differ from rules and platform AI, and what to check before you give one access."},
   {"slug": "ai-visibility-audit-b2b", "date": "2026-12-30", "title": "AI visibility audit for B2B websites: a five-step check", "excerpt": "Run your own AI visibility audit: choose buyer questions, check crawler access, repeat the answers, fix wrong facts and tie what you find to enquiries."},
